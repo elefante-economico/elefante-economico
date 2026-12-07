@@ -10,6 +10,8 @@ data = JSON.parse(File.read('feed.json'))
 entries = data.dig('feed', 'entry') || []
 
 sitemap_urls = []
+used_slugs = {}
+entry_slugs = []
 
 entries.each do |entry|
   content = entry.dig('content', '$t') || ''
@@ -47,6 +49,15 @@ entries.each do |entry|
     fallback_id = entry.dig('id', '$t').to_s.split('-').last
     slug = "articulo-#{fallback_id}"
   end
+
+  # Evitar que dos posts con la misma URL final (distinto año) se pisen
+  if used_slugs.key?(slug)
+    anio_mes = original_link[%r{/(\d{4})/(\d{2})/}] ? "#{$1}-#{$2}" : published[0, 7]
+    slug = "#{slug}-#{anio_mes}"
+    slug = "#{slug}-#{used_slugs.size}" if used_slugs.key?(slug)
+  end
+  used_slugs[slug] = true
+  entry_slugs << slug
 
   fecha = begin
     Time.parse(published).strftime('%d de %B de %Y')
@@ -91,7 +102,7 @@ entries.each do |entry|
 end
 
 # Generación del índice principal (aplicando exactamente la misma lógica)
-index_items = entries.map do |entry|
+index_items = entries.each_with_index.map do |entry, i|
   content = entry.dig('content', '$t') || ''
   published = entry.dig('published', '$t') || ''
   original_link = (entry['link'] || []).find { |l| l['rel'] == 'alternate' }&.dig('href') || ''
@@ -108,17 +119,8 @@ index_items = entries.map do |entry|
       title = "Artículo sin título (#{fecha_corta})"
     end
   end
-  
-  raw_slug = original_link.split('/').last&.sub('.html', '') || entry.dig('id', '$t').to_s
-  slug = raw_slug.to_s.encode('UTF-8', invalid: :replace, undef: :replace, replace: '')
-  slug = slug.unicode_normalize(:nfd).gsub(/\p{M}/, '')
-  slug = slug.downcase.strip.gsub(/[^a-z0-9\-_]/, '-')
-  slug = slug.gsub(/-+/, '-')
-  
-  if slug.empty? || slug == '-'
-    fallback_id = entry.dig('id', '$t').to_s.split('-').last
-    slug = "articulo-#{fallback_id}"
-  end
+
+  slug = entry_slugs[i]
 
   fecha_formateada = begin
     Time.parse(published).strftime('%Y-%m-%d')
