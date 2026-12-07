@@ -7,6 +7,7 @@ on:
     paths:
       - 'generate_posts.rb'
       - 'feed.json'
+      - 'fetch_feed.rb'
 
 jobs:
   build:
@@ -18,14 +19,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Descargar feed JSON de Blogger
-        run: |
-          curl -L "https://elelefanteeconomico.blogspot.com/feeds/posts/default?alt=json&max-results=1000" -o feed.json
-
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.2'
+
+      - name: Descargar feed JSON de Blogger (todas las páginas)
+        run: ruby fetch_feed.rb
 
       - name: Ejecutar pipeline completo
         run: ruby run_all.rb
