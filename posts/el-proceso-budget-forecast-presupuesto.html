@@ -1,0 +1,199 @@
+---
+---
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El proceso Budget / Forecast: presupuesto, valores reales y rolling forecast — El Elefante Económico</title>
+  <meta name="description" content="El proceso Budget / Forecast: presupuesto, valores reales y rolling forecast">
+  <link rel="canonical" href="https://elelefanteeconomico.blogspot.com/2026/12/el-proceso-budget-forecast-presupuesto.html">
+  <meta property="og:title" content="El proceso Budget / Forecast: presupuesto, valores reales y rolling forecast">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://elefante-economico.github.io/elefante-economico/posts/el-proceso-budget-forecast-presupuesto.html">
+  <style>
+    body { font-family: "Segoe UI", Roboto, Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #222; line-height: 1.6; }
+    a { color: #0056b3; }
+    .meta { color: #666; font-size: 0.9rem; margin-bottom: 30px; }
+  </style>
+</head>
+<body>
+  <p><a href="../">← Volver al índice</a></p>
+  <h1>El proceso Budget / Forecast: presupuesto, valores reales y rolling forecast</h1>
+  <p class="meta">10 de December de 2026 · Budget, Forecast, Planeamiento Financiero</p>
+  <article><!-- =====================================================
+     El Elefante Económico — Post: El proceso Budget / Forecast en una empresa
+     Pegar en Blogger en la vista "HTML".
+     IMAGEN: subí "Portada proceso budget forecast.png" a Blogger y reemplazá
+     URL_DE_LA_IMAGEN más abajo por la dirección que te da Blogger.
+     ===================================================== -->
+
+<style>
+.ee-bf{font-family:Georgia,"Times New Roman",serif;font-size:17px;line-height:1.7;color:#1f2933;max-width:780px;margin:0 auto}
+.ee-bf h2{font-family:Arial,Helvetica,sans-serif;color:#0f2a44;font-size:24px;margin:38px 0 12px;border-bottom:3px solid #f2b134;padding-bottom:6px}
+.ee-bf h3{font-family:Arial,Helvetica,sans-serif;color:#1d4e6e;font-size:19px;margin:26px 0 8px}
+.ee-bf p{margin:0 0 16px}
+.ee-bf .ee-lead{font-size:19px;color:#334e68}
+.ee-bf .ee-img{text-align:center;margin:10px 0 26px}
+.ee-bf .ee-img img{max-width:100%;height:auto;border-radius:6px}
+.ee-bf .ee-caja{background:#f0f6fb;border-left:5px solid #1d4e6e;padding:14px 18px;margin:20px 0;border-radius:0 6px 6px 0}
+.ee-bf .ee-alerta{background:#fff8e6;border-left:5px solid #f2b134;padding:14px 18px;margin:20px 0;border-radius:0 6px 6px 0}
+.ee-bf table{width:100%;border-collapse:collapse;margin:16px 0 24px;font-family:Arial,Helvetica,sans-serif;font-size:15px}
+.ee-bf th{background:#0f2a44;color:#fff;text-align:left;padding:9px 10px}
+.ee-bf td{border-bottom:1px solid #d9e2ec;padding:8px 10px;vertical-align:top}
+.ee-bf tr:nth-child(even) td{background:#f7fafc}
+.ee-bf td.num,.ee-bf th.num{text-align:right;white-space:nowrap}
+.ee-bf .neg{color:#b42318}.ee-bf .pos{color:#067647}
+.ee-bf .ee-pasos{counter-reset:paso;list-style:none;padding:0;margin:10px 0 20px}
+.ee-bf .ee-pasos li{counter-increment:paso;position:relative;padding:4px 0 12px 52px}
+.ee-bf .ee-pasos li:before{content:counter(paso);position:absolute;left:0;top:2px;width:36px;height:36px;border-radius:50%;background:#1d4e6e;color:#fff;font-family:Arial,sans-serif;font-weight:bold;text-align:center;line-height:36px}
+.ee-bf .ee-ciclo{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px;font-family:Arial,Helvetica,sans-serif;font-size:14px}
+.ee-bf .ee-ciclo div{flex:1 1 130px;background:#0f2a44;color:#fff;padding:12px 10px;border-radius:6px;text-align:center;position:relative}
+.ee-bf .ee-ciclo div b{display:block;color:#f2b134;font-size:13px;letter-spacing:1px;margin-bottom:4px}
+.ee-bf .ee-formula{font-family:"Courier New",monospace;background:#0f2a44;color:#e6f0f8;padding:12px 16px;border-radius:6px;margin:12px 0 18px;font-size:15px;overflow-x:auto}
+.ee-bf .ee-autor{margin:40px 0 10px;border:2px dashed #1d4e6e;border-radius:8px;padding:18px 22px;background:#fbfcfe}
+.ee-bf .ee-autor h3{margin-top:0;color:#0f2a44}
+.ee-bf .ee-autor .ee-firma{text-align:right;font-style:italic;color:#52606d;margin-top:14px}
+.ee-bf ul{margin:0 0 18px}
+.ee-bf li{margin-bottom:6px}
+</style>
+
+<div class="ee-bf">
+
+<div class="ee-img">
+  <div class="separator" style="clear: both;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhro6dhHDkkU0FnRJODT0230ixYeaa8_7WVzynFFi-djkgXYN1aS6kvPAM0QTpebnd3wpyrwu3J6dS_WU0-LYbJY7A-nlsTYVbCy5nsdHN7JOvHQ3zFbvixggyY0c3zJi6fWuPp7WCk1dq-XgasT_FOHOMpmDFkz8C80SJhKXOr94GUB7cBjb6snXtDKQI/s1200/Portada%20proceso%20budget%20forecast.png" style="display: block; padding: 1em 0; text-align: center; "><img alt="" border="0" width="400" data-original-height="630" data-original-width="1200" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhro6dhHDkkU0FnRJODT0230ixYeaa8_7WVzynFFi-djkgXYN1aS6kvPAM0QTpebnd3wpyrwu3J6dS_WU0-LYbJY7A-nlsTYVbCy5nsdHN7JOvHQ3zFbvixggyY0c3zJi6fWuPp7WCk1dq-XgasT_FOHOMpmDFkz8C80SJhKXOr94GUB7cBjb6snXtDKQI/s400/Portada%20proceso%20budget%20forecast.png"/></a></div>
+</div>
+
+<p class="ee-lead">Toda empresa, chica o grande, necesita responder tres preguntas: <b>¿adónde queremos llegar este año?</b>, <b>¿dónde estamos hoy?</b> y <b>¿adónde vamos a terminar si seguimos así?</b> La primera la contesta el <b>Budget</b> (presupuesto), la segunda el <b>Actual</b> (lo real, lo que sale del cierre contable) y la tercera el <b>Forecast</b> (la estimación actualizada). Al circuito que conecta esas tres piezas se lo conoce en las áreas de FP&amp;A como el <b>proceso Budget / Forecast</b>.</p>
+
+<p>En este post vamos a recorrerlo de punta a punta: qué es cada cosa, cómo es el calendario típico, qué pasos sigue un presupuesto hasta que lo aprueba el directorio, cómo se actualiza durante el año y cómo se explican las desviaciones. Al final, como siempre, dejo un espacio para mis comentarios desde la práctica.</p>
+
+<h2>1. Tres números, tres preguntas</h2>
+
+<table>
+  <tr><th>Concepto</th><th>Qué responde</th><th>Cuándo se hace</th><th>¿Cambia durante el año?</th></tr>
+  <tr><td><b>Plan estratégico</b></td><td>Hacia dónde va la empresa en 3–5 años</td><td>Cada 2–3 años o ante cambios grandes</td><td>Rara vez</td></tr>
+  <tr><td><b>Budget</b></td><td>Qué nos comprometemos a lograr este año</td><td>Una vez al año (normalmente el último trimestre del año anterior)</td><td>No: es la vara contra la que se mide</td></tr>
+  <tr><td><b>Actual (Real)</b></td><td>Qué pasó efectivamente</td><td>Cada cierre mensual</td><td>Solo por ajustes contables</td></tr>
+  <tr><td><b>Forecast (FCST)</b></td><td>Cómo creemos que vamos a terminar</td><td>Mensual o trimestral</td><td>Sí: esa es su razón de ser</td></tr>
+</table>
+
+<div class="ee-caja"><b>La idea clave:</b> el Budget es un <i>compromiso</i>; el Forecast es una <i>estimación honesta</i>. Si se mezclan (por ejemplo, si el Forecast se usa para "renegociar" objetivos o si nadie se anima a mostrar un Forecast peor que el Budget), el proceso pierde su valor.</div>
+
+<h2>2. El calendario típico</h2>
+
+<p>Para una empresa con año fiscal de enero a diciembre, el ciclo suele verse así:</p>
+
+<div class="ee-ciclo">
+  <div><b>JUL–AGO</b>Plan estratégico y lineamientos</div>
+  <div><b>SEP–OCT</b>Supuestos y carga bottom-up</div>
+  <div><b>NOV</b>Consolidación e iteraciones</div>
+  <div><b>DIC</b>Aprobación del Budget</div>
+  <div><b>ENE–DIC</b>Cierres mensuales y BvA</div>
+  <div><b>ABR · JUL · OCT</b>Forecasts 3+9 · 6+6 · 9+3</div>
+</div>
+
+<p>La notación <b>3+9</b> significa "3 meses reales + 9 meses estimados": en abril ya se conocen enero, febrero y marzo, y se reestima el resto del año. Lo mismo con 6+6 y 9+3. Cada versión reemplaza a la anterior como "mejor estimación" del cierre anual.</p>
+
+<h2>3. Cómo se arma el Budget, paso a paso</h2>
+
+<ol class="ee-pasos">
+  <li><b>Lineamientos (top-down).</b> La dirección fija las metas generales: crecimiento de ventas, margen objetivo, EBITDA, límites de inversión y de contratación. Bajan del plan estratégico.</li>
+  <li><b>Supuestos macro y comunes.</b> FP&amp;A define un único set de supuestos para toda la empresa: inflación, tipo de cambio, aumentos salariales, tasas de interés, precios de insumos clave. Es fundamental que todas las áreas presupuesten con los mismos supuestos.</li>
+  <li><b>Carga por área (bottom-up).</b> Cada responsable presupuesta su parte a partir de <i>drivers</i>: Ventas (volumen × precio × mix), RR. HH. (headcount × costo por empleado), Operaciones (costos variables por unidad), áreas de soporte (gastos de estructura) e inversiones (CAPEX).</li>
+  <li><b>Consolidación.</b> FP&amp;A arma los tres estados: <b>P&amp;L</b>, <b>Balance</b> y <b>Flujo de caja</b>. Un presupuesto que cierra en resultados pero no en caja es un presupuesto incompleto.</li>
+  <li><b>Gap analysis e iteraciones.</b> Casi siempre la suma bottom-up queda por debajo de lo que pide el top-down. Se negocian iniciativas, recortes o ajustes de precios hasta cerrar la brecha (o explicarla). Suelen hacer falta dos o tres vueltas.</li>
+  <li><b>Aprobación.</b> El comité de dirección y luego el directorio aprueban la versión final. Desde ese momento, el Budget queda "congelado".</li>
+  <li><b>Fasing (mensualización).</b> El número anual se distribuye mes a mes respetando la estacionalidad. Sin un buen fasing, las comparaciones mensuales contra el real generan falsas alarmas.</li>
+</ol>
+
+<div class="ee-alerta"><b>Top-down vs. bottom-up:</b> el top-down aporta ambición y coherencia con la estrategia; el bottom-up aporta realismo y compromiso de quien tiene que ejecutar. Un buen proceso combina los dos: metas que bajan, números que suben, y una conversación en el medio.</div>
+
+<h2>4. El Forecast: corregir el rumbo sin mover la meta</h2>
+
+<p>Una vez arrancado el año, la realidad empieza a separarse del presupuesto: cambia la demanda, el tipo de cambio, un cliente grande se cae o aparece uno nuevo. El Forecast existe para que la dirección tome decisiones con la mejor información posible, no con un plan que quedó viejo.</p>
+
+<h3>Tipos de Forecast</h3>
+<ul>
+  <li><b>Forecast estático (al cierre del año):</b> los clásicos 3+9, 6+6 y 9+3. El horizonte se achica a medida que avanza el año.</li>
+  <li><b>Rolling forecast:</b> siempre se mira una ventana fija hacia adelante (por ejemplo, 12 o 18 meses). Cuando se cierra un mes, se agrega uno nuevo al final. Evita la "miopía de diciembre" y facilita que el Budget del año siguiente salga casi solo.</li>
+  <li><b>Forecast basado en drivers:</b> en lugar de reestimar cada línea a mano, se actualizan los drivers (volumen, precio, headcount, tipo de cambio) y el modelo recalcula. Es más rápido y más consistente.</li>
+</ul>
+
+<p>En el blog ya vimos un <b><a href="https://elelefanteeconomico.blogspot.com/2026/11/series-de-tiempo-como-pronosticar-las.html" target="_blank" rel="nofollow">simulador de series de tiempo para pronosticar ventas</a> </b>: es exactamente el tipo de herramienta que alimenta la línea de ingresos de un Forecast.</p>
+  
+
+<h2>5. El seguimiento: Budget vs. Actual vs. Forecast</h2>
+
+<p>Cada mes, después del cierre contable, FP&amp;A prepara el reporte de desvíos (<i>BvA, Budget vs. Actual</i>, y también <i>Actual vs. Forecast anterior</i>). El objetivo no es solo decir "nos fue peor", sino <b>explicar por qué</b>. Para las ventas, la herramienta clásica es descomponer el desvío en efecto volumen y efecto precio:</p>
+
+<div class="ee-formula">
+Efecto volumen = (Unidades reales − Unidades budget) × Precio budget<br>
+Efecto precio &nbsp;= (Precio real − Precio budget) × Unidades reales<br>
+Desvío total &nbsp;&nbsp;= Efecto volumen + Efecto precio
+</div>
+
+<h3>Ejemplo numérico</h3>
+<table>
+  <tr><th></th><th class="num">Unidades</th><th class="num">Precio (€)</th><th class="num">Ventas (€)</th></tr>
+  <tr><td>Budget</td><td class="num">10.000</td><td class="num">50</td><td class="num">500.000</td></tr>
+  <tr><td>Real</td><td class="num">9.200</td><td class="num">53</td><td class="num">487.600</td></tr>
+  <tr><td><b>Desvío total</b></td><td class="num"></td><td class="num"></td><td class="num neg"><b>−12.400</b></td></tr>
+</table>
+
+<table>
+  <tr><th>Descomposición</th><th>Cálculo</th><th class="num">Impacto (€)</th></tr>
+  <tr><td>Efecto volumen</td><td>(9.200 − 10.000) × 50</td><td class="num neg">−40.000</td></tr>
+  <tr><td>Efecto precio</td><td>(53 − 50) × 9.200</td><td class="num pos">+27.600</td></tr>
+  <tr><td><b>Total</b></td><td></td><td class="num neg"><b>−12.400</b></td></tr>
+</table>
+
+<p>La lectura cambia por completo: el problema no es "vendimos 12.400 € menos", sino que <b>perdimos volumen</b> y lo compensamos parcialmente con precio. ¿Subimos precios y por eso perdimos clientes? ¿O el mercado cayó y fue la suba de precios la que nos salvó? Esa es la conversación que el reporte de desvíos tiene que provocar. Con más de un producto se agrega el <b>efecto mix</b> (cuánto del desvío se debe a haber vendido más de los productos baratos o de los caros).</p>
+
+<h2>6. Quién hace qué</h2>
+
+<table>
+  <tr><th>Actor</th><th>Rol en el proceso</th></tr>
+  <tr><td><b>Directorio</b></td><td>Aprueba el Budget y recibe los Forecasts.</td></tr>
+  <tr><td><b>CFO / Comité de dirección</b></td><td>Define lineamientos, arbitra la brecha top-down vs. bottom-up, decide acciones correctivas.</td></tr>
+  <tr><td><b>FP&amp;A</b></td><td>Diseña el calendario, fija los supuestos, mantiene el modelo, consolida, analiza desvíos y propone escenarios.</td></tr>
+  <tr><td><b>Controllers / Contabilidad</b></td><td>Aseguran un cierre real confiable y a tiempo; sin un buen Actual no hay análisis que valga.</td></tr>
+  <tr><td><b>Responsables de área (budget owners)</b></td><td>Cargan sus números, se comprometen con ellos y explican sus desvíos.</td></tr>
+</table>
+
+<h2>7. Errores frecuentes</h2>
+<ul>
+  <li><b>Sandbagging:</b> presupuestar bajo a propósito para "sobrecumplir" y cobrar el bonus. Se combate con metas atadas a mercado y con un Forecast que nadie use para castigar.</li>
+  <li><b>Presupuesto incremental automático:</b> "lo del año pasado + inflación". Perpetúa gastos que ya no tienen sentido. Una alternativa periódica es el <i>Zero-Based Budgeting</i>, donde cada gasto se justifica desde cero.</li>
+  <li><b>Demasiado detalle:</b> presupuestar cientos de cuentas a mano lleva semanas y no mejora la precisión. Mejor pocos drivers bien elegidos.</li>
+  <li><b>Excel infinito:</b> decenas de archivos enlazados, versiones que se pisan y fórmulas rotas. Hace falta una única fuente de verdad, sea un modelo bien gobernado o una herramienta de planificación.</li>
+  <li><b>Olvidarse de la caja:</b> un P&amp;L presupuestado sin capital de trabajo ni CAPEX no dice si la empresa va a necesitar financiamiento.</li>
+  <li><b>Forecast optimista crónico:</b> si todos los meses el real queda por debajo del Forecast, el problema es de sesgo, no de mala suerte.</li>
+</ul>
+
+<h2>8. Cómo medir si el proceso funciona</h2>
+<ul>
+  <li><b>Precisión del Forecast:</b> por ejemplo, el error porcentual absoluto medio (MAPE) entre el Forecast de cada mes y el real que finalmente se dio. Si es bajo y sin sesgo, el Forecast es confiable.</li>
+  <li><b>Tiempo de ciclo:</b> cuántas semanas lleva armar el Budget y cuántos días un Forecast. Menos tiempo de armado = más tiempo de análisis.</li>
+  <li><b>Días de cierre:</b> cuánto tarda contabilidad en tener el real del mes.</li>
+  <li><b>Acciones disparadas:</b> el indicador más importante y el menos medido. Si el reporte de desvíos no termina en decisiones, es solo un trámite.</li>
+</ul>
+
+<h2>9. Herramientas</h2>
+<p>Las PyMEs suelen manejar todo el proceso en <b>Excel</b>, lo cual está bien si el modelo está ordenado (supuestos separados de cálculos, una hoja de drivers, control de versiones). A medida que la empresa crece, aparecen herramientas de visualización como <b>Power BI</b> para los reportes de desvíos y plataformas de planificación (EPM/CPM) como Anaplan, SAP, Oracle o Jedox, que centralizan la carga, los flujos de aprobación y los escenarios. La herramienta ayuda, pero no reemplaza a un proceso bien diseñado.</p>
+
+<h2>Conclusión</h2>
+<p>El proceso Budget / Forecast no es un ejercicio contable de fin de año: es la forma en que una empresa <b>se pone de acuerdo sobre adónde va, mide si está llegando y corrige a tiempo</b>. El Budget fija la meta, el real muestra la verdad y el Forecast anticipa el final. Cuando las tres piezas están bien conectadas, y cuando los desvíos se explican en lugar de esconderse, la planificación deja de ser un trámite y se convierte en una ventaja competitiva.</p>
+
+<!-- ============ ESPACIO PARA COMENTARIOS DEL AUTOR ============ -->
+<div class="ee-autor">
+  <h3>💬 Comentarios del autor</h3>
+  <p>El planeamiento financiero es de vital importancia en las compañías. Da una dirección y unos objetivos a cada uno de los departamentos, así como los límites. El artículo menciona varios consejos para la elaboración del presupuesto y del forecast, pero también desarrolla los errores más frecuentes. Este último punto, desde mi experiencia, toca la tecla exacta donde surgen los problemas. Espero les haya interesado.</p>
+  <p class="ee-firma">— Maxi, El Elefante Económico</p>
+</div>
+
+</div><div class="blogger-post-footer">El Elefante Económico</div></article>
+  <hr>
+  <p><a href="https://elelefanteeconomico.blogspot.com/2026/12/el-proceso-budget-forecast-presupuesto.html" target="_blank">Ver en el blog original</a></p>
+</body>
+</html>
