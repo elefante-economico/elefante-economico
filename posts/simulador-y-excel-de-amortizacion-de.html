@@ -1,0 +1,328 @@
+---
+---
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador y Excel de amortización de préstamos — El Elefante Económico</title>
+  <meta name="description" content="Simulador y Excel de amortización de préstamos">
+  <link rel="canonical" href="https://elelefanteeconomico.blogspot.com/2026/12/simulador-y-excel-de-amortizacion-de.html">
+  <meta property="og:title" content="Simulador y Excel de amortización de préstamos">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://elefante-economico.github.io/elefante-economico/posts/simulador-y-excel-de-amortizacion-de.html">
+  <style>
+    body { font-family: "Segoe UI", Roboto, Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #222; line-height: 1.6; }
+    a { color: #0056b3; }
+    .meta { color: #666; font-size: 0.9rem; margin-bottom: 30px; }
+  </style>
+</head>
+<body>
+  <p><a href="../">← Volver al índice</a></p>
+  <h1>Simulador y Excel de amortización de préstamos</h1>
+  <p class="meta">11 de December de 2026 · Simulador amortización préstamos</p>
+  <article><!--
+  POST: Simulador de amortización de préstamos — El Elefante Económico
+  Descripción de búsqueda (Blogger > Configuración de la entrada > Descripción de búsqueda):
+  Simulá tu préstamo con sistema francés o alemán: cuota, intereses, saldo y cuánto ahorrás con pagos anticipados. Explicación y simulador gratuito.
+  Etiquetas sugeridas: finanzas, préstamos, simuladores, PyMEs, matemática financiera
+-->
+<div class="eea-post">
+<style>
+.eea-post{font-family:Georgia,"Times New Roman",serif;color:#1f2933;line-height:1.7;font-size:17px;max-width:860px;margin:0 auto}
+.eea-post *{box-sizing:border-box}
+.eea-post h2{font-family:Arial,Helvetica,sans-serif;color:#0f2a44;font-size:1.45em;margin:1.8em 0 .6em;border-bottom:2px solid #f2b84b;padding-bottom:.25em}
+.eea-post h3{font-family:Arial,Helvetica,sans-serif;color:#1d4e74;font-size:1.15em;margin:1.4em 0 .4em}
+.eea-post p{margin:.7em 0}
+.eea-hero svg{width:100%;height:auto;display:block;border-radius:10px}
+.eea-lead{font-size:1.08em;background:#f4f8fb;border-left:4px solid #1d4e74;padding:14px 18px;margin:18px 0;border-radius:0 8px 8px 0}
+.eea-formula{font-family:"Courier New",monospace;background:#0f2a44;color:#fff;padding:12px 16px;border-radius:8px;overflow-x:auto;font-size:.95em;margin:10px 0}
+.eea-cols{display:flex;flex-wrap:wrap;gap:14px;margin:14px 0}
+.eea-col{flex:1 1 260px;background:#fafbfc;border:1px solid #e1e7ec;border-radius:10px;padding:14px 16px}
+.eea-col h4{font-family:Arial,Helvetica,sans-serif;margin:0 0 6px;color:#0f2a44}
+.eea-sim{font-family:Arial,Helvetica,sans-serif;background:#ffffff;border:1px solid #d5dee6;border-radius:12px;padding:20px;margin:22px 0;box-shadow:0 2px 10px rgba(15,42,68,.06)}
+.eea-sim h3{margin-top:0}
+.eea-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.eea-field label{display:block;font-size:.8em;color:#52606d;margin-bottom:4px;font-weight:bold}
+.eea-field input,.eea-field select{width:100%;padding:9px 10px;border:1px solid #c3ccd5;border-radius:7px;font-size:1em;background:#fff;color:#1f2933}
+.eea-field small{display:block;font-size:.72em;color:#7b8794;margin-top:3px;line-height:1.3}
+.eea-btns{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.eea-btn{background:#1d4e74;color:#fff;border:none;border-radius:7px;padding:10px 18px;font-size:.95em;cursor:pointer}
+.eea-btn.eea-sec{background:#e6edf3;color:#1d4e74}
+.eea-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px;margin:18px 0}
+.eea-card{background:#f4f8fb;border-radius:9px;padding:10px 12px}
+.eea-card span{display:block;font-size:.72em;color:#52606d;text-transform:uppercase;letter-spacing:.03em}
+.eea-card b{display:block;font-size:1.2em;color:#0f2a44;margin-top:2px}
+.eea-card.eea-hl{background:#fff4dc}
+.eea-msg{font-size:.92em;background:#eef7ee;border:1px solid #cfe6cf;border-radius:8px;padding:10px 12px;margin:10px 0;color:#24502a}
+.eea-err{background:#fdecec;border-color:#f3c6c6;color:#8a1f1f}
+.eea-canvaswrap{position:relative;width:100%;margin:8px 0 4px}
+.eea-canvaswrap canvas{width:100%;height:300px;display:block}
+.eea-legend{font-size:.8em;color:#52606d;display:flex;flex-wrap:wrap;gap:14px;margin-bottom:6px}
+.eea-legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.eea-tablewrap{max-height:380px;overflow:auto;border:1px solid #e1e7ec;border-radius:8px;margin-top:10px}
+.eea-table{border-collapse:collapse;width:100%;font-size:.85em}
+.eea-table th{position:sticky;top:0;background:#0f2a44;color:#fff;padding:7px 8px;text-align:right;font-weight:normal}
+.eea-table th:first-child,.eea-table td:first-child{text-align:center}
+.eea-table td{padding:6px 8px;text-align:right;border-bottom:1px solid #eef1f4}
+.eea-table tr:nth-child(even) td{background:#fafbfc}
+.eea-compare{width:100%;border-collapse:collapse;font-size:.9em;margin-top:8px}
+.eea-compare th,.eea-compare td{padding:7px 8px;border-bottom:1px solid #e1e7ec;text-align:right}
+.eea-compare th:first-child,.eea-compare td:first-child{text-align:left}
+.eea-compare th{color:#52606d;font-weight:bold}
+.eea-author{margin:30px 0;padding:18px 20px;border:2px dashed #f2b84b;border-radius:12px;background:#fffaf0}
+.eea-author h3{margin-top:0;color:#8a5a00}
+.eea-author p{font-style:italic;color:#52606d}
+.eea-keys li{margin:.35em 0}
+@media (max-width:520px){.eea-post{font-size:16px}.eea-sim{padding:14px}.eea-canvaswrap canvas{height:240px}}
+</style>
+
+<div class="eea-hero">
+<svg role="img" aria-label="Simulador de amortización de préstamos — El Elefante Económico" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="eeaBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f2a44"/>
+      <stop offset="1" stop-color="#1d4e74"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#eeaBg)"/>
+  <g opacity="0.08" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="150" x2="1200" y2="150"/><line x1="0" y1="250" x2="1200" y2="250"/>
+    <line x1="0" y1="350" x2="1200" y2="350"/><line x1="0" y1="450" x2="1200" y2="450"/>
+    <line x1="0" y1="550" x2="1200" y2="550"/>
+  </g>
+  <text x="70" y="120" font-family="Georgia, serif" font-size="30" fill="#f2b84b" letter-spacing="3">EL ELEFANTE ECONÓMICO</text>
+  <text x="70" y="200" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="bold" fill="#ffffff">Simulador de</text>
+  <text x="70" y="272" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="bold" fill="#ffffff">amortización</text>
+  <text x="70" y="344" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="bold" fill="#ffffff">de préstamos</text>
+  <text x="70" y="410" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#cfe0ee">Sistema francés vs. alemán</text><text x="70" y="448" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#cfe0ee">Cuotas, intereses y saldo</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#ffffff">
+    <rect x="70" y="500" width="22" height="22" fill="#f2b84b"/><text x="104" y="519">Intereses</text>
+    <rect x="240" y="500" width="22" height="22" fill="#5fb3e6"/><text x="274" y="519">Capital amortizado</text>
+  </g>
+  
+  <g transform="translate(730,560)">
+    <g>
+      <rect x="0"   y="-220" width="36" height="150" fill="#f2b84b"/><rect x="0"   y="-70" width="36" height="70" fill="#5fb3e6"/>
+      <rect x="46"  y="-220" width="36" height="138" fill="#f2b84b"/><rect x="46"  y="-82" width="36" height="82" fill="#5fb3e6"/>
+      <rect x="92"  y="-220" width="36" height="124" fill="#f2b84b"/><rect x="92"  y="-96" width="36" height="96" fill="#5fb3e6"/>
+      <rect x="138" y="-220" width="36" height="108" fill="#f2b84b"/><rect x="138" y="-112" width="36" height="112" fill="#5fb3e6"/>
+      <rect x="184" y="-220" width="36" height="90" fill="#f2b84b"/><rect x="184" y="-130" width="36" height="130" fill="#5fb3e6"/>
+      <rect x="230" y="-220" width="36" height="70" fill="#f2b84b"/><rect x="230" y="-150" width="36" height="150" fill="#5fb3e6"/>
+      <rect x="276" y="-220" width="36" height="48" fill="#f2b84b"/><rect x="276" y="-172" width="36" height="172" fill="#5fb3e6"/>
+      <rect x="322" y="-220" width="36" height="25" fill="#f2b84b"/><rect x="322" y="-195" width="36" height="195" fill="#5fb3e6"/>
+      <rect x="368" y="-220" width="36" height="8" fill="#f2b84b"/><rect x="368" y="-212" width="36" height="212" fill="#5fb3e6"/>
+    </g>
+    <polyline points="18,-400 64,-370 110,-336 156,-298 202,-254 248,-204 294,-148 340,-84 386,-14" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="10 7"/>
+    <circle cx="18" cy="-400" r="6" fill="#ffffff"/><circle cx="386" cy="-14" r="6" fill="#ffffff"/>
+    <text x="40" y="-410" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#ffffff">Saldo de deuda</text>
+    <line x1="-10" y1="0" x2="420" y2="0" stroke="#ffffff" stroke-width="2" opacity="0.6"/>
+  </g>
+</svg>
+</div>
+
+<p class="eea-lead"><b>En pocas palabras:</b> un préstamo no se paga “de a partes iguales”. Cada cuota mezcla intereses y devolución de capital, y esa mezcla cambia mes a mes. En este post vemos cómo funcionan los sistemas de amortización francés y alemán, y te dejo un simulador para que pruebes tu propio préstamo: cuota, intereses totales, evolución de la deuda y cuánto te ahorrás si adelantás pagos.</p>
+
+<h2>¿Qué es amortizar un préstamo?</h2>
+<p>Amortizar es <b>devolver el capital</b> que te prestaron. Cada cuota que pagás tiene dos componentes:</p>
+<ul class="eea-keys">
+<li><b>Intereses:</b> el precio del dinero. Se calculan sobre el <i>saldo</i> que todavía debés.</li>
+<li><b>Amortización de capital:</b> la parte de la cuota que efectivamente reduce la deuda.</li>
+</ul>
+<p>Como los intereses se calculan sobre el saldo pendiente, al principio (cuando debés mucho) pagás más intereses, y a medida que el saldo baja, los intereses también bajan. La pregunta es qué se hace con esa diferencia: ¿se mantiene la cuota fija o se mantiene fija la amortización? Ahí aparecen los dos grandes sistemas.</p>
+
+<h2>Las tasas: TNA, TEM y TEA</h2>
+<p>Antes de simular hay que hablar el mismo idioma. Los bancos suelen informar una <b>TNA</b> (tasa nominal anual; en España, el <b>TIN</b>). Para calcular cuotas mensuales se usa la <b>TEM</b> (tasa efectiva mensual):</p>
+<div class="eea-formula">TEM = TNA / 12 &nbsp;&nbsp;&nbsp;&nbsp; TEA = (1 + TEM)<sup>12</sup> − 1</div>
+<p>La <b>TEA</b> (tasa efectiva anual) muestra lo que realmente cuesta el dinero al capitalizar mes a mes: una TNA del 12% equivale a una TEA del 12,68%. Y ojo: el costo total del préstamo (el <b>CFT</b> en Argentina, la <b>TAE</b> en España) suma además comisiones, seguros y gastos. Este simulador trabaja con la tasa pura; si querés comparar ofertas de distintos bancos, mirá siempre el CFT/TAE.</p>
+
+<h2>Sistema francés: cuota constante</h2>
+<p>Es el más usado en hipotecas y préstamos personales. La cuota es siempre la misma, pero por dentro va cambiando: al principio casi todo es interés y al final casi todo es capital.</p>
+<div class="eea-formula">Cuota = P · i / (1 − (1 + i)<sup>−n</sup>)</div>
+<p>Donde <b>P</b> es el capital, <b>i</b> la tasa mensual y <b>n</b> la cantidad de cuotas. Para un préstamo de 10.000 al 12% anual en 12 meses, la cuota es de 888,49. En la primera, 100 son intereses y 788,49 capital; en la última, solo 8,80 son intereses.</p>
+
+<h2>Sistema alemán: amortización constante</h2>
+<p>Acá lo fijo es la parte de capital: cada mes devolvés P/n. Los intereses se suman encima y, como el saldo baja, la cuota es <b>decreciente</b>.</p>
+<div class="eea-formula">Amortización = P / n &nbsp;&nbsp;&nbsp;&nbsp; Cuota<sub>t</sub> = P/n + Saldo<sub>t−1</sub> · i</div>
+<p>Con el mismo ejemplo, la primera cuota es de 933,33 y la última de 841,67.</p>
+
+<div class="eea-cols">
+<div class="eea-col"><h4>🇫🇷 Francés</h4>Cuota fija y previsible, más fácil de presupuestar. Arranca con cuotas más bajas, pero pagás <b>más intereses en total</b> porque devolvés el capital más despacio.</div>
+<div class="eea-col"><h4>🇩🇪 Alemán</h4>Primeras cuotas más altas (exige más espalda financiera al inicio), pero el capital baja más rápido y el <b>total de intereses es menor</b>.</div>
+</div>
+
+<h2>Simulador de amortización</h2>
+<p>Cargá los datos de tu préstamo. El simulador calcula el cuadro de amortización completo, compara ambos sistemas y te muestra el efecto de hacer un pago extra mensual (amortización anticipada con reducción de plazo).</p>
+
+<div class="eea-sim" id="eea-sim">
+<h3>📊 Simulá tu préstamo</h3>
+<div class="eea-grid">
+  <div class="eea-field"><label for="eea-p">Capital prestado</label><input id="eea-p" type="number" min="1" step="100" value="20000"></div>
+  <div class="eea-field"><label for="eea-r">Tasa nominal anual (%)</label><input id="eea-r" type="number" min="0" step="0.1" value="9"><small>TNA / TIN, sin gastos</small></div>
+  <div class="eea-field"><label for="eea-n">Plazo (meses)</label><input id="eea-n" type="number" min="1" max="600" step="1" value="60"></div>
+  <div class="eea-field"><label for="eea-s">Sistema</label><select id="eea-s"><option value="fr">Francés (cuota fija)</option><option value="de">Alemán (amortización fija)</option></select></div>
+  <div class="eea-field"><label for="eea-x">Pago extra mensual</label><input id="eea-x" type="number" min="0" step="10" value="0"><small>Opcional: reduce el plazo</small></div>
+  <div class="eea-field"><label for="eea-g">Ver cuadro</label><select id="eea-g"><option value="m">Mensual</option><option value="a">Anual (resumen)</option></select></div>
+</div>
+<div class="eea-btns">
+  <button class="eea-btn" id="eea-calc" type="button">Calcular</button>
+  <button class="eea-btn eea-sec" id="eea-ex" type="button">Ejemplo hipoteca</button>
+  <button class="eea-btn eea-sec" id="eea-ex2" type="button">Ejemplo préstamo PyME</button>
+</div>
+
+<div id="eea-out">
+  <div class="eea-cards" id="eea-cards"></div>
+  <div id="eea-msg"></div>
+  <h3>Composición de las cuotas y saldo de la deuda</h3>
+  <div class="eea-legend"><span><i style="background:#f2b84b"></i>Intereses</span><span><i style="background:#5fb3e6"></i>Capital</span><span><i style="background:#0f2a44;height:3px;vertical-align:3px"></i>Saldo (eje derecho)</span></div>
+  <div class="eea-canvaswrap"><canvas id="eea-chart"></canvas></div>
+  <h3>Francés vs. alemán con estos datos</h3>
+  <table class="eea-compare" id="eea-cmp"></table>
+  <h3>Cuadro de amortización</h3>
+  <div class="eea-tablewrap"><table class="eea-table" id="eea-table"></table></div>
+</div>
+</div>
+
+<h2>Cómo leer los resultados</h2>
+<ul class="eea-keys">
+<li><b>Mirá la proporción de intereses en las primeras cuotas.</b> En un préstamo largo con sistema francés, durante los primeros años la mayor parte de lo que pagás son intereses. Por eso cancelar anticipadamente al principio rinde mucho más que hacerlo al final.</li>
+<li><b>El pago extra es la palanca más potente.</b> Probá agregar un pequeño monto mensual: verás cuántos meses y cuántos intereses te ahorrás. Antes de hacerlo, revisá si tu contrato cobra comisión por amortización anticipada.</li>
+<li><b>Francés no es “peor” que alemán.</b> Pagás más intereses porque tenés el dinero prestado durante más tiempo. Si tu flujo de caja inicial es ajustado (típico en PyMEs que recién invierten), la cuota fija puede ser la opción sensata.</li>
+<li><b>Relación cuota/ingreso.</b> Como regla práctica, que la cuota no supere el 30–35% de tus ingresos netos (o, en una empresa, que el flujo de caja operativo la cubra con holgura).</li>
+</ul>
+
+<h2>Para la PyME: el préstamo dentro del flujo de fondos</h2>
+<p>En la contabilidad, solo los intereses son gasto (van al resultado); la amortización de capital reduce el pasivo, pero no es gasto. Sin embargo, <b>las dos salen de la caja</b>. Por eso un préstamo puede no afectar mucho el resultado y, aun así, ahogar la tesorería. Usá el cuadro de amortización como insumo de tu flujo de caja proyectado y de tu análisis de capital de trabajo: separá intereses y capital, y verificá que cada mes el flujo operativo alcance para cubrir la cuota completa.</p>
+
+<div class="eea-author">
+<h3>✍️ Comentarios del autor</h3>
+<p>En la materia cálculo financiero, uno de los primeros temas que se estudian son los mencionados en este post. Por otro lado, recuerdo a un amigo que me pidió, hace ya más de 10 años, una forma de medir las cuotas de un préstamo que tenía que devolver. Y le pasé un cuadro en excel aplicando el sistema francés y la tasa pactada con el prestador. En esta ocasión, no sólo les dejo un simulador, sino también el excel asociado. Para descargarlo pueden pinchar sobre el siguiente link:</p>
+  <p style="font-style:normal;color:#1f2933">📥 <b>Descargá el simulador en Excel:</b> con el cuadro de amortización mes a mes, la comparación francés vs. alemán, el efecto del pago extra y el gráfico, todo con fórmulas para que lo adaptes a tu préstamo.</p>
+<p style="font-style:normal"><a href="https://docs.google.com/spreadsheets/d/1WyOyc_f3PPqZLHCtqNvrBUEAxrCFeWJq/edit?usp=sharing&ouid=105349212690548031888&rtpof=true&sd=true" target="_blank" rel="noopener" style="display:inline-block;background:#1d4e74;color:#ffffff;text-decoration:none;padding:10px 18px;border-radius:7px;font-family:Arial,Helvetica,sans-serif;font-size:.95em">Descargar Excel</a></p>
+</div>
+</div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id);};
+  var grp=function(s){return s.replace(/\B(?=(\d{3})+(?!\d))/g,'.');};
+  var fmt=function(v){var neg=v<0,s=Math.abs(v).toFixed(2).split('.');return (neg?'−':'')+grp(s[0])+','+s[1];};
+  var fmt0=function(v){return grp(String(Math.round(v)));};
+
+  function schedule(P,tna,n,sys,extra){
+    var i=tna/100/12, rows=[], saldo=P, cuotaFr, amortDe=P/n, t=0, eps=1e-6;
+    if(i===0){cuotaFr=P/n;}else{cuotaFr=P*i/(1-Math.pow(1+i,-n));}
+    while(saldo>eps && t<n){
+      t++;
+      var interes=saldo*i, amort, cuota;
+      if(sys==='fr'){amort=cuotaFr-interes;}else{amort=amortDe;}
+      amort+=extra;
+      if(amort>saldo || t===n){amort=saldo;}
+      cuota=interes+amort;
+      saldo=saldo-amort; if(saldo<eps)saldo=0;
+      rows.push({t:t,cuota:cuota,interes:interes,amort:amort,saldo:saldo});
+    }
+    var totI=0,totC=0; for(var k=0;k<rows.length;k++){totI+=rows[k].interes;totC+=rows[k].cuota;}
+    return {rows:rows,totI:totI,totC:totC,cuotaFr:cuotaFr,i:i};
+  }
+
+  function annual(rows){
+    var out=[];
+    for(var k=0;k<rows.length;k++){
+      var y=Math.floor((rows[k].t-1)/12);
+      if(!out[y])out[y]={t:y+1,cuota:0,interes:0,amort:0,saldo:0};
+      out[y].cuota+=rows[k].cuota; out[y].interes+=rows[k].interes; out[y].amort+=rows[k].amort; out[y].saldo=rows[k].saldo;
+    }
+    return out;
+  }
+
+  function draw(rows,P,annualMode){
+    var c=$('eea-chart'), dpr=window.devicePixelRatio||1, W=c.clientWidth, H=c.clientHeight;
+    c.width=W*dpr; c.height=H*dpr;
+    var g=c.getContext('2d'); g.setTransform(dpr,0,0,dpr,0,0); g.clearRect(0,0,W,H);
+    var data=annualMode?annual(rows):rows;
+    var L=58,R=62,T=14,B=30, pw=W-L-R, ph=H-T-B;
+    var maxC=0; for(var k=0;k<data.length;k++){if(data[k].cuota>maxC)maxC=data[k].cuota;}
+    maxC=maxC*1.08||1;
+    g.font='11px Arial'; g.fillStyle='#7b8794'; g.strokeStyle='#eef1f4'; g.lineWidth=1;
+    for(var q=0;q<=4;q++){
+      var yy=T+ph-ph*q/4; g.beginPath(); g.moveTo(L,yy); g.lineTo(L+pw,yy); g.stroke();
+      g.textAlign='right'; g.fillText(fmt0(maxC*q/4),L-6,yy+4);
+      g.textAlign='left'; g.fillText(fmt0(P*q/4),L+pw+6,yy+4);
+    }
+    var n=data.length, slot=pw/n, bw=Math.max(1,slot*0.72);
+    for(var k2=0;k2<n;k2++){
+      var d=data[k2], x=L+k2*slot+(slot-bw)/2;
+      var hA=ph*d.amort/maxC, hI=ph*d.interes/maxC;
+      g.fillStyle='#5fb3e6'; g.fillRect(x,T+ph-hA,bw,hA);
+      g.fillStyle='#f2b84b'; g.fillRect(x,T+ph-hA-hI,bw,hI);
+    }
+    g.strokeStyle='#0f2a44'; g.lineWidth=2.2; g.beginPath();
+    g.moveTo(L,T+ph-ph*1);
+    for(var k3=0;k3<n;k3++){var xs=L+(k3+1)*slot; g.lineTo(xs,T+ph-ph*data[k3].saldo/P);}
+    g.stroke();
+    g.fillStyle='#7b8794'; g.textAlign='center';
+    var step=Math.ceil(n/12);
+    for(var k4=0;k4<n;k4+=step){g.fillText(String(data[k4].t),L+k4*slot+slot/2,H-12);}
+    g.textAlign='left'; g.fillText(annualMode?'Año':'Mes',4,H-12);
+  }
+
+  function run(){
+    var P=parseFloat($('eea-p').value), tna=parseFloat($('eea-r').value), n=parseInt($('eea-n').value,10);
+    var sys=$('eea-s').value, extra=parseFloat($('eea-x').value)||0, mode=$('eea-g').value;
+    var msg=$('eea-msg');
+    if(!(P>0)||!(tna>=0)||!(n>=1)||n>600||extra<0){
+      msg.innerHTML='<div class="eea-msg eea-err">Revisá los datos: capital mayor a 0, tasa no negativa y plazo entre 1 y 600 meses.</div>';
+      return;
+    }
+    var s=schedule(P,tna,n,sys,extra), base=schedule(P,tna,n,sys,0);
+    var r=s.rows, tea=(Math.pow(1+s.i,12)-1)*100;
+    var cards=[
+      ['Primera cuota',fmt(r[0].cuota),true],
+      ['Última cuota',fmt(r[r.length-1].cuota),false],
+      ['Total de intereses',fmt(s.totI),true],
+      ['Total pagado',fmt(s.totC),false],
+      ['Plazo efectivo',r.length+' meses',false],
+      ['TEA',tea.toFixed(2).replace('.',',')+'%<small style="display:block;font-size:.6em;font-weight:normal;color:#52606d">TEM '+(s.i*100).toFixed(3).replace('.',',')+'%</small>',false]
+    ];
+    var h=''; for(var k=0;k<cards.length;k++){h+='<div class="eea-card'+(cards[k][2]?' eea-hl':'')+'"><span>'+cards[k][0]+'</span><b>'+cards[k][1]+'</b></div>';}
+    $('eea-cards').innerHTML=h;
+
+    var m='';
+    var pctI=r[0].interes/r[0].cuota*100;
+    m+='En la primera cuota, el <b>'+pctI.toFixed(1).replace('.',',')+'%</b> son intereses. Por cada 100 prestados, devolvés en total <b>'+fmt(s.totC/P*100)+'</b>.';
+    if(extra>0){
+      m+='<br>Con un pago extra de '+fmt(extra)+' al mes terminás en <b>'+r.length+' meses</b> en lugar de '+base.rows.length+' y te ahorrás <b>'+fmt(base.totI-s.totI)+'</b> de intereses.';
+    }
+    msg.innerHTML='<div class="eea-msg">'+m+'</div>';
+
+    var fr=schedule(P,tna,n,'fr',extra), de=schedule(P,tna,n,'de',extra);
+    $('eea-cmp').innerHTML='<tr><th></th><th>Francés</th><th>Alemán</th><th>Diferencia</th></tr>'+
+      '<tr><td>Primera cuota</td><td>'+fmt(fr.rows[0].cuota)+'</td><td>'+fmt(de.rows[0].cuota)+'</td><td>'+fmt(de.rows[0].cuota-fr.rows[0].cuota)+'</td></tr>'+
+      '<tr><td>Última cuota</td><td>'+fmt(fr.rows[fr.rows.length-1].cuota)+'</td><td>'+fmt(de.rows[de.rows.length-1].cuota)+'</td><td>'+fmt(de.rows[de.rows.length-1].cuota-fr.rows[fr.rows.length-1].cuota)+'</td></tr>'+
+      '<tr><td>Total de intereses</td><td>'+fmt(fr.totI)+'</td><td>'+fmt(de.totI)+'</td><td>'+fmt(de.totI-fr.totI)+'</td></tr>'+
+      '<tr><td>Plazo efectivo</td><td>'+fr.rows.length+' meses</td><td>'+de.rows.length+' meses</td><td></td></tr>';
+
+    var annualMode=(mode==='a'), data=annualMode?annual(r):r;
+    var t='<tr><th>'+(annualMode?'Año':'Mes')+'</th><th>Cuota'+(annualMode?'s del año':'')+'</th><th>Intereses</th><th>Capital</th><th>Saldo</th></tr>';
+    for(var j=0;j<data.length;j++){var d=data[j]; t+='<tr><td>'+d.t+'</td><td>'+fmt(d.cuota)+'</td><td>'+fmt(d.interes)+'</td><td>'+fmt(d.amort)+'</td><td>'+fmt(d.saldo)+'</td></tr>';}
+    t+='<tr><td><b>Total</b></td><td><b>'+fmt(s.totC)+'</b></td><td><b>'+fmt(s.totI)+'</b></td><td><b>'+fmt(P)+'</b></td><td></td></tr>';
+    $('eea-table').innerHTML=t;
+
+    draw(r,P,annualMode||r.length>72);
+  }
+
+  $('eea-calc').onclick=run;
+  $('eea-ex').onclick=function(){$('eea-p').value=180000;$('eea-r').value=3.2;$('eea-n').value=300;$('eea-s').value='fr';$('eea-x').value=0;$('eea-g').value='a';run();};
+  $('eea-ex2').onclick=function(){$('eea-p').value=50000;$('eea-r').value=7.5;$('eea-n').value=36;$('eea-s').value='de';$('eea-x').value=0;$('eea-g').value='m';run();};
+  var ids=['eea-p','eea-r','eea-n','eea-s','eea-x','eea-g'];
+  for(var k=0;k<ids.length;k++){$(ids[k]).onchange=run;}
+  var to; window.addEventListener('resize',function(){clearTimeout(to);to=setTimeout(run,150);});
+  run();
+})();
+</script>
+</div><div class="blogger-post-footer">El Elefante Económico</div></article>
+  <hr>
+  <p><a href="https://elelefanteeconomico.blogspot.com/2026/12/simulador-y-excel-de-amortizacion-de.html" target="_blank">Ver en el blog original</a></p>
+</body>
+</html>
