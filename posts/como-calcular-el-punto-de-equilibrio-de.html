@@ -1,0 +1,203 @@
+---
+---
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¿Cómo Calcular el Punto de Equilibrio de tu Negocio? — El Elefante Económico</title>
+  <meta name="description" content="¿Cómo Calcular el Punto de Equilibrio de tu Negocio?">
+  <link rel="canonical" href="https://elelefanteeconomico.blogspot.com/2026/12/como-calcular-el-punto-de-equilibrio-de.html">
+  <meta property="og:title" content="¿Cómo Calcular el Punto de Equilibrio de tu Negocio?">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://elefante-economico.github.io/elefante-economico/posts/como-calcular-el-punto-de-equilibrio-de.html">
+  <style>
+    body { font-family: "Segoe UI", Roboto, Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #222; line-height: 1.6; }
+    a { color: #0056b3; }
+    .meta { color: #666; font-size: 0.9rem; margin-bottom: 30px; }
+  </style>
+</head>
+<body>
+  <p><a href="../">← Volver al índice</a></p>
+  <h1>¿Cómo Calcular el Punto de Equilibrio de tu Negocio?</h1>
+  <p class="meta">11 de December de 2026 · Cálculo del Punto de Equilibrio</p>
+  <article><!--
+  POST: Cómo calcular el punto de equilibrio (paso a paso)
+  Blog: El Elefante Económico
+  Descripción de búsqueda (Blogger > Descripción de búsqueda, máx. ~150 caracteres):
+  Cómo calcular el punto de equilibrio de tu negocio, en unidades y en euros, con un ejemplo resuelto, margen de seguridad y varios productos.
+  Etiquetas sugeridas: punto de equilibrio, costos, PyMEs, finanzas empresariales, contabilidad de gestión
+  Imagen de portada: subir "punto-de-equilibrio-portada.png" al inicio del post (Blogger la usa como miniatura).
+-->
+<style>
+.pe-post{font-family:Georgia,"Times New Roman",serif;font-size:17px;line-height:1.7;color:#222;max-width:760px;margin:0 auto}
+.pe-post h2{font-family:Arial,Helvetica,sans-serif;font-size:1.35em;color:#1f3b57;margin:1.8em 0 .5em;border-bottom:2px solid #e3e8ee;padding-bottom:.25em}
+.pe-post h3{font-family:Arial,Helvetica,sans-serif;font-size:1.1em;color:#1f3b57;margin:1.4em 0 .4em}
+.pe-post p{margin:.7em 0}
+.pe-lead{font-size:1.08em;color:#333;border-left:4px solid #c0392b;padding:.2em 0 .2em 1em;margin:1.2em 0}
+.pe-formula{font-family:"Courier New",monospace;background:#f4f6f9;border:1px solid #dde3ea;border-radius:6px;padding:.8em 1em;margin:1em 0;text-align:center;font-size:1.02em;color:#1f3b57}
+.pe-table{border-collapse:collapse;width:100%;margin:1em 0;font-family:Arial,Helvetica,sans-serif;font-size:.92em}
+.pe-table th{background:#1f3b57;color:#fff;text-align:left;padding:.55em .7em}
+.pe-table td{border-bottom:1px solid #e3e8ee;padding:.5em .7em}
+.pe-table td.num,.pe-table th.num{text-align:right}
+.pe-table tr.pe-total td{font-weight:bold;background:#f4f6f9}
+.pe-box{background:#fbf7ef;border:1px solid #ecdcb8;border-radius:8px;padding:1em 1.2em;margin:1.3em 0}
+.pe-box strong{color:#8a5a00}
+.pe-steps{counter-reset:pe;list-style:none;padding:0}
+.pe-steps li{counter-increment:pe;position:relative;padding:.4em 0 .4em 2.6em;margin:.3em 0}
+.pe-steps li:before{content:counter(pe);position:absolute;left:0;top:.35em;width:1.8em;height:1.8em;border-radius:50%;background:#c0392b;color:#fff;font-family:Arial,sans-serif;font-weight:bold;text-align:center;line-height:1.8em;font-size:.9em}
+.pe-figure{margin:1.5em 0;text-align:center}
+.pe-figure svg{max-width:100%;height:auto}
+.pe-figure figcaption{font-family:Arial,sans-serif;font-size:.85em;color:#666;margin-top:.4em}
+.pe-author{margin:2.5em 0 1em;border:2px dashed #1f3b57;border-radius:10px;padding:1.1em 1.3em;background:#f7f9fc}
+.pe-author h3{margin-top:0}
+.pe-author .pe-placeholder{color:#888;font-style:italic}
+.pe-note{font-family:Arial,sans-serif;font-size:.85em;color:#666}
+</style>
+
+<div class="pe-post">
+
+<p class="pe-lead">¿Cuánto tengo que vender para no perder dinero? Es probablemente la pregunta más importante que se hace quien dirige un negocio, y tiene una respuesta concreta: el <strong>punto de equilibrio</strong>. En este post vemos cómo calcularlo paso a paso, con un ejemplo resuelto que cualquiera puede replicar con una calculadora.</p>
+
+<h2>¿Qué es el punto de equilibrio?</h2>
+<p>El punto de equilibrio (en inglés, <em>break-even point</em>) es el nivel de ventas en el que los ingresos cubren exactamente todos los costos. En ese punto el resultado es cero: no hay ganancia ni pérdida. Por debajo, el negocio pierde; por encima, cada venta adicional empieza a dejar beneficio.</p>
+<p>Se puede expresar de dos formas:</p>
+<ul>
+  <li><strong>En unidades:</strong> cuántos productos o servicios hay que vender.</li>
+  <li><strong>En euros:</strong> cuánto hay que facturar.</li>
+</ul>
+
+<h2>Paso 1: separar costos fijos y variables</h2>
+<p>Todo el cálculo depende de clasificar bien los costos. Es el paso donde más errores se cometen.</p>
+<ul>
+  <li><strong>Costos fijos:</strong> se pagan igual vendas mucho o poco, dentro de un rango normal de actividad. Alquiler, sueldos de estructura, seguros, cuotas de software, amortizaciones, intereses de préstamos.</li>
+  <li><strong>Costos variables:</strong> crecen con cada unidad vendida. Materia prima, mercadería, packaging, comisiones de venta, comisiones de la pasarela de pago, envíos.</li>
+</ul>
+<div class="pe-box"><strong>Ojo con los costos mixtos.</strong> La luz o el teléfono suelen tener una parte fija (el cargo base) y una variable (el consumo). Si el peso es pequeño, se pueden tratar como fijos; si es grande, conviene separarlos.</div>
+
+<h2>Paso 2: calcular el margen de contribución</h2>
+<p>El margen de contribución es lo que deja cada unidad vendida una vez descontado su costo variable. Ese dinero es el que "contribuye" a pagar los costos fijos y, cuando ya están cubiertos, a generar beneficio.</p>
+<div class="pe-formula">Margen de contribución unitario = Precio de venta − Costo variable unitario</div>
+<p>También es útil expresarlo como porcentaje del precio, lo que se llama <strong>ratio de contribución</strong>:</p>
+<div class="pe-formula">Ratio de contribución = Margen de contribución unitario ÷ Precio de venta</div>
+
+<h2>Paso 3: aplicar la fórmula</h2>
+<div class="pe-formula">Punto de equilibrio (unidades) = Costos fijos ÷ Margen de contribución unitario</div>
+<div class="pe-formula">Punto de equilibrio (euros) = Costos fijos ÷ Ratio de contribución</div>
+<p>La lógica es sencilla: si cada unidad aporta un margen determinado, hay que vender tantas unidades como hagan falta para juntar el total de los costos fijos.</p>
+
+<h2>Ejemplo resuelto: una panadería de barrio</h2>
+<p>Supongamos una panadería con estos costos fijos mensuales:</p>
+<table class="pe-table">
+  <tr><th>Costo fijo</th><th class="num">€ / mes</th></tr>
+  <tr><td>Alquiler del local</td><td class="num">2.000</td></tr>
+  <tr><td>Sueldos y cargas sociales</td><td class="num">3.200</td></tr>
+  <tr><td>Servicios (luz, agua, internet)</td><td class="num">500</td></tr>
+  <tr><td>Seguros y otros</td><td class="num">300</td></tr>
+  <tr class="pe-total"><td>Total costos fijos</td><td class="num">6.000</td></tr>
+</table>
+<p>Para simplificar, empecemos con un único producto: una barra de pan que se vende a <strong>2,50 €</strong> y cuyo costo variable (harina, levadura, energía del horno, bolsa) es de <strong>1,00 €</strong>.</p>
+
+<h3>Cálculo</h3>
+<ul>
+  <li>Margen de contribución unitario = 2,50 − 1,00 = <strong>1,50 €</strong></li>
+  <li>Ratio de contribución = 1,50 ÷ 2,50 = <strong>60 %</strong></li>
+  <li>Punto de equilibrio en unidades = 6.000 ÷ 1,50 = <strong>4.000 barras al mes</strong></li>
+  <li>Punto de equilibrio en euros = 6.000 ÷ 0,60 = <strong>10.000 € al mes</strong></li>
+</ul>
+<p>Con 4.000 barras vendidas, la panadería factura 10.000 €, paga 4.000 € de costos variables y 6.000 € de costos fijos. Resultado: cero. Si abre 26 días al mes, necesita vender unas <strong>154 barras por día</strong> solo para no perder.</p>
+
+<figure class="pe-figure">
+<svg viewBox="0 0 700 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gráfico del punto de equilibrio: la recta de ingresos cruza la de costos totales en 4.000 unidades y 10.000 euros">
+  <rect width="700" height="400" fill="#ffffff"/>
+  <!-- ejes: x 0..8000 -> 80..600 ; y 0..20000 -> 340..40 -->
+  <polygon points="80,250 340,190 80,340" fill="#c0392b" opacity="0.10"/>
+  <polygon points="340,190 600,40 600,130" fill="#27ae60" opacity="0.13"/>
+  <g stroke="#e3e8ee" stroke-width="1">
+    <line x1="80" y1="265" x2="600" y2="265"/><line x1="80" y1="190" x2="600" y2="190"/>
+    <line x1="80" y1="115" x2="600" y2="115"/><line x1="80" y1="40" x2="600" y2="40"/>
+  </g>
+  <line x1="80" y1="340" x2="600" y2="340" stroke="#333" stroke-width="1.5"/>
+  <line x1="80" y1="340" x2="80" y2="30" stroke="#333" stroke-width="1.5"/>
+  <g font-family="Arial,sans-serif" font-size="12" fill="#555" text-anchor="end">
+    <text x="72" y="344">0</text><text x="72" y="269">5.000</text><text x="72" y="194">10.000</text>
+    <text x="72" y="119">15.000</text><text x="72" y="44">20.000</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="12" fill="#555" text-anchor="middle">
+    <text x="80" y="358">0</text><text x="210" y="358">2.000</text><text x="340" y="358">4.000</text>
+    <text x="470" y="358">6.000</text><text x="600" y="358">8.000</text>
+  </g>
+  <text x="340" y="385" font-family="Arial,sans-serif" font-size="13" fill="#333" text-anchor="middle">Unidades vendidas por mes</text>
+  <text x="22" y="190" font-family="Arial,sans-serif" font-size="13" fill="#333" text-anchor="middle" transform="rotate(-90 22 190)">Euros</text>
+  <line x1="80" y1="250" x2="600" y2="250" stroke="#7f8c8d" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="80" y1="250" x2="600" y2="130" stroke="#c0392b" stroke-width="3"/>
+  <line x1="80" y1="340" x2="600" y2="40" stroke="#1f3b57" stroke-width="3"/>
+  <line x1="340" y1="190" x2="340" y2="340" stroke="#333" stroke-width="1" stroke-dasharray="3 3"/>
+  <circle cx="340" cy="190" r="7" fill="#f1c40f" stroke="#333" stroke-width="1.5"/>
+  <g font-family="Arial,sans-serif" font-size="13" font-weight="bold">
+    <text x="300" y="160" fill="#333" text-anchor="end">Punto de equilibrio</text>
+    <text x="300" y="176" fill="#333" text-anchor="end" font-weight="normal">4.000 u · 10.000 €</text>
+    <text x="606" y="44" fill="#1f3b57">Ingresos</text>
+    <text x="606" y="134" fill="#c0392b">Costos</text>
+    <text x="606" y="148" fill="#c0392b">totales</text>
+    <text x="606" y="254" fill="#7f8c8d">Costos fijos</text>
+    <text x="520" y="105" fill="#27ae60">Ganancia</text>
+    <text x="92" y="288" fill="#c0392b">Pérdida</text>
+  </g>
+</svg>
+<figcaption>La recta de ingresos (azul) empieza en cero; la de costos totales (roja) empieza en 6.000 € porque los costos fijos existen aunque no se venda nada. Se cruzan en el punto de equilibrio.</figcaption>
+</figure>
+
+<h2>Paso 4: ¿y si quiero ganar dinero? Punto de equilibrio con beneficio objetivo</h2>
+<p>Nadie monta un negocio para quedar en cero. Si la panadería quiere ganar <strong>1.500 € al mes</strong>, basta con sumar ese objetivo a los costos fijos:</p>
+<div class="pe-formula">Unidades necesarias = (Costos fijos + Beneficio deseado) ÷ Margen de contribución unitario</div>
+<p>(6.000 + 1.500) ÷ 1,50 = <strong>5.000 barras</strong>, es decir, <strong>12.500 €</strong> de facturación mensual.</p>
+<p class="pe-note">Si el beneficio objetivo es después de impuestos, primero hay que llevarlo a antes de impuestos: beneficio antes de impuestos = beneficio neto deseado ÷ (1 − tasa del impuesto).</p>
+
+<h2>Paso 5: medir el margen de seguridad</h2>
+<p>El margen de seguridad indica cuánto pueden caer las ventas actuales antes de entrar en pérdidas. Es un termómetro del riesgo del negocio.</p>
+<div class="pe-formula">Margen de seguridad = (Ventas actuales − Ventas de equilibrio) ÷ Ventas actuales</div>
+<p>Si la panadería vende hoy 5.500 barras al mes: (5.500 − 4.000) ÷ 5.500 = <strong>27,3 %</strong>. Las ventas podrían bajar algo más de un cuarto antes de empezar a perder dinero. Un margen por debajo del 10 % es una señal de alerta: cualquier mal mes deja al negocio en rojo.</p>
+
+<h2>Paso 6: cuando vendés más de un producto</h2>
+<p>Casi ningún negocio vende un único producto. En ese caso se usa un <strong>margen de contribución ponderado</strong> según la mezcla de ventas (qué porcentaje de las unidades representa cada producto).</p>
+<table class="pe-table">
+  <tr><th>Producto</th><th class="num">Precio</th><th class="num">Costo var.</th><th class="num">Margen unit.</th><th class="num">% del mix</th><th class="num">Margen ponderado</th></tr>
+  <tr><td>Pan</td><td class="num">2,50</td><td class="num">1,00</td><td class="num">1,50</td><td class="num">60 %</td><td class="num">0,90</td></tr>
+  <tr><td>Bollería</td><td class="num">1,80</td><td class="num">0,60</td><td class="num">1,20</td><td class="num">30 %</td><td class="num">0,36</td></tr>
+  <tr><td>Tartas (porción grande)</td><td class="num">15,00</td><td class="num">6,00</td><td class="num">9,00</td><td class="num">10 %</td><td class="num">0,90</td></tr>
+  <tr class="pe-total"><td colspan="5">Margen de contribución ponderado</td><td class="num">2,16</td></tr>
+</table>
+<p>Punto de equilibrio total = 6.000 ÷ 2,16 ≈ <strong>2.778 unidades</strong>, que se reparten según el mix: unas 1.667 barras de pan, 833 piezas de bollería y 278 tartas. En facturación, son unos <strong>9.833 €</strong>.</p>
+<p>Fijate en algo interesante: las tartas son solo el 10 % de las unidades, pero aportan tanto margen como todo el pan. <strong>Cambiar el mix hacia productos de mayor margen baja el punto de equilibrio</strong> sin tocar un solo costo.</p>
+
+<h2>Resumen: el cálculo en seis pasos</h2>
+<ol class="pe-steps">
+  <li>Listá todos los costos del mes y separalos en fijos y variables.</li>
+  <li>Calculá el margen de contribución de cada producto (precio − costo variable).</li>
+  <li>Dividí los costos fijos por el margen unitario (unidades) o por el ratio de contribución (euros).</li>
+  <li>Sumá el beneficio que querés obtener para saber cuánto vender de verdad.</li>
+  <li>Compará con tus ventas actuales para obtener el margen de seguridad.</li>
+  <li>Si tenés varios productos, ponderá los márgenes según tu mezcla de ventas.</li>
+</ol>
+
+<h2>Las limitaciones del modelo</h2>
+<p>El punto de equilibrio es una herramienta potente, pero descansa sobre supuestos que conviene tener presentes:</p>
+<ul>
+  <li><strong>Linealidad:</strong> supone que el precio y el costo variable por unidad son constantes. En la realidad hay descuentos por volumen, ofertas y compras mayoristas más baratas.</li>
+  <li><strong>Costos fijos "fijos" solo en un rango:</strong> si la panadería duplica sus ventas, probablemente necesite otro empleado u otro horno. Los costos fijos suben a saltos.</li>
+  <li><strong>Mix estable:</strong> en el caso multiproducto, si la mezcla de ventas cambia, el punto de equilibrio también cambia.</li>
+  <li><strong>No es caja:</strong> el cálculo es económico, no financiero. Un negocio puede estar por encima del equilibrio y aun así quedarse sin liquidez si cobra a 90 días y paga a 30.</li>
+</ul>
+<p>Por eso conviene recalcularlo cada vez que cambian los precios, los costos o la estructura del negocio, y usarlo junto con el flujo de caja.</p>
+
+<div class="pe-author">
+  <h3>Comentarios del autor</h3>
+  <p class="pe-placeholder">Este ejercicio sirve para practicar el lado de los costos del pricing, pero no reemplaza el análisis de demanda. Lo que sí te permite practicar: El precio piso. La sensibilidad del punto de equilibrio al precio. Cuánto volumen podés perder (o tenés que ganar) al cambiar el precio. Pricing por mix. Lo que no cubre: La demanda. La competencia y el valor percibido. Precios dinámicos o psicológicos.</p>
+</div>
+
+</div><div class="blogger-post-footer">El Elefante Económico</div></article>
+  <hr>
+  <p><a href="https://elelefanteeconomico.blogspot.com/2026/12/como-calcular-el-punto-de-equilibrio-de.html" target="_blank">Ver en el blog original</a></p>
+</body>
+</html>
