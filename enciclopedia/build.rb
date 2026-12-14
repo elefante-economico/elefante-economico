@@ -1,10 +1,10 @@
 # Genera las páginas estáticas de la Enciclopedia de Datos a partir de los CSV de data/.
 # Uso: ruby enciclopedia/build.rb   (desde la raíz del repo o desde enciclopedia/)
 #
-# Para sumar una sección nueva:
-#   1. Crear data/<seccion>.csv con, como mínimo, las columnas anio, fuente y url.
-#   2. Agregar la sección en SECCIONES (más abajo) con sus columnas.
-#   3. Hacer push: el workflow "Enciclopedia" regenera las páginas solo.
+# Para sumar datos: editar el CSV correspondiente en data/ y hacer push
+# (el workflow "Enciclopedia de Datos" regenera las páginas solo).
+# Para sumar una sección o una tabla: crear data/<nombre>.csv (con, como mínimo, las
+# columnas anio, fuente y url) y agregarla en SECCIONES, más abajo.
 
 require 'csv'
 require 'erb'
@@ -27,65 +27,153 @@ def leer(nombre)
   CSV.read(File.join(DIR, 'data', "#{nombre}.csv"), headers: true, encoding: 'UTF-8').map(&:to_h)
 end
 
-PAISES = leer('paises')
-POB    = PAISES.to_h { |p| [p['iso3'], p['poblacion'].to_i] }
+PAISES    = leer('paises')
+POB       = PAISES.to_h { |p| [p['iso3'], p['poblacion'].to_i] }
 POB_MUNDO = 8_215_424_893 # Banco Mundial, WDI, 2025 (código WLD)
+CANCHA_M2 = 105 * 68      # cancha de fútbol reglamentaria FIFA: 7.140 m²
 
-# Cada columna: clave del CSV (o :calculada), etiqueta, tipo (:texto, :numero, :fuente, :nota)
+MUNDIALES = leer('mundiales')
+PROMEDIO_MUNDIALES = MUNDIALES.sum { |m| m['goles'].to_f } / MUNDIALES.sum { |m| m['partidos'].to_f }
+
+# Columnas: [clave, etiqueta, tipo]; tipo = :texto, :numero, :fuente o :nota.
 SECCIONES = [
   {
     slug: 'estadios', icono: '🏟️', titulo: 'Estadios',
-    descripcion: 'Los estadios más grandes y conocidos del mundo, con su capacidad de espectadores.',
-    intro: 'Capacidad actual de los estadios más grandes o emblemáticos del mundo. La capacidad es la ' \
-           'cifra oficial o la más reciente publicada; no es el récord de asistencia, que figura en las notas ' \
-           'cuando se conoce. La columna de equivalencia compara cada estadio con la población de su país.',
-    orden: ['capacidad', :desc],
-    filas: -> {
-      leer('estadios').map do |r|
-        pob = POB[r['iso3']]
-        r.merge('hab_por_lugar' => pob ? (pob.to_f / r['capacidad'].to_i).round : nil)
-      end
-    },
-    columnas: [
-      ['estadio', 'Estadio', :texto],
-      ['ciudad', 'Ciudad', :texto],
-      ['pais', 'País', :texto],
-      ['deporte', 'Deporte principal', :texto],
-      ['capacidad', 'Capacidad (espectadores)', :numero],
-      ['hab_por_lugar', 'Habitantes del país por lugar', :numero],
-      ['fuente', 'Fuente', :fuente],
-      ['anio', 'Año', :texto],
-      ['nota', 'Notas', :nota]
-    ],
-    pie: '“Habitantes del país por lugar” = población del país (Banco Mundial, 2025) ÷ capacidad del estadio. ' \
-         'Ejemplo: si da 100, hace falta 1 de cada 100 habitantes del país para llenarlo.'
+    descripcion: 'Los 50 estadios más grandes o emblemáticos del mundo, con su capacidad de espectadores.',
+    tablas: [{
+      csv: 'estadios',
+      intro: 'Capacidad actual de los estadios más grandes o emblemáticos del mundo. La capacidad es la ' \
+             'cifra oficial o la más reciente publicada; no es el récord de asistencia, que figura en las notas ' \
+             'cuando se conoce. La columna de equivalencia compara cada estadio con la población de su país.',
+      orden: ['capacidad', :desc],
+      filas: -> {
+        leer('estadios').map do |r|
+          pob = POB[r['iso3']]
+          r.merge('hab_por_lugar' => pob ? (pob.to_f / r['capacidad'].to_i).round : nil)
+        end
+      },
+      columnas: [
+        ['estadio', 'Estadio', :texto], ['ciudad', 'Ciudad', :texto], ['pais', 'País', :texto],
+        ['deporte', 'Deporte principal', :texto], ['capacidad', 'Capacidad (espectadores)', :numero],
+        ['hab_por_lugar', 'Habitantes del país por lugar', :numero],
+        ['fuente', 'Fuente', :fuente], ['anio', 'Año', :texto], ['nota', 'Notas', :nota]
+      ],
+      pie: '“Habitantes del país por lugar” = población del país (Banco Mundial, 2025) ÷ capacidad del estadio. ' \
+           'Ejemplo: si da 100, hace falta 1 de cada 100 habitantes del país para llenarlo.'
+    }]
   },
   {
     slug: 'paises', icono: '🌍', titulo: 'Países',
     descripcion: 'Habitantes por país y territorio, con su peso en la población mundial.',
-    intro: 'Población total de cada país o territorio según el Banco Mundial (indicador SP.POP.TOTL, ' \
-           'World Development Indicators). Incluye territorios que el Banco Mundial publica por separado, ' \
-           'como Puerto Rico o Hong Kong.',
-    orden: ['poblacion', :desc],
-    filas: -> {
-      PAISES.map { |r| r.merge('pct_mundo' => (r['poblacion'].to_f * 100 / POB_MUNDO).round(4)) }
-    },
-    columnas: [
-      ['pais', 'País o territorio', :texto],
-      ['continente', 'Continente', :texto],
-      ['poblacion', 'Habitantes', :numero],
-      ['pct_mundo', '% de la población mundial', :numero],
-      ['fuente', 'Fuente', :fuente],
-      ['anio', 'Año', :texto]
-    ],
-    pie: "Población mundial de referencia: #{miles(POB_MUNDO)} habitantes (Banco Mundial, 2025)."
+    tablas: [{
+      csv: 'paises',
+      intro: 'Población total de cada país o territorio según el Banco Mundial (indicador SP.POP.TOTL, ' \
+             'World Development Indicators). Incluye territorios que el Banco Mundial publica por separado, ' \
+             'como Puerto Rico o Hong Kong.',
+      orden: ['poblacion', :desc],
+      filas: -> { PAISES.map { |r| r.merge('pct_mundo' => (r['poblacion'].to_f * 100 / POB_MUNDO).round(4)) } },
+      columnas: [
+        ['pais', 'País o territorio', :texto], ['continente', 'Continente', :texto],
+        ['poblacion', 'Habitantes', :numero], ['pct_mundo', '% de la población mundial', :numero],
+        ['fuente', 'Fuente', :fuente], ['anio', 'Año', :texto]
+      ],
+      pie: "Población mundial de referencia: #{miles(POB_MUNDO)} habitantes (Banco Mundial, 2025)."
+    }]
+  },
+  {
+    slug: 'iglesias', icono: '⛪', titulo: 'Iglesias',
+    descripcion: 'Las 30 iglesias más grandes del mundo y cuántas parroquias tienen las grandes ciudades.',
+    tablas: [
+      {
+        csv: 'iglesias', titulo: 'Las iglesias más grandes del mundo',
+        intro: 'Templos cristianos ordenados por superficie interior. La capacidad no se mide igual en todos ' \
+               '(a veces de pie, a veces sentados), por eso figura como texto y el orden se hace por superficie.',
+        orden: ['superficie_m2', :desc],
+        filas: -> { leer('iglesias').map { |r| r.merge('canchas' => (r['superficie_m2'].to_f / CANCHA_M2).round(1)) } },
+        columnas: [
+          ['iglesia', 'Iglesia', :texto], ['ciudad', 'Ciudad', :texto], ['pais', 'País', :texto],
+          ['confesion', 'Confesión', :texto], ['superficie_m2', 'Superficie (m²)', :numero],
+          ['canchas', 'Equivale a canchas de fútbol', :numero], ['capacidad', 'Capacidad (personas)', :texto],
+          ['terminada', 'Terminada', :texto], ['fuente', 'Fuente', :fuente], ['anio', 'Año', :texto],
+          ['nota', 'Notas', :nota]
+        ],
+        pie: '“Equivale a canchas de fútbol” = superficie ÷ 7.140 m² (cancha reglamentaria de 105 × 68 m).'
+      },
+      {
+        csv: 'parroquias', titulo: 'Parroquias católicas en grandes ciudades',
+        intro: 'No existe un censo homogéneo de “todas las iglesias” de cada ciudad (Roma, por ejemplo, suele ' \
+               'citarse con más de 900 templos, pero muchos ya no tienen culto). Para comparar con un mismo ' \
+               'criterio usamos las parroquias católicas de cada (arqui)diócesis, según el Anuario Pontificio. ' \
+               'Ojo: el territorio de la diócesis no siempre coincide con el de la ciudad (Milán abarca buena ' \
+               'parte de Lombardía).',
+        orden: ['parroquias', :desc],
+        filas: -> {
+          leer('parroquias').map do |r|
+            r.merge('hab_por_parroquia' => (r['poblacion'].to_f / r['parroquias'].to_i).round,
+                    'pct_catolicos' => (r['catolicos'].to_f * 100 / r['poblacion'].to_f).round(1))
+          end
+        },
+        columnas: [
+          ['diocesis', '(Arqui)diócesis', :texto], ['ciudad', 'Ciudad', :texto], ['pais', 'País', :texto],
+          ['parroquias', 'Parroquias', :numero], ['poblacion', 'Habitantes del territorio', :numero],
+          ['hab_por_parroquia', 'Habitantes por parroquia', :numero], ['pct_catolicos', '% de católicos', :numero],
+          ['sacerdotes', 'Sacerdotes', :numero], ['fuente', 'Fuente', :fuente], ['anio', 'Año', :texto]
+        ],
+        pie: 'Datos de 2023 publicados en el Annuario Pontificio 2024. “Habitantes por parroquia” = habitantes ' \
+             'del territorio ÷ parroquias.'
+      }
+    ]
+  },
+  {
+    slug: 'clubes', icono: '🤝', titulo: 'Clubes y socios',
+    descripcion: 'Los 30 clubes deportivos con más socios del mundo.',
+    tablas: [{
+      csv: 'clubes',
+      intro: 'Clubes con más socios registrados. Cada club cuenta a su manera (socios activos, adherentes, ' \
+             'socios de pago…) y publica la cifra en fechas distintas, así que conviene mirar siempre el año.',
+      orden: ['socios', :desc],
+      filas: -> {
+        leer('clubes').map do |r|
+          pob = POB[r['iso3']]
+          r.merge('por_mil' => pob ? (r['socios'].to_f * 1000 / pob).round(1) : nil)
+        end
+      },
+      columnas: [
+        ['club', 'Club', :texto], ['ciudad', 'Ciudad', :texto], ['pais', 'País', :texto],
+        ['deporte', 'Deporte', :texto], ['socios', 'Socios', :numero],
+        ['por_mil', 'Socios por cada 1.000 habitantes del país', :numero],
+        ['fuente', 'Fuente', :fuente], ['anio', 'Año', :texto], ['nota', 'Notas', :nota]
+      ],
+      pie: '“Socios por cada 1.000 habitantes del país” = socios ÷ población del país (Banco Mundial, 2025) × 1.000.'
+    }]
+  },
+  {
+    slug: 'deportes', icono: '⚽', titulo: 'Estadísticas deportivas',
+    descripcion: 'Todos los Mundiales de fútbol: campeón, final, goles por partido y goleador, comparados entre épocas.',
+    tablas: [{
+      csv: 'mundiales', titulo: 'Copas del Mundo de la FIFA (1930–2026)',
+      intro: 'Cada edición del Mundial con su campeón, el resultado de la final, la cantidad de goles y el ' \
+             'goleador del torneo. El índice compara el promedio de goles por partido de cada edición con el ' \
+             'promedio histórico de todos los Mundiales.',
+      orden: ['anio', :asc],
+      filas: -> {
+        MUNDIALES.map do |r|
+          gpp = r['goles'].to_f / r['partidos'].to_f
+          r.merge('gpp' => format('%.2f', gpp), 'indice' => (gpp * 100 / PROMEDIO_MUNDIALES).round)
+        end
+      },
+      columnas: [
+        ['anio', 'Edición', :numero], ['sede', 'Sede', :texto], ['campeon', 'Campeón', :texto],
+        ['final', 'Final', :texto], ['partidos', 'Partidos', :numero], ['goles', 'Goles', :numero],
+        ['gpp', 'Goles por partido', :numero], ['indice', 'Índice (promedio histórico = 100)', :numero],
+        ['goleador', 'Goleador del torneo', :texto], ['goles_goleador', 'Goles del goleador', :numero],
+        ['fuente', 'Fuente', :fuente]
+      ],
+      pie: "Promedio histórico de todos los Mundiales: #{miles(PROMEDIO_MUNDIALES.round(2))} goles por partido. " \
+           'Un índice de 150 significa un 50 % más de goles por partido que ese promedio; uno de 80, un 20 % menos. ' \
+           'Hasta 1950 no siempre hubo una final: en 1950 se jugó una ronda final y figura su partido decisivo.'
+    }]
   }
-].freeze
-
-PROXIMAMENTE = [
-  ['⛪', 'Iglesias', 'Las iglesias y catedrales más grandes del mundo, y cuántas hay en cada ciudad.'],
-  ['🤝', 'Clubes y socios', 'Cantidad de socios de los principales clubes deportivos.'],
-  ['⚽', 'Estadísticas deportivas', 'Goleadores, récords y resultados históricos, comparados entre épocas.']
 ].freeze
 
 HOY = Date.today.strftime('%d/%m/%Y')
@@ -123,66 +211,83 @@ def celda(fila, clave, tipo)
   case tipo
   when :numero
     return '<td class="num" data-v="">–</td>' if v.nil? || v.to_s.empty?
-    %(<td class="num" data-v="#{h v}">#{h miles(v)}</td>)
+    %(<td class="num" data-v="#{h v}">#{h(clave == 'anio' ? v : miles(v))}</td>)
   when :fuente
-    %(<td data-v="#{h v}"><a href="#{h fila['url']}" rel="noopener" target="_blank">#{h v}</a></td>)
+    %(<td class="fuente" data-v="#{h v}"><a href="#{h fila['url']}" rel="noopener" target="_blank">#{h v}</a></td>)
   when :nota
     %(<td class="nota">#{h v}</td>)
   else
-    %(<td>#{h v}</td>)
+    %(<td>#{v.to_s.empty? ? '–' : h(v)}</td>)
   end
 end
 
-def pagina_seccion(s)
-  filas = s[:filas].call
-  clave, sentido = s[:orden]
+def filas_ordenadas(t)
+  filas = t[:filas].call
+  clave, sentido = t[:orden]
   filas = filas.sort_by { |f| f[clave].to_f }
-  filas.reverse! if sentido == :desc
+  sentido == :desc ? filas.reverse : filas
+end
 
+def bloque_tabla(t, filas)
+  out = +"  <section class=\"bloque\">\n"
+  out << "    <h2>#{h t[:titulo]}</h2>\n" if t[:titulo]
+  out << <<~HTML
+        <p class="intro">#{h t[:intro]}</p>
+        <div class="herramientas">
+          <input type="search" class="buscar" placeholder="Buscar en la tabla…" aria-label="Buscar en la tabla">
+          <span class="contador">#{filas.size} registros</span>
+          <a class="descarga" href="data/#{t[:csv]}.csv" download>Descargar CSV</a>
+        </div>
+        <div class="tabla-scroll">
+        <table class="tabla-datos">
+          <thead><tr><th class="num">#</th>
+  HTML
+  t[:columnas].each do |_, etiqueta, tipo|
+    ordenable = tipo == :nota ? '' : %( data-tipo="#{tipo == :numero ? 'num' : 'txt'}" tabindex="0")
+    clase = tipo == :numero ? ' class="num"' : ''
+    out << %(        <th#{clase}#{ordenable}>#{h etiqueta}</th>\n)
+  end
+  out << "      </tr></thead>\n      <tbody>\n"
+  filas.each_with_index do |f, i|
+    out << %(        <tr><td class="num pos">#{i + 1}</td>)
+    t[:columnas].each { |c, _, tipo| out << celda(f, c, tipo) }
+    out << "</tr>\n"
+  end
+  out << <<~HTML
+          </tbody>
+        </table>
+        </div>
+        <p class="pie">#{h t[:pie]}</p>
+      </section>
+  HTML
+  out
+end
+
+def pagina_seccion(s)
   url = "#{BASE}#{s[:slug]}.html"
-  jsonld = {
-    '@context' => 'https://schema.org', '@type' => 'Dataset',
-    'name' => "#{s[:titulo]} · Enciclopedia de Datos de El Elefante Económico",
-    'description' => s[:descripcion], 'url' => url, 'inLanguage' => 'es',
-    'creator' => { '@type' => 'Person', 'name' => 'Maxi Mozetic' },
-    'dateModified' => Date.today.iso8601,
-    'isBasedOn' => filas.map { |f| f['url'] }.uniq,
-    'distribution' => [{ '@type' => 'DataDownload', 'encodingFormat' => 'text/csv',
-                         'contentUrl' => "#{BASE}data/#{s[:slug]}.csv" }]
-  }
-  extra = %(  <script type="application/ld+json">#{JSON.generate(jsonld)}</script>\n)
+  tablas = s[:tablas].map { |t| [t, filas_ordenadas(t)] }
+  datasets = tablas.map do |t, filas|
+    {
+      '@context' => 'https://schema.org', '@type' => 'Dataset',
+      'name' => "#{t[:titulo] || s[:titulo]} · Enciclopedia de Datos de El Elefante Económico",
+      'description' => t[:intro], 'url' => url, 'inLanguage' => 'es',
+      'creator' => { '@type' => 'Person', 'name' => 'Maxi Mozetic' },
+      'dateModified' => Date.today.iso8601,
+      'isBasedOn' => filas.map { |f| f['url'] }.uniq,
+      'distribution' => [{ '@type' => 'DataDownload', 'encodingFormat' => 'text/csv',
+                           'contentUrl' => "#{BASE}data/#{t[:csv]}.csv" }]
+    }
+  end
+  extra = %(  <script type="application/ld+json">#{JSON.generate(datasets.size == 1 ? datasets[0] : datasets)}</script>\n)
 
   out = cabecera("#{s[:titulo]} · Enciclopedia de Datos · El Elefante Económico", s[:descripcion], url, extra)
   out << <<~HTML
     <main class="ancho">
       <p class="migas"><a href="./">← Enciclopedia de Datos</a></p>
       <h1>#{s[:icono]} #{h s[:titulo]}</h1>
-      <p class="intro">#{h s[:intro]}</p>
-      <div class="herramientas">
-        <input type="search" id="buscar" placeholder="Buscar en la tabla…" aria-label="Buscar en la tabla">
-        <span id="contador">#{filas.size} registros</span>
-        <a class="descarga" href="data/#{s[:slug]}.csv" download>Descargar CSV</a>
-      </div>
-      <div class="tabla-scroll">
-      <table id="tabla">
-        <thead><tr><th class="num">#</th>
   HTML
-  s[:columnas].each do |c, etiqueta, tipo|
-    ordenable = tipo == :nota ? '' : %( data-tipo="#{tipo == :numero ? 'num' : 'txt'}" tabindex="0")
-    clase = tipo == :numero ? ' class="num"' : ''
-    out << %(      <th#{clase}#{ordenable}>#{h etiqueta}</th>\n)
-  end
-  out << "    </tr></thead>\n    <tbody>\n"
-  filas.each_with_index do |f, i|
-    out << %(      <tr><td class="num pos">#{i + 1}</td>)
-    s[:columnas].each { |c, _, tipo| out << celda(f, c, tipo) }
-    out << "</tr>\n"
-  end
+  tablas.each { |t, filas| out << bloque_tabla(t, filas) }
   out << <<~HTML
-        </tbody>
-      </table>
-      </div>
-      <p class="pie">#{h s[:pie]}</p>
       <p class="pie">Cada fila cita su fuente y el año del dato. ¿Encontraste un dato desactualizado?
       Avisanos desde el <a href="#{BLOG}">blog</a>.</p>
     </main>
@@ -193,7 +298,7 @@ def pagina_seccion(s)
 end
 
 def portada
-  desc = 'Enciclopedia de Datos de El Elefante Económico: estadios, países y más cifras del mundo, ' \
+  desc = 'Enciclopedia de Datos de El Elefante Económico: estadios, países, iglesias, clubes y Mundiales, ' \
          'con la fuente y el año de cada dato.'
   out = cabecera('Enciclopedia de Datos · El Elefante Económico', desc, BASE)
   out << <<~HTML
@@ -205,7 +310,7 @@ def portada
       <div class="secciones">
   HTML
   SECCIONES.each do |s|
-    n = s[:filas].call.size
+    n = s[:tablas].sum { |t| t[:filas].call.size }
     out << <<~HTML
         <a class="tarjeta" href="#{s[:slug]}.html">
           <span class="icono">#{s[:icono]}</span>
@@ -213,16 +318,6 @@ def portada
           <span class="descripcion">#{h s[:descripcion]}</span>
           <span class="entrar">Ver #{n} registros →</span>
         </a>
-    HTML
-  end
-  PROXIMAMENTE.each do |icono, titulo, d|
-    out << <<~HTML
-        <div class="tarjeta pronto">
-          <span class="icono">#{icono}</span>
-          <span class="titulo">#{h titulo}</span>
-          <span class="descripcion">#{h d}</span>
-          <span class="entrar">Próximamente</span>
-        </div>
     HTML
   end
   out << "    </div>\n  </main>\n"

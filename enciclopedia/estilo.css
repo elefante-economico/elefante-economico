@@ -70,7 +70,7 @@ a.tarjeta:hover, a.tarjeta:focus-visible {
     margin: 18px 0 12px;
 }
 
-#buscar {
+.buscar {
     flex: 1 1 240px;
     padding: 9px 12px;
     border: 1px solid #ccc;
@@ -78,7 +78,7 @@ a.tarjeta:hover, a.tarjeta:focus-visible {
     font-size: 1em;
 }
 
-#contador { color: #777; font-size: 0.9em; }
+.contador { color: #777; font-size: 0.9em; }
 
 .descarga {
     padding: 8px 14px;
@@ -130,3 +130,8 @@ footer {
     font-size: 0.85em;
     padding: 20px 0 30px;
 }
+
+.bloque + .bloque { margin-top: 40px; padding-top: 24px; border-top: 2px solid #eef3ef; }
+h2 { margin: 0 0 6px; font-size: 1.3em; }
+td.fuente { min-width: 190px; }
+td:nth-child(2) { min-width: 150px; }
