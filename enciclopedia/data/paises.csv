@@ -1,0 +1,217 @@
+pais,iso3,continente,poblacion,anio,fuente,url
+India,IND,Asia,1463865525,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+China,CHN,Asia,1406585000,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Estados Unidos,USA,América,341784857,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Indonesia,IDN,Asia,285721236,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Pakistán,PAK,Asia,255219554,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Nigeria,NGA,África,237527782,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Brasil,BRA,América,212812405,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Bangladés,BGD,Asia,175686899,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Rusia,RUS,Europa,143513328,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Etiopía,ETH,África,135472051,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+México,MEX,América,131946900,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Japón,JPN,Asia,123366734,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Egipto,EGY,África,118365995,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Filipinas,PHL,Asia,116786962,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+República Democrática del Congo,COD,África,112832473,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Vietnam,VNM,Asia,101598527,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Irán,IRN,Asia,92417681,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Turquía,TUR,Asia,85878556,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Alemania,DEU,Europa,83491249,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Tailandia,THA,Asia,71619863,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Tanzania,TZA,África,70545865,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Reino Unido,GBR,Europa,69487000,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Francia,FRA,Europa,68720337,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Sudáfrica,ZAF,África,64747319,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Italia,ITA,Europa,58915656,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Kenia,KEN,África,57532493,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Myanmar (Birmania),MMR,Asia,54850648,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Colombia,COL,América,53425635,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Corea del Sur,KOR,Asia,51684564,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Sudán,SDN,África,51662147,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Uganda,UGA,África,51384894,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+España,ESP,Europa,49355143,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Argelia,DZA,África,47435312,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Irak,IRQ,Asia,47020774,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Argentina,ARG,América,45851378,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Afganistán,AFG,Asia,43844111,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Yemen,YEM,Asia,41773878,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Canadá,CAN,América,41651653,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Angola,AGO,África,39040039,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Ucrania,UKR,Europa,38980376,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Marruecos,MAR,África,38430770,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Uzbekistán,UZB,Asia,37053428,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Arabia Saudí,SAU,Asia,36973555,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Polonia,POL,Europa,36435861,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Malasia,MYS,Asia,35977838,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Mozambique,MOZ,África,35631653,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Ghana,GHA,África,35064272,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Perú,PER,América,34576665,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Madagascar,MDG,África,32740678,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Côte d’Ivoire,CIV,África,32711547,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Camerún,CMR,África,29879337,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Nepal,NPL,Asia,29618118,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Venezuela,VEN,América,28516896,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Níger,NER,África,27917831,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Australia,AUS,Oceanía,27614411,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Corea del Norte,PRK,Asia,26571036,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Siria,SYR,Asia,25620427,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Mali,MLI,África,25198821,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Burkina Faso,BFA,África,24074580,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Malaui,MWI,África,22216120,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Zambia,ZMB,África,21913874,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Sri Lanka,LKA,Asia,21756000,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Chad,TCD,África,21003705,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Kazajistán,KAZ,Asia,20843754,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Chile,CHL,América,19859921,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Somalia,SOM,África,19654739,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Rumanía,ROU,Europa,19020271,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Senegal,SEN,África,18931966,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Guatemala,GTM,América,18687881,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Ecuador,ECU,América,18289896,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Países Bajos,NLD,Europa,18087633,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Camboya,KHM,Asia,17847982,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Zimbabue,ZWE,África,16950795,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Guinea,GIN,África,15099727,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Benín,BEN,África,14814460,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Ruanda,RWA,África,14569341,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Burundi,BDI,África,14390003,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Bolivia,BOL,América,12581843,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Túnez,TUN,África,12348573,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Sudán del Sur,SSD,África,12188788,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Bélgica,BEL,Europa,11941781,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Haití,HTI,América,11906095,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Jordania,JOR,Asia,11520684,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+República Dominicana,DOM,América,11520487,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Emiratos Árabes Unidos,ARE,Asia,11513149,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Honduras,HND,América,11005850,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Cuba,CUB,América,10937203,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Chequia,CZE,Europa,10886878,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Portugal,PRT,Europa,10804871,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Tayikistán,TJK,Asia,10786734,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Papúa Nueva Guinea,PNG,Oceanía,10762817,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Suecia,SWE,Europa,10596620,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Grecia,GRC,Europa,10413962,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Azerbaiyán,AZE,Asia,10246996,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Israel,ISR,Asia,10122800,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Hungría,HUN,Europa,9514251,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Austria,AUT,Europa,9208163,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Suiza,CHE,Europa,9092436,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Bielorrusia,BLR,Europa,9085991,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Sierra Leona,SLE,África,8819794,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Togo,TGO,África,8591626,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Laos,LAO,Asia,7873046,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Turkmenistán,TKM,Asia,7618847,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Hong Kong (China),HKG,Asia,7498900,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Libia,LBY,África,7458555,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Kirguistán,KGZ,Asia,7343064,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Paraguay,PRY,América,7013078,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Nicaragua,NIC,América,7007502,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Serbia,SRB,Europa,6549143,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Congo,COG,África,6484437,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Bulgaria,BGR,Europa,6433302,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+El Salvador,SLV,América,6365503,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Singapur,SGP,Asia,6111175,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Dinamarca,DNK,Europa,6009169,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Líbano,LBN,Asia,5849421,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Liberia,LBR,África,5731206,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Finlandia,FIN,Europa,5646436,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Noruega,NOR,Europa,5610870,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+República Centroafricana,CAF,África,5513282,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Omán,OMN,Asia,5494691,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Irlanda,IRL,Europa,5484367,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Eslovaquia,SVK,Europa,5413813,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Territorios Palestinos,PSE,Asia,5413596,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Nueva Zelanda,NZL,Oceanía,5324700,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Mauritania,MRT,África,5315065,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Costa Rica,CRI,América,5152950,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Kuwait,KWT,Asia,4865298,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Panamá,PAN,América,4571189,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Georgia,GEO,Asia,3935766,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Croacia,HRV,Europa,3876200,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Eritrea,ERI,África,3607003,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Mongolia,MNG,Asia,3568978,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Uruguay,URY,América,3384688,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Puerto Rico,PRI,América,3184835,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Bosnia y Herzegovina,BIH,Europa,3140095,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Namibia,NAM,África,3092816,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Armenia,ARM,Asia,3086700,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Catar,QAT,Asia,2972215,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Lituania,LTU,Europa,2888774,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Jamaica,JAM,América,2837077,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Gambia,GMB,África,2822093,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Gabón,GAB,África,2593130,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Botsuana,BWA,África,2562122,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Lesoto,LSO,África,2363325,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Moldavia,MDA,Europa,2360527,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Albania,ALB,Europa,2349580,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Guinea-Bisáu,GNB,África,2249515,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Eslovenia,SVN,Europa,2130986,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Guinea Ecuatorial,GNQ,África,1938431,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Letonia,LVA,Europa,1847785,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Macedonia del Norte,MKD,Europa,1820909,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Baréin,BHR,Asia,1600366,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Kosovo,XKX,Europa,1576876,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Timor-Leste,TLS,Asia,1418517,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Chipre,CYP,Asia,1370754,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Trinidad y Tobago,TTO,América,1367764,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Estonia,EST,Europa,1366475,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Esuatini,SWZ,África,1256174,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Mauricio,MUS,África,1243741,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Yibuti,DJI,África,1184076,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Fiyi,FJI,Oceanía,933154,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Comoras,COM,África,882847,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Islas Salomón,SLB,Oceanía,838645,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Guyana,GUY,América,835986,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Bután,BTN,Asia,796682,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Luxemburgo,LUX,Europa,686970,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Macao (China),MAC,Asia,685900,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Surinam,SUR,América,639850,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Montenegro,MNE,Europa,623129,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Malta,MLT,Europa,579704,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Maldivas,MDV,Asia,529676,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Cabo Verde,CPV,África,527326,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Brunéi,BRN,Asia,466330,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Belice,BLZ,América,422924,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Bahamas,BHS,América,403033,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Islandia,ISL,Europa,392404,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Vanuatu,VUT,Oceanía,335169,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Nueva Caledonia,NCL,Oceanía,295333,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Barbados,BRB,América,282623,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Polinesia Francesa,PYF,Oceanía,282465,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Santo Tomé y Príncipe,STP,África,240254,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Samoa,WSM,Oceanía,219306,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Santa Lucía,LCA,América,180149,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Guam,GUM,Oceanía,168999,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Curazao,CUW,América,156263,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Kiribati,KIR,Oceanía,136488,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Seychelles,SYC,África,122730,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Granada,GRD,América,117303,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Micronesia,FSM,Oceanía,113683,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Aruba,ABW,América,108785,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Islas Vírgenes de EE. UU.,VIR,América,103792,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Tonga,TON,Oceanía,103742,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+San Vicente y las Granadinas,VCT,América,99924,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Antigua y Barbuda,ATG,América,94209,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Isla de Man,IMN,Europa,84118,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Andorra,AND,Europa,82904,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Islas Caimán,CYM,América,75844,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Dominica,DMA,América,65871,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Bermudas,BMU,América,64555,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Groenlandia,GRL,América,56831,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Islas Feroe,FRO,Europa,54900,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+San Cristóbal y Nieves,KNA,América,46922,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Islas Turcas y Caicos,TCA,América,46855,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Samoa Americana,ASM,Oceanía,46029,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Sint Maarten,SXM,América,43923,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Islas Marianas del Norte,MNP,Oceanía,43541,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Liechtenstein,LIE,Europa,41024,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Gibraltar,GIB,Europa,40126,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Islas Vírgenes Británicas,VGB,América,39732,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Mónaco,MCO,Europa,38341,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Islas Marshall,MHL,Oceanía,36282,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+San Marino,SMR,Europa,34109,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+San Martín,MAF,América,24941,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Palaos,PLW,Oceanía,17663,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Nauru,NRU,Oceanía,12025,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL
+Tuvalu,TUV,Oceanía,9492,2025,Banco Mundial – World Development Indicators (SP.POP.TOTL),https://data.worldbank.org/indicator/SP.POP.TOTL

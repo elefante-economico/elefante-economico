@@ -151,6 +151,12 @@ HTML
 
 File.write('index.html', index_html)
 
+# Páginas de la Enciclopedia de Datos (generadas por enciclopedia/build.rb)
+Dir.glob('enciclopedia/*.html').sort.each do |f|
+  nombre = File.basename(f)
+  sitemap_urls << "https://elefante-economico.github.io/elefante-economico/enciclopedia/#{nombre == 'index.html' ? '' : nombre}"
+end
+
 # sitemap.xml
 sitemap = <<~XML
   <?xml version="1.0" encoding="UTF-8"?>
