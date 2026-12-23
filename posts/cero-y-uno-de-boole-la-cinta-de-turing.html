@@ -1,0 +1,186 @@
+---
+---
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cero y uno: de Boole a la cinta de Turing — El Elefante Económico</title>
+  <meta name="description" content="Cero y uno: de Boole a la cinta de Turing">
+  <link rel="canonical" href="https://elelefanteeconomico.blogspot.com/2026/12/cero-y-uno-de-boole-la-cinta-de-turing.html">
+  <meta property="og:title" content="Cero y uno: de Boole a la cinta de Turing">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://elefante-economico.github.io/elefante-economico/posts/cero-y-uno-de-boole-la-cinta-de-turing.html">
+  <style>
+    body { font-family: "Segoe UI", Roboto, Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #222; line-height: 1.6; }
+    a { color: #0056b3; }
+    .meta { color: #666; font-size: 0.9rem; margin-bottom: 30px; }
+  </style>
+</head>
+<body>
+  <p><a href="../">← Volver al índice</a></p>
+  <h1>Cero y uno: de Boole a la cinta de Turing</h1>
+  <p class="meta">23 de December de 2026 · Boole, Historia, Informática, Leibniz, matemática, números binarios, Shannon, Turing</p>
+  <article><!--
+TÍTULO: Cero y uno: de Boole a la cinta de Turing
+DESCRIPCIÓN DE BÚSQUEDA: Cómo los números binarios, la lógica de Boole y la cinta de Turing hicieron posible la informática. Con simuladores para probar.
+ETIQUETAS: Matemática, Informática, Historia, Boole, Turing
+-->
+<style>
+.eeb{background:#fff;color:#1d2b2f;font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.65;max-width:740px;margin:0 auto;padding:4px 14px 20px;box-sizing:border-box}
+.eeb *{box-sizing:border-box}
+.eeb svg{display:block;width:100%;height:auto;margin:0 0 22px}
+.eeb h2{font-size:25px;line-height:1.25;color:#14323a;margin:38px 0 10px}
+.eeb h3{font-family:system-ui,Arial,sans-serif;font-size:18px;color:#14323a;margin:0 0 6px}
+.eeb p{margin:0 0 16px}
+.eeb .bajada{font-size:20px;color:#47595e}
+.eeb .caja{font-family:system-ui,Arial,sans-serif;font-size:16px;line-height:1.5;background:#f3f6f4;border:1px solid #cbd8d4;border-radius:8px;padding:18px;margin:24px 0}
+.eeb .caja p{margin:0 0 12px}
+.eeb .formula{text-align:center;font-size:21px;margin:18px 0}
+.eeb .tabla{overflow-x:auto;margin:20px 0}
+.eeb table{border-collapse:collapse;width:100%;font-family:system-ui,Arial,sans-serif;font-size:15px}
+.eeb th,.eeb td{border:1px solid #cbd8d4;padding:8px;text-align:center;color:#1d2b2f;background:#fff}
+.eeb th{background:#14323a;color:#fff}
+@media(max-width:560px){.eeb .caja{padding:14px 10px}.eeb table{font-size:13px}.eeb th,.eeb td{padding:7px 3px}}
+.eeb tr.activa td{background:#f2b632}
+.eeb .bits{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;margin:12px 0}
+.eeb .bits button{font-family:monospace;font-size:24px;font-weight:bold;padding:10px 0;border:2px solid #14323a;border-radius:5px;background:#fff;color:#14323a;cursor:pointer;min-width:0}
+.eeb .bits button.on{background:#f2b632}
+.eeb .bits small{display:block;font:12px system-ui,Arial,sans-serif}
+.eeb .res{font-size:18px;font-weight:600}
+.eeb .cinta{display:flex;justify-content:center;margin:26px 0 12px}
+.eeb .cel{flex:0 1 46px;height:46px;display:flex;align-items:center;justify-content:center;border:2px solid #14323a;margin-left:-2px;background:#fff;font:bold 22px monospace;position:relative}
+.eeb .cel.cab{background:#f2b632}
+.eeb .cel.cab:before{content:"";position:absolute;top:-17px;left:50%;margin-left:-9px;border:9px solid transparent;border-top:12px solid #c94b2c;border-bottom:0}
+.eeb .ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}
+.eeb .ctrl button,.eeb .ctrl input{font:600 16px system-ui,Arial,sans-serif;padding:9px 14px;border-radius:5px;border:2px solid #14323a}
+.eeb .ctrl button{background:#14323a;color:#fff;cursor:pointer}
+.eeb .ctrl button:disabled{opacity:.4;cursor:default}
+.eeb .ctrl input{width:90px;background:#fff;color:#14323a}
+.eeb button:focus-visible,.eeb input:focus-visible{outline:3px solid #c94b2c;outline-offset:2px}
+.eeb .autor{border:2px dashed #9db3ad;border-radius:8px;padding:18px;margin:34px 0;font-family:system-ui,Arial,sans-serif;font-size:16px}
+.eeb .fuentes{font-size:15px;line-height:1.5;padding-left:20px}
+.eeb .fuentes li{margin-bottom:6px}
+.eeb a{color:#a33a1e}
+</style>
+<div class="eeb">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Cinta de Turing con los bits 01000101, la letra E en código ASCII"><rect width="1200" height="630" fill="#14323a"/><text x="88" y="130" font-family="DejaVu Serif, Georgia, serif" font-size="66" font-weight="bold" fill="#fbf7ec">Cero y uno</text><text x="88" y="188" font-family="DejaVu Sans, Arial, sans-serif" font-size="31" fill="#cfe0dc">De Boole a la cinta de Turing</text><rect x="0" y="330" width="88" height="128" fill="#fbf7ec" opacity=".35"/><rect x="1112" y="330" width="88" height="128" fill="#fbf7ec" opacity=".35"/><rect x="88" y="330" width="128" height="128" fill="#fbf7ec" stroke="#14323a" stroke-width="5"/><text x="152" y="419" font-family="DejaVu Sans Mono, monospace" font-size="72" font-weight="bold" text-anchor="middle" fill="#14323a">0</text><rect x="216" y="330" width="128" height="128" fill="#f2b632" stroke="#14323a" stroke-width="5"/><text x="280" y="419" font-family="DejaVu Sans Mono, monospace" font-size="72" font-weight="bold" text-anchor="middle" fill="#14323a">1</text><rect x="344" y="330" width="128" height="128" fill="#fbf7ec" stroke="#14323a" stroke-width="5"/><text x="408" y="419" font-family="DejaVu Sans Mono, monospace" font-size="72" font-weight="bold" text-anchor="middle" fill="#14323a">0</text><rect x="472" y="330" width="128" height="128" fill="#fbf7ec" stroke="#14323a" stroke-width="5"/><text x="536" y="419" font-family="DejaVu Sans Mono, monospace" font-size="72" font-weight="bold" text-anchor="middle" fill="#14323a">0</text><rect x="600" y="330" width="128" height="128" fill="#fbf7ec" stroke="#14323a" stroke-width="5"/><text x="664" y="419" font-family="DejaVu Sans Mono, monospace" font-size="72" font-weight="bold" text-anchor="middle" fill="#14323a">0</text><rect x="728" y="330" width="128" height="128" fill="#f2b632" stroke="#14323a" stroke-width="5"/><text x="792" y="419" font-family="DejaVu Sans Mono, monospace" font-size="72" font-weight="bold" text-anchor="middle" fill="#14323a">1</text><rect x="856" y="330" width="128" height="128" fill="#fbf7ec" stroke="#14323a" stroke-width="5"/><text x="920" y="419" font-family="DejaVu Sans Mono, monospace" font-size="72" font-weight="bold" text-anchor="middle" fill="#14323a">0</text><rect x="984" y="330" width="128" height="128" fill="#f2b632" stroke="#14323a" stroke-width="5"/><text x="1048" y="419" font-family="DejaVu Sans Mono, monospace" font-size="72" font-weight="bold" text-anchor="middle" fill="#14323a">1</text><path d="M746 238h92v44l-46 38l-46 -38z" fill="#e2603f"/><text x="88" y="540" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" fill="#cfe0dc">64 + 4 + 1 = 69, la letra E en ASCII</text><text x="1112" y="590" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" text-anchor="end" fill="#f2b632">El Elefante Económico</text></svg>
+<p class="bajada">Una foto, una transferencia bancaria y la respuesta de una inteligencia artificial terminan escritas con los mismos dos símbolos. Llegar hasta ahí exigió reunir tres ideas que nacieron separadas: una forma de contar, una forma de razonar y una forma de calcular.</p>
+<a name='more'></a>
+<h2>Contar con dos símbolos</h2>
+<p>En nuestro sistema decimal, cada posición vale diez veces más que la de su derecha. En el binario vale el doble: 1, 2, 4, 8, 16, y así sucesivamente. El número 13 se escribe 1101, porque es 8 + 4 + 0 + 1.</p>
+<p>Leibniz presentó esta aritmética en una memoria para la Academia de Ciencias de París fechada en 1703. Le fascinaba que todos los números pudieran salir del cero y el uno, y la relacionó con los hexagramas del <em>I Ching</em>. Pero para calcular a mano el sistema resultaba incómodo: los números se vuelven larguísimos. Le faltaba una máquina a la que eso no le importara.</p>
+<div class="caja">
+<h3>Probá: armá un número con 8 bits</h3>
+<p>Tocá cada casilla para encenderla o apagarla.</p>
+<div class="bits" id="eeb-bits"></div>
+<p class="res" id="eeb-res" aria-live="polite">01000101 = 64 + 4 + 1 = 69</p>
+<p id="eeb-letra" style="margin:0">En código ASCII, el 69 es la letra «E».</p>
+</div>
+<p>Con 8 bits hay 2<sup>8</sup> = 256 combinaciones. Cada bit que se agrega duplica la cantidad: con 10 ya son 1.024 y con 32, más de 4.294 millones.</p>
+<h2>Boole: el razonamiento se vuelve álgebra</h2>
+<p>George Boole, un matemático inglés en gran parte autodidacta, no buscaba construir máquinas ni le interesaba especialmente contar en base dos. Quería expresar las leyes del razonamiento con ecuaciones. Lo planteó en <em>The Mathematical Analysis of Logic</em> (1847) y lo desarrolló en <em>An Investigation of the Laws of Thought</em> (1854).</p>
+<p>Su punto de partida es muy simple. Si <em>x</em> representa la operación de elegir «las cosas blancas», elegirlas dos veces da lo mismo que elegirlas una:</p>
+<p class="formula"><em>x</em> · <em>x</em> = <em>x</em></p>
+<p>En el álgebra de los números, esa ecuación solo tiene dos soluciones: <strong>0 y 1</strong>. Para Boole, el 0 era «nada» y el 1, «el universo completo». Hoy los leemos como falso y verdadero. El cero y el uno aparecen, entonces, como consecuencia de la lógica y no como una elección arbitraria.</p>
+<p>Con el trabajo de sus continuadores, el sistema quedó en la forma que usamos hoy, con tres operaciones básicas: Y (AND), O (OR) y NO (NOT). A partir de ellas se construye cualquier otra, como la «O exclusiva» (XOR), que es verdadera cuando los dos valores son distintos.</p>
+<div class="tabla"><table>
+<tr><th>A</th><th>B</th><th>A Y B</th><th>A O B</th><th>A XOR B</th></tr>
+<tr><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td></tr>
+<tr><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td></tr>
+<tr><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td></tr>
+</table></div>
+<h2>La cinta de Turing: qué significa calcular</h2>
+<p>En 1936, Alan Turing atacó un problema planteado por David Hilbert: ¿existe un procedimiento mecánico capaz de decidir si cualquier enunciado lógico es demostrable? Para responder tuvo que definir antes qué es un «procedimiento mecánico», y para eso imaginó una máquina mínima:</p>
+<ul>
+<li>una <strong>cinta</strong> ilimitada, dividida en casillas, con un símbolo o un espacio en blanco en cada una;</li>
+<li>un <strong>cabezal</strong> que lee una casilla, escribe en ella y se mueve un lugar a la izquierda o a la derecha;</li>
+<li>un <strong>estado</strong> interno, tomado de una lista finita;</li>
+<li>una <strong>tabla de reglas</strong> que indica qué hacer según el estado y el símbolo leído.</li>
+</ul>
+<p>Nada más. Las máquinas de Turing imprimían sus resultados en ceros y unos, y usaban otros símbolos como anotaciones auxiliares. La de acá abajo es una de las más sencillas: suma 1 a un número binario.</p>
+<div class="caja">
+<h3>Probá: una máquina de Turing que suma 1</h3>
+<div class="ctrl"><label for="eeb-n">Número inicial (0 a 127)</label><input id="eeb-n" type="number" min="0" max="127" value="11"><button type="button" id="eeb-carga">Cargar</button></div>
+<div class="cinta" id="eeb-cinta"></div>
+<p id="eeb-msg" aria-live="polite">Activá JavaScript para usar el simulador.</p>
+<div class="ctrl"><button type="button" id="eeb-paso">Un paso</button><button type="button" id="eeb-todo">Ejecutar</button></div>
+<div class="tabla" style="margin-bottom:0"><table id="eeb-reglas">
+<tr><th>Estado</th><th>Lee</th><th>Escribe</th><th>Se mueve</th><th>Pasa a</th></tr>
+<tr><td>Buscar</td><td>0</td><td>0</td><td>derecha</td><td>Buscar</td></tr>
+<tr><td>Buscar</td><td>1</td><td>1</td><td>derecha</td><td>Buscar</td></tr>
+<tr><td>Buscar</td><td>blanco</td><td>blanco</td><td>izquierda</td><td>Sumar</td></tr>
+<tr><td>Sumar</td><td>1</td><td>0</td><td>izquierda</td><td>Sumar</td></tr>
+<tr><td>Sumar</td><td>0</td><td>1</td><td>no</td><td>Fin</td></tr>
+<tr><td>Sumar</td><td>blanco</td><td>1</td><td>no</td><td>Fin</td></tr>
+</table></div>
+</div>
+<p>La máquina no «sabe» sumar: obedece seis reglas. Es el «me llevo uno» de la escuela, reducido a su expresión mínima.</p>
+<p>De ese artículo salieron dos resultados enormes. El primero es la <strong>máquina universal</strong>: una sola máquina que, si recibe en su cinta la descripción de otra, puede imitarla. El programa pasa a ser un dato más, y por eso el mismo teléfono sirve para sacar fotos, llevar cuentas o jugar.</p>
+<p>El segundo es un <strong>límite</strong>: hay problemas que ningún procedimiento mecánico puede resolver en todos los casos. La respuesta a la pregunta de Hilbert era no. Turing trazó la frontera de la computación antes de que existieran las computadoras modernas.</p>
+<h2>Shannon: la lógica se vuelve circuito</h2>
+<p>Faltaba unir las ideas con los cables. Lo hizo Claude Shannon en su tesis de maestría del MIT, en 1937, con 21 años. Mostró que los circuitos de relés podían describirse y simplificarse con el álgebra de Boole, y que esos circuitos, a su vez, podían resolver problemas lógicos. Entre sus ejemplos incluyó un sumador en base dos.</p>
+<p>Ahí se juntan la aritmética de Leibniz y la lógica de Boole. Mirá otra vez la tabla: al sumar dos bits, la columna XOR da el dígito del resultado y la columna Y da lo que «me llevo». En el caso 1 + 1, XOR vale 0 e Y vale 1: el resultado es 10, o sea, dos. <strong>Sumar es una operación lógica.</strong></p>
+<p>En 1948, Shannon popularizó además la palabra <em>bit</em>, sugerida por John Tukey, como unidad para medir información.</p>
+<h2>¿Por qué dos y no diez?</h2>
+<p>No era inevitable. La ENIAC, presentada en 1946, trabajaba en decimal, y en 1958 la Unión Soviética construyó la Setun, una computadora ternaria. El binario se impuso por razones prácticas:</p>
+<ul>
+<li><strong>Resiste el ruido.</strong> Distinguir entre dos niveles de tensión es mucho más seguro que distinguir entre diez.</li>
+<li><strong>Simplifica el circuito.</strong> Un transistor que funciona como llave tiene dos posiciones: conduce o no conduce.</li>
+<li><strong>Unifica.</strong> Los mismos componentes sirven para calcular y para tomar decisiones lógicas.</li>
+</ul>
+<p>La alemana Z3 de Konrad Zuse ya era binaria en 1941, y el informe de John von Neumann sobre la EDVAC, de 1945, defendió el binario junto con la idea de guardar el programa en la memoria.</p>
+<h2>El detalle que importa en finanzas</h2>
+<p>Así como 1/3 no tiene una escritura decimal finita, 0,1 no la tiene en binario. Por eso, en muchos lenguajes de programación, 0,1 + 0,2 da 0,30000000000000004. La diferencia es ínfima, pero alcanza para que falle una comparación de igualdad o para que una conciliación no cierre. De ahí que los sistemas contables suelan guardar los importes como centavos enteros o con tipos de dato decimales.</p>
+<h2>Una economía escrita en bits</h2>
+<p>Cuando un libro, una canción o un plano se convierten en una secuencia de ceros y unos, copiarlos cuesta casi nada y la copia es idéntica al original. Producir el primero puede ser carísimo; el segundo sale prácticamente gratis. Buena parte de la economía digital, con sus plataformas, sus licencias y sus discusiones sobre propiedad intelectual, nace de esa asimetría.</p>
+<p>Boole murió en 1864 sin sospechar que su álgebra terminaría dentro de miles de millones de transistores. Turing imaginó su cinta para responder una pregunta de lógica pura. Ninguno de los dos trabajaba en un producto. Conviene recordarlo cada vez que se le exige a la investigación básica una utilidad inmediata.</p>
+<div class="autor"><strong>Comentarios del Autor</strong><br>En el artículo se busca enlazar la apasionante historia que nos lleva a las mismísimas bases de la informática. Explicando de que forma cada autor aporta su granito de arena para construir este bloque sólido de conocimiento aplicado a los ordenadores.</div>
+<h2>Fuentes</h2>
+<ul class="fuentes">
+<li>Leibniz, G. W. (1703). «Explication de l'arithmétique binaire». <em>Mémoires de l'Académie Royale des Sciences</em>.</li>
+<li>Boole, G. (1847). <em>The Mathematical Analysis of Logic</em>; (1854). <em>An Investigation of the Laws of Thought</em>.</li>
+<li>Turing, A. M. (1936). <a href="https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf">«On Computable Numbers, with an Application to the Entscheidungsproblem»</a>.</li>
+<li>Shannon, C. E. (1937). <a href="https://historyofinformation.com/detail.php?entryid=745">«A Symbolic Analysis of Relay and Switching Circuits»</a>, tesis de maestría, MIT; (1948). «A Mathematical Theory of Communication».</li>
+<li>Von Neumann, J. (1945). «First Draft of a Report on the EDVAC».</li>
+<li>Computer History Museum. <a href="https://www.computerhistory.org/revolution/digital-logic/12/269">«George Boole» y la lógica digital</a>.</li>
+</ul>
+</div>
+<script>
+(function(){
+function el(id){return document.getElementById(id);}
+var v=[0,1,0,0,0,1,0,1],caja=el("eeb-bits");
+function pinta(){
+var s=0,p=[];
+v.forEach(function(b,i){var w=Math.pow(2,7-i),bt=caja.children[i];bt.firstChild.nodeValue=b;bt.className=b?"on":"";bt.setAttribute("aria-pressed",b?"true":"false");if(b){s+=w;p.push(w);}});
+el("eeb-res").textContent=v.join("")+" = "+(p.length>1?p.join(" + ")+" = ":"")+s;
+var imp=s>32?(127>s):false;
+el("eeb-letra").textContent=imp?"En código ASCII, el "+s+" es el carácter «"+String.fromCharCode(s)+"».":"Este valor no corresponde a un carácter visible del ASCII básico.";
+}
+v.forEach(function(b,i){var w=Math.pow(2,7-i),bt=document.createElement("button");bt.type="button";bt.appendChild(document.createTextNode(b));var sm=document.createElement("small");sm.textContent=w;bt.appendChild(sm);bt.setAttribute("aria-label","Bit de valor "+w);bt.onclick=function(){v[i]=1-v[i];pinta();};caja.appendChild(bt);});
+pinta();
+var c,pos,est,pasos,ini,reloj=null,filas=el("eeb-reglas").rows;
+var R={"B0":["0",1,"B",1],"B1":["1",1,"B",2],"B_":["_",-1,"S",3],"S1":["0",-1,"S",4],"S0":["1",0,"F",5],"S_":["1",0,"F",6]};
+function dib(){
+var z=el("eeb-cinta");z.innerHTML="";
+c.forEach(function(s,i){var d=document.createElement("div");d.className="cel"+(i===pos?" cab":"");d.textContent=s==="_"?"":s;z.appendChild(d);});
+var fin=est==="F",sig=fin?0:R[est+c[pos]][3];
+for(var k=1;k!==filas.length;k++){filas[k].className=k===sig?"activa":"";}
+el("eeb-paso").disabled=fin;el("eeb-todo").disabled=fin;
+var bin=c.join("").replace(/_/g,"");
+el("eeb-msg").textContent=fin?"Fin en "+pasos+" pasos: "+ini.toString(2)+" + 1 = "+bin+", es decir, "+ini+" + 1 = "+parseInt(bin,2)+".":"Paso "+pasos+". Estado: "+(est==="B"?"Buscar":"Sumar")+". La regla resaltada es la próxima.";
+}
+function para(){if(reloj){clearInterval(reloj);reloj=null;}}
+function carga(){para();var n=parseInt(el("eeb-n").value,10);if(isNaN(n)){n=0;}n=Math.max(0,Math.min(127,n));el("eeb-n").value=n;ini=n;c=("_"+n.toString(2)+"_").split("");pos=1;est="B";pasos=0;dib();}
+function paso(){if(est==="F"){para();return;}var r=R[est+c[pos]];c[pos]=r[0];pos+=r[1];est=r[2];pasos++;dib();if(est==="F"){para();}}
+el("eeb-carga").onclick=carga;
+el("eeb-paso").onclick=function(){para();paso();};
+el("eeb-todo").onclick=function(){para();reloj=setInterval(paso,500);};
+carga();
+})();
+</script><div class="blogger-post-footer">El Elefante Económico</div></article>
+  <hr>
+  <p><a href="https://elelefanteeconomico.blogspot.com/2026/12/cero-y-uno-de-boole-la-cinta-de-turing.html" target="_blank">Ver en el blog original</a></p>
+</body>
+</html>
