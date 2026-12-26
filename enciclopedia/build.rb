@@ -5,6 +5,8 @@
 # (el workflow "Enciclopedia de Datos" regenera las páginas solo).
 # Para sumar una sección o una tabla: crear data/<nombre>.csv (con, como mínimo, las
 # columnas anio, fuente y url) y agregarla en SECCIONES, más abajo.
+# Una sección con `separar: true` muestra una página intermedia para elegir la tabla, y cada
+# tabla va en su propia página (necesita slug, icono, titulo y descripcion).
 
 require 'csv'
 require 'erb'
@@ -190,11 +192,13 @@ SECCIONES = [
     }]
   },
   {
-    slug: 'bolsa', icono: '📈', titulo: 'Mínimos y máximos bursátiles',
+    slug: 'bolsa', separar: true, icono: '📈', titulo: 'Mínimos y máximos bursátiles',
     descripcion: 'El mínimo y el máximo de cada año del Dow Jones (desde 1896) y del Nasdaq (desde 1971).',
     tablas: [
       {
-        csv: 'dowjones', titulo: 'Dow Jones Industrial Average (1896–2026)',
+        csv: 'dowjones', slug: 'dowjones', icono: '🏭',
+        descripcion: 'Mínimo, máximo y cierre de cada año, desde su creación en 1896.',
+        titulo: 'Dow Jones Industrial Average (1896–2026)',
         intro: 'Mínimo, máximo y cierre de cada año del Dow Jones de Industriales, desde su creación el 26 de ' \
                'mayo de 1896. Son valores de cierre diario, en puntos y sin ajustar por inflación ni sumar ' \
                'dividendos: durante una rueda el índice pudo tocar valores más extremos.',
@@ -207,9 +211,11 @@ SECCIONES = [
              'de escala, los puntos de 1914 y de 1915 no se comparan directamente; las variaciones anuales sí.'
       },
       {
-        csv: 'nasdaq', titulo: 'Nasdaq Composite (1971–2026)',
+        csv: 'nasdaq', slug: 'nasdaq', icono: '💻',
+        descripcion: 'Mínimo, máximo y cierre de cada año, desde su creación en 1971.',
+        titulo: 'Nasdaq Composite (1971–2026)',
         intro: 'Mínimo, máximo y cierre de cada año del Nasdaq Composite, que nació con base 100 el 5 de febrero ' \
-               'de 1971. También son valores de cierre diario, en puntos, sin inflación ni dividendos.',
+               'de 1971. Son valores de cierre diario, en puntos y sin ajustar por inflación ni sumar dividendos.',
         orden: ['anio', :asc],
         filas: -> { bolsa('nasdaq') },
         columnas: COLUMNAS_BOLSA,
@@ -309,7 +315,7 @@ def bloque_tabla(t, filas)
   out
 end
 
-def pagina_seccion(s)
+def pagina_seccion(s, volver: ['./', 'Enciclopedia de Datos'])
   url = "#{BASE}#{s[:slug]}.html"
   tablas = s[:tablas].map { |t| [t, filas_ordenadas(t)] }
   datasets = tablas.map do |t, filas|
@@ -329,7 +335,7 @@ def pagina_seccion(s)
   out = cabecera("#{s[:titulo]} · Enciclopedia de Datos · El Elefante Económico", s[:descripcion], url, extra)
   out << <<~HTML
     <main class="ancho">
-      <p class="migas"><a href="./">← Enciclopedia de Datos</a></p>
+      <p class="migas"><a href="#{volver[0]}">← Volver a #{h volver[1]}</a></p>
       <h1>#{s[:icono]} #{h s[:titulo]}</h1>
   HTML
   tablas.each { |t, filas| out << bloque_tabla(t, filas) }
@@ -341,6 +347,38 @@ def pagina_seccion(s)
   HTML
   out << pie_pagina
   File.write(File.join(DIR, "#{s[:slug]}.html"), out)
+end
+
+def tarjeta(href, icono, titulo, descripcion, registros)
+  <<~HTML
+      <a class="tarjeta" href="#{href}">
+        <span class="icono">#{icono}</span>
+        <span class="titulo">#{h titulo}</span>
+        <span class="descripcion">#{h descripcion}</span>
+        <span class="entrar">Ver #{registros} registros →</span>
+      </a>
+  HTML
+end
+
+# Página intermedia: una tarjeta por tabla, y cada tabla en su propia página.
+def pagina_intermedia(s)
+  out = cabecera("#{s[:titulo]} · Enciclopedia de Datos · El Elefante Económico", s[:descripcion], "#{BASE}#{s[:slug]}.html")
+  out << <<~HTML
+    <main class="contenedor">
+      <p class="migas"><a href="./">← Volver a Enciclopedia de Datos</a></p>
+      <h1>#{s[:icono]} #{h s[:titulo]}</h1>
+      <p class="intro">#{h s[:descripcion]} Elegí un índice:</p>
+      <div class="secciones">
+  HTML
+  s[:tablas].each { |t| out << tarjeta("#{t[:slug]}.html", t[:icono], t[:titulo], t[:descripcion], t[:filas].call.size) }
+  out << "    </div>\n  </main>\n"
+  out << pie_pagina
+  File.write(File.join(DIR, "#{s[:slug]}.html"), out)
+
+  s[:tablas].each do |t|
+    pagina_seccion({ slug: t[:slug], icono: t[:icono], titulo: t[:titulo], descripcion: t[:descripcion],
+                     tablas: [t.merge(titulo: nil)] }, volver: ["#{s[:slug]}.html", s[:titulo]])
+  end
 end
 
 def portada
@@ -357,20 +395,13 @@ def portada
   HTML
   SECCIONES.each do |s|
     n = s[:tablas].sum { |t| t[:filas].call.size }
-    out << <<~HTML
-        <a class="tarjeta" href="#{s[:slug]}.html">
-          <span class="icono">#{s[:icono]}</span>
-          <span class="titulo">#{h s[:titulo]}</span>
-          <span class="descripcion">#{h s[:descripcion]}</span>
-          <span class="entrar">Ver #{n} registros →</span>
-        </a>
-    HTML
+    out << tarjeta("#{s[:slug]}.html", s[:icono], s[:titulo], s[:descripcion], n)
   end
   out << "    </div>\n  </main>\n"
   out << pie_pagina
   File.write(File.join(DIR, 'index.html'), out)
 end
 
-SECCIONES.each { |s| pagina_seccion(s) }
+SECCIONES.each { |s| s[:separar] ? pagina_intermedia(s) : pagina_seccion(s) }
 portada
 puts "Enciclopedia generada: #{SECCIONES.map { |s| s[:slug] }.join(', ')} + index"
