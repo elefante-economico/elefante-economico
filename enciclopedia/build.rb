@@ -18,6 +18,7 @@ BLOG = 'https://elelefanteeconomico.blogspot.com'
 def h(s) = ERB::Util.html_escape(s.to_s)
 
 def miles(n)
+  return "−#{miles(n.to_s[1..])}" if n.to_s.start_with?('-')
   entero, dec = n.to_s.split('.')
   entero = entero.reverse.scan(/\d{1,3}/).join('.').reverse
   dec ? "#{entero},#{dec}" : entero
@@ -35,7 +36,21 @@ CANCHA_M2 = 105 * 68      # cancha de fútbol reglamentaria FIFA: 7.140 m²
 MUNDIALES = leer('mundiales')
 PROMEDIO_MUNDIALES = MUNDIALES.sum { |m| m['goles'].to_f } / MUNDIALES.sum { |m| m['partidos'].to_f }
 
-# Columnas: [clave, etiqueta, tipo]; tipo = :texto, :numero, :fuente o :nota.
+# Mínimos y máximos bursátiles: agrega la distancia entre el mínimo y el máximo de cada año.
+def bolsa(nombre)
+  leer(nombre).map do |r|
+    r.merge('amplitud' => format('%.1f', (r['maximo'].to_f / r['minimo'].to_f - 1) * 100))
+  end
+end
+
+COLUMNAS_BOLSA = [
+  ['anio', 'Año', :numero], ['minimo', 'Mínimo', :numero], ['fecha_minimo', 'Fecha del mínimo', :fecha],
+  ['maximo', 'Máximo', :numero], ['fecha_maximo', 'Fecha del máximo', :fecha],
+  ['cierre', 'Cierre del año', :numero], ['variacion_pct', 'Variación anual (%)', :numero],
+  ['amplitud', 'Amplitud (%)', :numero], ['fuente', 'Fuente', :fuente], ['nota', 'Notas', :nota]
+].freeze
+
+# Columnas: [clave, etiqueta, tipo]; tipo = :texto, :numero, :fecha (AAAA-MM-DD), :fuente o :nota.
 SECCIONES = [
   {
     slug: 'estadios', icono: '🏟️', titulo: 'Estadios',
@@ -173,6 +188,35 @@ SECCIONES = [
            'Un índice de 150 significa un 50 % más de goles por partido que ese promedio; uno de 80, un 20 % menos. ' \
            'Hasta 1950 no siempre hubo una final: en 1950 se jugó una ronda final y figura su partido decisivo.'
     }]
+  },
+  {
+    slug: 'bolsa', icono: '📈', titulo: 'Mínimos y máximos bursátiles',
+    descripcion: 'El mínimo y el máximo de cada año del Dow Jones (desde 1896) y del Nasdaq (desde 1971).',
+    tablas: [
+      {
+        csv: 'dowjones', titulo: 'Dow Jones Industrial Average (1896–2026)',
+        intro: 'Mínimo, máximo y cierre de cada año del Dow Jones de Industriales, desde su creación el 26 de ' \
+               'mayo de 1896. Son valores de cierre diario, en puntos y sin ajustar por inflación ni sumar ' \
+               'dividendos: durante una rueda el índice pudo tocar valores más extremos.',
+        orden: ['anio', :asc],
+        filas: -> { bolsa('dowjones') },
+        columnas: COLUMNAS_BOLSA,
+        pie: '“Amplitud” = máximo ÷ mínimo − 1: mide cuán movido fue el año, sin importar cuál ' \
+             'de los dos llegó primero. Entre 1897 y 1914 MeasuringWorth publica la serie reescalada al índice ' \
+             'de 20 acciones; acá se la devuelve a los valores originales de la época (÷ 0,7326). Por ese cambio ' \
+             'de escala, los puntos de 1914 y de 1915 no se comparan directamente; las variaciones anuales sí.'
+      },
+      {
+        csv: 'nasdaq', titulo: 'Nasdaq Composite (1971–2026)',
+        intro: 'Mínimo, máximo y cierre de cada año del Nasdaq Composite, que nació con base 100 el 5 de febrero ' \
+               'de 1971. También son valores de cierre diario, en puntos, sin inflación ni dividendos.',
+        orden: ['anio', :asc],
+        filas: -> { bolsa('nasdaq') },
+        columnas: COLUMNAS_BOLSA,
+        pie: '“Amplitud” = máximo ÷ mínimo − 1. Es el Nasdaq Composite, que reúne casi todas las acciones del mercado Nasdaq, y no el Nasdaq-100. ' \
+             'Datos informativos: no constituyen una recomendación de inversión.'
+      }
+    ]
   }
 ].freeze
 
@@ -212,6 +256,8 @@ def celda(fila, clave, tipo)
   when :numero
     return '<td class="num" data-v="">–</td>' if v.nil? || v.to_s.empty?
     %(<td class="num" data-v="#{h v}">#{h(clave == 'anio' ? v : miles(v))}</td>)
+  when :fecha
+    %(<td class="fecha" data-v="#{h v}">#{v.to_s.empty? ? '–' : Date.parse(v).strftime('%d/%m/%Y')}</td>)
   when :fuente
     %(<td class="fuente" data-v="#{h v}"><a href="#{h fila['url']}" rel="noopener" target="_blank">#{h v}</a></td>)
   when :nota
@@ -298,7 +344,7 @@ def pagina_seccion(s)
 end
 
 def portada
-  desc = 'Enciclopedia de Datos de El Elefante Económico: estadios, países, iglesias, clubes y Mundiales, ' \
+  desc = 'Enciclopedia de Datos de El Elefante Económico: estadios, países, iglesias, clubes, Mundiales y bolsa, ' \
          'con la fuente y el año de cada dato.'
   out = cabecera('Enciclopedia de Datos · El Elefante Económico', desc, BASE)
   out << <<~HTML
