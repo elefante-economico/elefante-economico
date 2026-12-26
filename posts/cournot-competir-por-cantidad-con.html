@@ -1,0 +1,108 @@
+---
+---
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cournot: competir por cantidad, con simulador — El Elefante Económico</title>
+  <meta name="description" content="Cournot: competir por cantidad, con simulador">
+  <link rel="canonical" href="https://elelefanteeconomico.blogspot.com/2026/12/cournot-competir-por-cantidad-con.html">
+  <meta property="og:title" content="Cournot: competir por cantidad, con simulador">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://elefante-economico.github.io/elefante-economico/posts/cournot-competir-por-cantidad-con.html">
+  <style>
+    body { font-family: "Segoe UI", Roboto, Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #222; line-height: 1.6; }
+    a { color: #0056b3; }
+    .meta { color: #666; font-size: 0.9rem; margin-bottom: 30px; }
+  </style>
+</head>
+<body>
+  <p><a href="../">← Volver al índice</a></p>
+  <h1>Cournot: competir por cantidad, con simulador</h1>
+  <p class="meta">26 de December de 2026 · Cournot, equilibrio de Nash, Excel, Microeconomía, oligopolio, simulador, Teoría de Juegos</p>
+  <article><!--
+TÍTULO: Cournot: competir por cantidad, con simulador
+DESCRIPCIÓN DE BÚSQUEDA: Simulador del duopolio de Cournot: cuánto producir cuando el precio depende también de tu rival. Equilibrio de Nash, cartel y Stackelberg. Con Excel.
+ETIQUETAS: Teoría de Juegos, Cournot, oligopolio, equilibrio de Nash, Microeconomía, simulador, Excel
+Pegá todo este código en la vista HTML de Blogger. Reemplazá PEGAR_AQUI_EL_LINK_DEL_EXCEL por el enlace a tu archivo.
+-->
+<div class="eet" id="eet-1"><style>.eet{--b:#257de0;--o:#c9520f;--ink:#191919;--mut:#5f6368;--ln:#dfe3e8;--bg:#f5f7fa;color:var(--ink);font-size:16px;line-height:1.65;max-width:960px;margin:0 auto}.eet *{box-sizing:border-box}.eet h2{font-size:1.35em;margin:1.6em 0 .5em;line-height:1.3}.eet h3{font-size:1.08em;margin:1.2em 0 .4em}.eet .sim{background:#fff;border:1px solid var(--ln);border-radius:12px;padding:16px;margin:18px 0}.eet label{font-size:14px;color:var(--ink)}.eet select,.eet input[type=number],.eet input[type=text]{width:100%;font:inherit;font-size:15px;padding:7px;border:1px solid #b9c0c8;border-radius:8px;background:#fff;color:var(--ink)}.eet .pre{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}.eet button{font:inherit;font-size:14px;padding:8px 12px;min-height:40px;border:1px solid #b9c0c8;border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}.eet button[aria-pressed=true]{background:#14385f;border-color:#14385f;color:#fff}.eet .kp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}.eet .kp.k4{grid-template-columns:repeat(4,minmax(0,1fr))}.eet .kp div{background:var(--bg);border-radius:8px;padding:10px 12px}.eet .kp span{display:block;font-size:13px;color:var(--mut);line-height:1.35}.eet .kp b{font-size:23px;line-height:1.3;display:block}.eet .kp i{font-style:normal;font-size:13px;color:var(--mut)}.eet .sl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px 22px;align-items:end}.eet .sl>div{min-width:0}.eet .sl .r{display:flex;justify-content:space-between;gap:10px;font-size:14px;line-height:1.35}.eet .sl .r b{white-space:nowrap}.eet input[type=range]{width:100%;height:28px;margin:0;accent-color:#257de0}.eet .ch{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:14px;margin-top:14px}.eet .ch figure{margin:0;border:1px solid var(--ln);border-radius:10px;padding:10px;min-width:0}.eet .ch figcaption{font-weight:700;font-size:15px}.eet .lg{font-size:13px;color:var(--mut);display:flex;flex-wrap:wrap;gap:2px 12px;line-height:1.5}.eet .lg i{display:inline-block;width:16px;height:0;border-top:3px solid;vertical-align:middle;margin-right:5px}.eet .lg i.d{border-top-style:dashed}.eet svg{display:block;width:100%;height:auto}.eet svg text{font-family:inherit}.eet .tb{overflow-x:auto}.eet table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0}.eet th,.eet td{border-bottom:1px solid var(--ln);padding:7px 8px;text-align:right;vertical-align:middle}.eet th:first-child,.eet td:first-child{text-align:left}.eet .tx td,.eet .tx th{text-align:left;vertical-align:top}.eet tr.on td{background:#eaf2fc}.eet .mx td,.eet .mx th{text-align:center;border:1px solid var(--ln);padding:10px 8px}.eet .mx td.nash{background:#fdf0e8;outline:2px solid var(--o);outline-offset:-2px}.eet .mx em{font-style:normal;display:block;font-size:12.5px;color:var(--mut)}.eet .bl{color:#1b62b5;font-weight:700}.eet .or{color:#b04709;font-weight:700}.eet .rd{background:#eaf2fc;border-radius:8px;padding:10px 14px;font-size:15px;margin:12px 0}.eet .eq{background:var(--bg);border-radius:8px;padding:12px 14px;font-family:Georgia,serif;font-size:16px;line-height:1.9;overflow-x:auto}.eet .au{border:2px dashed #9aa5b1;border-radius:10px;padding:14px 16px;margin:24px 0}.eet .dl{display:inline-block;background:#14385f;color:#fff!important;text-decoration:none;padding:12px 18px;border-radius:8px;font-weight:700}.eet .nt{font-size:14px;color:var(--mut)}.eet .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:10px 0}@media(max-width:560px){.eet .sim{padding:12px}.eet .kp,.eet .kp.k4{grid-template-columns:repeat(2,minmax(0,1fr))}.eet th,.eet td{padding:6px 4px;font-size:13px}}</style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Cournot: competir por cantidad" style="width:100%;height:auto;border-radius:12px"><rect width="1200" height="630" fill="#14385f"/><path d="M700 130V500H1130" stroke="#5f86ae" stroke-width="4" fill="none"/><path d="M700 170L930 500" stroke="#7db4f0" stroke-width="8"/><path d="M700 300L1100 500" stroke="#f08a4b" stroke-width="8"/><path d="M740 180V320H803V351" stroke="#cfe0f3" stroke-width="4" stroke-dasharray="10 8" fill="none"/><circle cx="828" cy="363" r="16" fill="#fff"/><text x="70" y="235" font-family="Georgia,serif" font-size="62" font-weight="700" fill="#fff">Cournot: competir</text><text x="70" y="312" font-family="Georgia,serif" font-size="62" font-weight="700" fill="#fff">por cantidad</text><text x="70" y="380" font-family="Arial,sans-serif" font-size="28" fill="#cfe0f3">¿Cuánto producir si el rival también decide?</text><text x="70" y="565" font-family="Arial,sans-serif" font-size="26" fill="#f0b35a">El Elefante Económico · Teoría de juegos</text></svg>
+<p>Estimados lectores: empiezo una serie de cuatro entregas para mostrar la teoría de juegos en acción. Hay un juego cuando tu resultado depende también de lo que hace otro, y ese otro está pensando lo mismo que vos.</p>
+<p>Arrancamos con dos empresas que venden el mismo producto y deciden <b>cuánto producir</b>. El precio lo pone el mercado según la suma de las dos. Antoine Augustin Cournot lo planteó en 1838 con dos dueños de manantiales de agua mineral, más de un siglo antes de que John Nash generalizara la idea de equilibrio.</p>
+<a name='more'></a>
+<div class="sim"><div class="pre" role="group" aria-label="Escenarios"><button type="button" data-p="base" aria-pressed="false">Base</button><button type="button" data-p="ef" aria-pressed="false">Empresa 2 más eficiente</button><button type="button" data-p="de" aria-pressed="false">Más demanda</button><button type="button" data-p="co" aria-pressed="false">Suben los costos de ambas</button><button type="button" data-p="sa" aria-pressed="false">Empresa 2 al borde de salir</button></div><div class="kp" aria-live="polite"></div><div class="rd"></div>
+<div class="ch"><figure><figcaption>Mejor respuesta de cada empresa</figcaption><div class="lg"><span><i style="border-color:#257de0"></i>Empresa 1</span><span><i style="border-color:#c9520f"></i>Empresa 2</span><span><i class=d style="border-color:#5f6368"></i>Camino al equilibrio</span></div><div class="g1"></div></figure><figure><figcaption>Más empresas, menor precio</figcaption><div class="lg"><span><i style="border-color:#257de0"></i>Precio de equilibrio</span><span><i class=d style="border-color:#c9520f"></i>Costo unitario</span></div><div class="g2"></div></figure></div>
+<h3>Movelo vos</h3><div class="sl"></div>
+<h3>¿Y si pactan?</h3><p class="nt">Beneficio de la <span class="bl">Empresa 1</span> y de la <span class="or">Empresa 2</span>, en miles de €. Debajo de cada decisión, la cantidad que produce.</p><div class="tb t2"></div>
+<h3>Cuatro formas de competir</h3><div class="tb t1"></div></div>
+<p style="text-align:center;margin:22px 0"><a class="dl" href=https://docs.google.com/spreadsheets/d/16RdjeH_DS9-IxoduhYfN_SEcrTE4wg6b/edit?usp=drive_link&ouid=105349212690548031888&rtpof=true&sd=true>Descargar el modelo en Excel</a></p>
+<h2>Cómo leerlo</h2>
+<p>Cada línea del primer gráfico responde una pregunta: si el rival produce tanto, ¿cuánto me conviene producir a mí? Las líneas bajan porque, cuanto más vuelca el otro al mercado, menos lugar queda. Donde se cruzan, las dos están dando su mejor respuesta a la vez. Eso es un <b>equilibrio de Nash</b>: nadie se arrepiente de su decisión, dada la del otro.</p>
+<p>En el caso base cada empresa produce 30 mil cajas, el precio queda en 60 € y cada una gana 900 mil €. Es un punto intermedio: el monopolio cobraría 75 € y la competencia perfecta, 30 €.</p>
+<h2>El acuerdo que nadie cumple</h2>
+<p>Si pactaran producir 22,5 cada una, ganarían 1.012,5 en lugar de 900. Pero si una cumple y la otra vuelve a producir 30, la que rompe se lleva 1.125 y la que cumplió baja a 843,75. Como romper conviene haga lo que haga el otro, las dos rompen. Es el dilema del prisionero, y explica por qué los carteles necesitan vigilancia y castigos.</p>
+<p>Lo que puede sostener un pacto es el futuro. Si el juego se repite sin fecha de cierre y la traición se castiga volviendo para siempre a Cournot, cooperar conviene cuando δ, el valor que le das hoy a un euro del próximo período, supera cierto umbral. En el caso base es 9/17, alrededor de 0,53. Conviene recordar que acordar cantidades o precios entre competidores está prohibido en la mayoría de los países: acá sirve para entender el mecanismo, no como consejo.</p>
+<h2>Qué probar</h2><ul><li><b>Bajá solo el costo de la Empresa 2.</b> Gana doble: produce más y además la Empresa 1 se achica.</li><li><b>Arrancá de cantidades absurdas</b>, 0 y 100, y seguí la línea punteada. En pocas rondas se llega al mismo punto.</li><li><b>Compará Cournot con Stackelberg.</b> La que decide primero, y es creíble, produce de más y obliga a la otra a acomodarse. Comprometerse también es una jugada.</li></ul>
+<h2>Las ecuaciones</h2><div class="eq"><b>Demanda:</b> P = a − b·(q₁ + q₂)<br><b>Beneficio:</b> π<sub>i</sub> = (P − c<sub>i</sub>)·q<sub>i</sub><br><b>Mejor respuesta:</b> q<sub>i</sub> = (a − c<sub>i</sub> − b·q<sub>j</sub>) / 2b<br><b>Equilibrio:</b> q<sub>i</sub>* = (a − 2c<sub>i</sub> + c<sub>j</sub>) / 3b<br><b>Con N empresas iguales:</b> P = (a + N·c) / (N + 1)<br><b>Pacto sostenible si:</b> δ ≥ (π<sup>desvío</sup> − π<sup>pacto</sup>) / (π<sup>desvío</sup> − π<sup>Cournot</sup>)</div>
+<h2>Para qué le sirve a una PyME</h2><p>Este modelo describe mejor los negocios donde la capacidad se decide antes que el precio: una cosecha, un hotel, una planta, una flota. Antes de ampliar, la pregunta no es solo cuánto cuesta producir más, sino <b>qué va a hacer el competidor cuando te vea ampliar</b> y a qué precio quedan los dos.</p>
+<h2>Límites</h2><ul><li>Demanda lineal, costo unitario constante y sin costos fijos.</li><li>Producto idéntico y empresas que conocen los costos de la otra.</li><li>En el cartel supongo que ambas recortan en la misma proporción hasta la cantidad que maximiza el beneficio de la más eficiente. En la tabla, «romper» significa volver a la cantidad de Cournot; el umbral de δ usa el mejor desvío posible.</li></ul>
+<p>En la próxima entrega cambia una sola regla: en lugar de cantidades, las empresas eligen <b>precios</b>. El resultado es casi el opuesto.</p>
+<div class="au"><h3 style="margin-top:0">Comentarios del autor</h3><p>Una de las aplicaciones más brillantes de teoría de juegos a la economía, con conceptos como cooperación o competencia, equilibrio de Nash, recompensas por decisiones propias y ajenas. En fin, bienvenidos a la microeconomía de mercados imperfectos!</p></div>
+<p class="nt">Serie Teoría de juegos aplicada: <b>1. Competir por cantidad (Cournot)</b> · 2. Competir por precio (Bertrand) · 3. Votar en un Congreso · 4. Negociar aranceles. Todos los posts están en la etiqueta <a href="https://elelefanteeconomico.blogspot.com/search/label/Teor%C3%ADa%20de%20Juegos">Teoría de Juegos</a>.</p>
+<p class="nt">Modelo con fines educativos. Los números son ilustrativos y no describen a ninguna empresa real.</p>
+<script>
+(function(){var root=document.getElementById('eet-1');
+function $(s){return root.querySelector(s)}
+function nf(v,d){if(!isFinite(v))return '–';if(Math.abs(v)<Math.pow(10,-d)/2)v=0;return v.toLocaleString('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d,useGrouping:'always'})}
+function sg(v,d){return (v>=Math.pow(10,-d)/2?'+':'')+nf(v,d)}
+function sliders(box,defs,st,cb){box.innerHTML='';defs.forEach(function(d){var id=root.id+'-'+d[0],w=document.createElement('div');w.setAttribute('data-k',d[0]);
+w.innerHTML='<div class="r"><label for="'+id+'"></label><b></b></div><input type="range" id="'+id+'">';w.querySelector('label').textContent=d[1];
+var r=w.querySelector('input');r.min=d[2];r.max=d[3];r.step=d[4];r.addEventListener('input',function(){st[d[0]]=+r.value/d[5];cb(d[0])});box.appendChild(w)})}
+function syncS(box,defs,st){defs.forEach(function(d){var w=box.querySelector('[data-k="'+d[0]+'"]'),v=st[d[0]]*d[5],r=w.querySelector('input');r.value=v;w.querySelector('b').textContent=nf(v,d[7])+(d[6]?' '+d[6]:'')})}
+function presets(P,st,base,go){root.querySelectorAll('.pre button[data-p]').forEach(function(b){b.onclick=function(){Object.assign(st,base,P[b.getAttribute('data-p')]||{});go(b.getAttribute('data-p'))}})}
+function press(cur){root.querySelectorAll('.pre button[data-p]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-p')==cur)})}
+function kpis(a){$('.kp').className='kp k'+a.length;$('.kp').innerHTML=a.map(function(k){return '<div><span>'+k[0]+'</span><b>'+k[1]+'</b><i>'+k[2]+'</i></div>'}).join('')}
+function ticks(a,b){var s=Math.pow(10,Math.floor(Math.log10((b-a)/3))),q=(b-a)/3/s;s*=q>=5?5:q>=2?2:1;var o=[];for(var v=Math.ceil(a/s-1e-9)*s;v<=b+1e-9;v+=s)o.push(v);return [o,Math.max(0,-Math.floor(Math.log10(s)+1e-9))]}
+var CID=0;
+function curves(el,o){var W=o.w||340,H=o.h||246,L=44,R=12,T=20,B=38,id=root.id+'c'+(++CID),X=function(x){return L+(x-o.x[0])/(o.x[1]-o.x[0])*(W-L-R)},Y=function(y){return H-B-(y-o.y[0])/(o.y[1]-o.y[0])*(H-T-B)};
+var h='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+o.al+'"><defs><clipPath id="'+id+'"><rect x="'+(L-7)+'" y="'+T+'" width="'+(W-L-R+14)+'" height="'+(H-T-B+7)+'"/></clipPath></defs>',tx=ticks(o.x[0],o.x[1]),ty=ticks(o.y[0],o.y[1]);
+ty[0].forEach(function(v){h+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="'+(Math.abs(v)<1e-9?'#9aa5b1':'#e8ebef')+'"/><text x="'+(L-5)+'" y="'+(Y(v)+4)+'" font-size="11" text-anchor="end" fill="#5f6368">'+nf(v,ty[1])+'</text>'});
+tx[0].forEach(function(v){h+='<text x="'+X(v)+'" y="'+(H-B+15)+'" font-size="11" text-anchor="middle" fill="#5f6368">'+nf(v,tx[1])+'</text>'});
+h+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+(H-B)+'" y2="'+(H-B)+'" stroke="#9aa5b1"/><text x="'+(W-R)+'" y="'+(H-5)+'" font-size="11.5" text-anchor="end" fill="#444">'+o.xl+'</text><text x="2" y="11" font-size="11.5" fill="#444">'+o.yl+'</text><g clip-path="url(#'+id+')">';
+o.c.forEach(function(c){h+='<polyline fill="none" stroke="'+c[1]+'" stroke-width="'+(c[2]?1.7:2.4)+'"'+(c[2]?' stroke-dasharray="5 4"':'')+' points="'+c[0].map(function(p){return X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)}).join(' ')+'"/>'});
+o.p.forEach(function(p){h+='<circle cx="'+X(p[0])+'" cy="'+Y(p[1])+'" r="'+(p[2]||5.5)+'" fill="'+(p[4]||'#191919')+'" stroke="#fff" stroke-width="'+(p[2]&&p[2]<4?1:2)+'"><title>'+p[3]+'</title></circle>'});
+el.innerHTML=h+'</g></svg>'}
+function seq(a,b,n,f){var o=[];for(var i=0;i<=n;i++){var x=a+(b-a)*i/n;o.push([x,f(x)])}return o}
+function cr(s){var a=s.a,b=s.b,c1=s.c1,c2=s.c2,mn=Math.min(c1,c2),R={};
+function mk(q1,q2){var Q=q1+q2,P=a-b*Q,o={q1:q1,q2:q2,Q:Q,P:P,g1:(P-c1)*q1,g2:(P-c2)*q2,ec:b*Q*Q/2};o.w=o.g1+o.g2+o.ec;o.pe=(a-mn)*(a-mn)/2/b-o.w;return o}
+var q1=(a-2*c1+c2)/3/b,q2=(a-2*c2+c1)/3/b;if(q2<=0){q2=0;q1=(a-c1)/2/b}else if(q1<=0){q1=0;q2=(a-c2)/2/b}
+var Qm=(a-mn)/2/b,k=Qm/(q1+q2);R.co=mk(q1,q2);R.ca=mk(q1*k,q2*k);R.duo=q1>0&&q2>0;
+var br2=function(x){return Math.max(0,(a-c2-b*x)/2/b)},br1=function(x){return Math.max(0,(a-c1-b*x)/2/b)};
+var L=Math.max(0,(a-2*c1+c2)/2/b);if(br2(L)<=0)L=Math.max((a-c1)/2/b,(a-c2)/b);R.st=mk(L,br2(L));
+var Qc=(a-mn)/b;R.cp=mk(c1<c2?Qc:c1>c2?0:Qc/2,c1<c2?0:c1>c2?Qc:Qc/2);
+R.d12=mk(q1,q2*k);R.d21=mk(q1*k,q2);R.br1=br1;R.br2=br2;
+var D1=Math.pow(a-c1-b*R.ca.q2,2)/4/b,D2=Math.pow(a-c2-b*R.ca.q1,2)/4/b;R.D1=D1;R.D2=D2;R.del1=(D1-R.ca.g1)/(D1-R.co.g1);R.del2=(D2-R.ca.g2)/(D2-R.co.g2);
+var p=[[s.q10,s.q20]];for(var i=0;i<12;i++){var z=p[p.length-1];p.push([br1(z[1]),br2(z[0])])}R.path=p;return R}
+var BASE={a:120,b:1,c1:30,c2:30,q10:5,q20:75},PR={ef:{c2:15},de:{a:160},co:{c1:45,c2:45},sa:{c2:72}},st=Object.assign({},BASE),box=$('.sl');
+var DEF=[['a','Precio máximo que paga el mercado (a)',90,200,1,1,'€',0],['b','Sensibilidad del precio a la cantidad (b)',.5,3,.1,1,'',1],['c1','Costo unitario de la Empresa 1',0,85,1,1,'€',0],['c2','Costo unitario de la Empresa 2',0,85,1,1,'€',0],['q10','Producción inicial de la Empresa 1',0,100,1,1,'',0],['q20','Producción inicial de la Empresa 2',0,100,1,1,'',0]];
+function draw(){syncS(box,DEF,st);var R=cr(st),o=R.co,mx=(st.a-Math.min(st.c1,st.c2))/st.b;
+kpis([['Precio de equilibrio',nf(o.P,1)+' €','costo: '+nf(st.c1,0)+' y '+nf(st.c2,0)+' €'],['Cantidad Empresa 1',nf(o.q1,1),'miles de cajas'],['Cantidad Empresa 2',nf(o.q2,1),'miles de cajas'],['Beneficio Empresa 1',nf(o.g1,0),'miles de €'],['Beneficio Empresa 2',nf(o.g2,0),'miles de €'],['Pérdida de eficiencia',nf(o.pe,0),'miles de €, frente a competencia perfecta']]);
+var t;if(!R.duo)t='La Empresa '+(o.q2>0?1:2)+' queda fuera: su costo es mayor o igual que el precio que cobraría la otra estando sola. El duopolio se volvió monopolio.';
+else{t='En el equilibrio, ninguna empresa gana cambiando sola su cantidad. ';var dl=Math.max(R.del1,R.del2);t+='Si acordaran producir menos, el precio subiría de '+nf(o.P,1)+' a '+nf(R.ca.P,1)+' €, pero cada una tendría la tentación de romper el pacto. Para que aguante, ambas deben valorar el futuro con δ de al menos '+nf(dl,2)+'.'}
+$('.rd').textContent=t;
+curves($('.g1'),{x:[0,mx],y:[0,mx],xl:'Cantidad Empresa 1',yl:'Cantidad Empresa 2',al:'Funciones de reacción de Cournot',c:[[seq(0,mx,120,R.br1).map(function(p){return [p[1],p[0]]}),'#257de0'],[seq(0,mx,120,R.br2),'#c9520f'],[R.path,'#5f6368',1]],p:R.path.slice(0,6).map(function(p,i){return [p[0],p[1],3.5,'Ronda '+i+': '+nf(p[0],1)+' y '+nf(p[1],1),'#5f6368']}).concat([[o.q1,o.q2,6,'Equilibrio de Nash: '+nf(o.q1,1)+' y '+nf(o.q2,1)]])});
+var pn=function(n){return (st.a+n*st.c1)/(n+1)},l=[];for(var n=1;n<=20;n++)l.push([n,pn(n)]);
+curves($('.g2'),{x:[1,20],y:[0,pn(1)*1.12],xl:'Número de empresas iguales',yl:'Precio, €',al:'Precio según el número de empresas',c:[[l,'#257de0'],[[[1,st.c1],[20,st.c1]],'#c9520f',1]],p:l.map(function(p){return [p[0],p[1],3.2,p[0]+(p[0]>1?' empresas: ':' empresa: ')+nf(p[1],1)+' €','#257de0']})});
+var row=function(n,r,on){return '<tr'+(on?' class="on"':'')+'><td>'+n+'</td><td>'+nf(r.P,1)+'</td><td>'+nf(r.Q,1)+'</td><td>'+nf(r.g1,0)+'</td><td>'+nf(r.g2,0)+'</td><td>'+nf(r.ec,0)+'</td><td>'+nf(r.pe,0)+'</td></tr>'};
+$('.t1').innerHTML='<table><tr><th>Forma de competir</th><th>Precio</th><th>Cantidad</th><th>Benef. 1</th><th>Benef. 2</th><th>Excedente consumidor</th><th>Pérdida eficiencia</th></tr>'+row('Cartel (acuerdo)',R.ca)+row('Cournot (Nash)',o,1)+row('Stackelberg (la 1 decide primero)',R.st)+row('Competencia perfecta',R.cp)+'</table>';
+var cel=function(r,n){return '<td'+(n?' class="nash"':'')+'><span class="bl">'+nf(r.g1,0)+'</span> ; <span class="or">'+nf(r.g2,0)+'</span>'+(n?'<em>Equilibrio de Nash</em>':'')+'</td>'};
+$('.t2').innerHTML=R.duo?'<table class="mx"><tr><th></th><th class="or">Empresa 2 cumple<em>'+nf(R.ca.q2,1)+'</em></th><th class="or">Empresa 2 rompe<em>'+nf(o.q2,1)+'</em></th></tr><tr><th class="bl">Empresa 1 cumple<em>'+nf(R.ca.q1,1)+'</em></th>'+cel(R.ca)+cel(R.d12.q1==R.ca.q1?R.d12:R.d21)+'</tr><tr><th class="bl">Empresa 1 rompe<em>'+nf(o.q1,1)+'</em></th>'+cel(R.d12)+cel(o,1)+'</tr></table>':'<p class="nt">Con una sola empresa en el mercado no hay acuerdo que romper. Acercá los costos para volver al duopolio.</p>'}
+sliders(box,DEF,st,function(){press('');draw()});presets(PR,st,BASE,function(k){press(k);draw()});press('base');draw();
+})();
+</script></div><div class="blogger-post-footer">El Elefante Económico</div></article>
+  <hr>
+  <p><a href="https://elelefanteeconomico.blogspot.com/2026/12/cournot-competir-por-cantidad-con.html" target="_blank">Ver en el blog original</a></p>
+</body>
+</html>

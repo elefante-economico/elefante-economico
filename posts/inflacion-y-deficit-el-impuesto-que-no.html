@@ -1,0 +1,195 @@
+---
+---
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inflación y déficit: el impuesto que no se vota — El Elefante Económico</title>
+  <meta name="description" content="Inflación y déficit: el impuesto que no se vota">
+  <link rel="canonical" href="https://elelefanteeconomico.blogspot.com/2026/12/inflacion-y-deficit-el-impuesto-que-no.html">
+  <meta property="og:title" content="Inflación y déficit: el impuesto que no se vota">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://elefante-economico.github.io/elefante-economico/posts/inflacion-y-deficit-el-impuesto-que-no.html">
+  <style>
+    body { font-family: "Segoe UI", Roboto, Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #222; line-height: 1.6; }
+    a { color: #0056b3; }
+    .meta { color: #666; font-size: 0.9rem; margin-bottom: 30px; }
+  </style>
+</head>
+<body>
+  <p><a href="../">← Volver al índice</a></p>
+  <h1>Inflación y déficit: el impuesto que no se vota</h1>
+  <p class="meta">26 de December de 2026 · Argentina, Déficit fiscal, Finanzas públicas, inflación, Señoreaje</p>
+  <article><!--
+TÍTULO: Inflación y déficit: el impuesto que no se vota
+DESCRIPCIÓN DE BÚSQUEDA: Señoreaje, curva de Laffer de la inflación y efecto Olivera-Tanzi explicados con dos simuladores y el caso argentino de 1989.
+ETIQUETAS (la primera es la que arma la sección, no la cambies): Finanzas públicas, Inflación, Señoreaje, Déficit fiscal, Argentina
+-->
+<style>
+.eeb{background:#fff;color:#1d2b2f;font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.65;max-width:740px;margin:0 auto;padding:4px 14px 20px;box-sizing:border-box}
+.eeb *{box-sizing:border-box}
+.eeb .tapa{display:block;width:100%;height:auto;margin:0 0 22px}
+.eeb h2{font-size:25px;line-height:1.25;color:#14323a;margin:38px 0 10px}
+.eeb h3{font-family:system-ui,Arial,sans-serif;font-size:19px;line-height:1.3;color:#14323a;margin:0 0 6px}
+.eeb p{margin:0 0 16px}
+.eeb ul,.eeb ol{margin:0 0 16px;padding-left:24px}.eeb li{margin-bottom:8px}
+.eeb .bajada{font-size:20px;color:#47595e}
+.eeb .formula{text-align:center;font-size:20px;margin:18px 0;overflow-x:auto}
+.eeb .fr{display:inline-block;vertical-align:middle;text-align:center;line-height:1.3}.eeb .fr>span{display:block;padding:0 6px}.eeb .fr>span:first-child{border-bottom:1.5px solid currentColor}
+.eeb .caja{font-family:system-ui,Arial,sans-serif;font-size:16px;line-height:1.5;background:#f3f6f4;border:1px solid #cbd8d4;border-radius:8px;padding:18px;margin:26px 0}
+.eeb .caja p{margin:0 0 12px}
+.eeb .sl{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px 24px;margin:14px 0}
+.eeb .sl label{display:block;font-size:15px}.eeb .sl output{float:right;font-weight:700;margin-left:8px}
+.eeb .sl input{display:block;width:100%;height:28px;margin:2px 0 0;accent-color:#14323a;cursor:pointer}
+.eeb .pre{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.eeb .pre button{font:600 15px system-ui,Arial,sans-serif;padding:9px 13px;border-radius:5px;border:2px solid #14323a;background:#fff;color:#14323a;cursor:pointer}
+.eeb .pre button:hover{background:#14323a;color:#fff}
+.eeb .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin:14px 0}
+.eeb .cards div{background:#fff;border:1px solid #cbd8d4;border-radius:6px;padding:10px 12px}
+.eeb .cards span{display:block;font-size:14px;line-height:1.3;color:#47595e}.eeb .cards b{font-size:20px;color:#14323a}
+.eeb .ver{background:#14323a;color:#fff;border-radius:6px;padding:12px 14px}
+.eeb .gf{background:#fff;border:1px solid #cbd8d4;border-radius:6px;padding:12px 10px;margin:14px 0}
+.eeb .gr{position:relative}.eeb .gr svg{display:block;width:100%;touch-action:pan-y}
+.eeb .gr text{font:13px system-ui,Arial,sans-serif;fill:#47595e}.eeb .gr .mk{font-weight:700;fill:#14323a;paint-order:stroke;stroke:#fff;stroke-width:4px}
+.eeb .tip{position:absolute;top:28px;background:#fff;border:1px solid #14323a;border-radius:5px;padding:7px 10px;font-size:14px;line-height:1.45;pointer-events:none;max-width:210px}
+.eeb .tip i,.eeb .ley i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px}
+.eeb .ley{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;margin:0 0 6px}
+.eeb details{font-size:14px;margin-top:6px}.eeb summary{cursor:pointer;color:#47595e}
+.eeb .tabla{overflow-x:auto;margin:12px 0}
+.eeb table{border-collapse:collapse;width:100%;font-family:system-ui,Arial,sans-serif;font-size:15px}
+.eeb th,.eeb td{border:1px solid #cbd8d4;padding:7px 8px;text-align:left;color:#1d2b2f;background:#fff}.eeb th{background:#14323a;color:#fff}
+.eeb .bar{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.6fr) 74px;gap:8px;align-items:center;font-size:14px;line-height:1.25;padding:5px 0}
+.eeb .bar em{position:relative;height:16px;background:linear-gradient(#7d8d91,#7d8d91) 50% 0/1px 100% no-repeat}.eeb .bar em i{position:absolute;top:0;height:16px;border-radius:2px}
+.eeb .bar b{text-align:right}.eeb .bar.tot{border-top:2px solid #14323a;margin-top:4px;padding-top:9px;font-weight:700}
+.eeb .st{margin:0 0 12px;font-size:14px}.eeb .st>div:not(.ley){display:flex;gap:2px;height:36px;margin-top:3px}.eeb .st>div:not(.ley) i{display:flex;align-items:center;justify-content:center;color:#fff;font-style:normal;font-weight:700;overflow:hidden;min-width:0;border-radius:2px}
+.eeb .nota{font-size:14px;color:#47595e;margin:0!important}
+.eeb .serie{border-left:5px solid #f2b632;background:#fbf7ea;padding:14px 18px;margin:34px 0;font-family:system-ui,Arial,sans-serif;font-size:16px;line-height:1.45}
+.eeb .serie ol{margin:8px 0 10px}.eeb .serie li{margin-bottom:4px}
+.eeb .autor{border:2px dashed #9db3ad;border-radius:8px;padding:18px;margin:34px 0;font-family:system-ui,Arial,sans-serif;font-size:16px}
+.eeb .fuentes{font-size:15px;line-height:1.5}.eeb .fuentes li{margin-bottom:6px}
+.eeb a{color:#a33a1e;text-decoration:underline}
+.eeb button:focus-visible,.eeb input:focus-visible,.eeb summary:focus-visible{outline:3px solid #c94b2c;outline-offset:2px}
+.eeb .vt{position:relative;height:120px;margin:0 22px;font-size:14px}.eeb .vt>*{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.eeb .vt i{top:46px;width:22px;height:22px;border-radius:50%;color:#fff;font:700 12px/22px system-ui,Arial,sans-serif;text-align:center}
+.eeb .vt u{left:50%;width:100%;top:80px;border-top:2px solid #7d8d91}.eeb .vt s{top:86px;text-decoration:none;color:#47595e}
+</style>
+<div class="eeb" id="fp4">
+<svg class="tapa" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" role="img" aria-label="Inflación: dos equilibrios. Finanzas públicas, El Elefante Económico" font-family="Georgia,serif"><rect width="1200" height="460" fill="#14323a"/><text x="60" y="105" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#f2b632">Finanzas públicas, 4 de 7</text><text x="60" y="215" font-size="66" font-weight="700" fill="#fff">Inflación:</text><text x="60" y="292" font-size="66" font-weight="700" fill="#fff">dos equilibrios</text><text x="60" y="400" font-family="Arial,sans-serif" font-size="28" fill="#cfe0ee">El Elefante Económico</text><g fill="none"><path d="M720 110V360H1140" stroke="#7fb8c4" stroke-width="5"/><path d="M720 360C790 90 870 110 930 170S1060 320 1130 335" stroke="#ffffff" stroke-width="9"/><path d="M720 235H1140" stroke="#f2b632" stroke-width="5" stroke-dasharray="14 10"/><circle cx="762" cy="235" r="15" fill="#f2b632"/><circle cx="985" cy="235" r="15" fill="#e8785a"/></g></svg>
+<p class="bajada">Cuando el Estado paga con dinero recién emitido, alguien lo termina financiando: todos los que tienen billetes en el bolsillo. Ese impuesto tiene un máximo, y pasado el máximo se destruye solo.</p>
+<a name='more'></a>
+<p>Estimados lectores:</p>
+<p>En el primer post de la serie vimos que el gasto se paga con impuestos, deuda o emisión. Hoy abrimos la tercera puerta.</p>
+<h2>El señoreaje</h2>
+<p>El <strong>señoreaje</strong> es el poder de compra que obtiene el Estado al emitir dinero. En una economía que no crece y con inflación estable, coincide con el <strong>impuesto inflacionario</strong>:</p>
+<p class="formula">S = π · m(π)</p>
+<p>Funciona como cualquier impuesto. La alícuota es la inflación <em>π</em>. La base es <em>m</em>, el dinero que la gente decide tener, medido en poder de compra. Y como en cualquier impuesto, la base se achica cuando sube la alícuota: con mucha inflación, todos se sacan los pesos de encima.</p>
+<p>Phillip Cagan describió esa huida en 1956 al estudiar hiperinflaciones:</p>
+<p class="formula">m(π) = m<sub>0</sub> · e<sup>−απ</sup></p>
+<p>El parámetro α mide qué tan rápido escapa la gente. La recaudación sube, llega a un máximo cuando π = 1/α y después cae. Es una curva de Laffer.</p>
+<div class="caja">
+<h3>Simulador 1: ¿cuánto déficit aguanta la emisión?</h3>
+<div class="pre"><button type="button" data-p="m:6,a:1,df:1.5">Caso base</button><button type="button" data-p="m:6,a:1,df:2.4">Déficit imposible</button><button type="button" data-p="m:3,a:1.6,df:0.5">País que ya desconfía</button></div>
+<div class="sl"><label>Dinero que la gente tendría sin inflación (% del PBI) <output></output><input type="range" data-k="m" min="2" max="15" step="0.5" value="6" data-u=" %" data-d="1"></label><label>Velocidad de huida (α) <output></output><input type="range" data-k="a" min="0.5" max="2" step="0.1" value="1" data-u="" data-d="1"></label><label>Déficit a cubrir con emisión (% del PBI) <output></output><input type="range" data-k="df" min="0.1" max="6" step="0.1" value="1.5" data-u=" %" data-d="1"></label></div>
+<div class="gf" data-k="g1"></div>
+<div class="cards" data-k="c1" aria-live="polite"></div>
+<p class="ver" data-k="v1"></p>
+<p class="nota">El eje horizontal está comprimido (escala logarítmica) para que entren inflaciones muy distintas. El modelo compara situaciones estables, no describe el camino entre una y otra. Los valores son ilustrativos.</p>
+</div>
+<p>Dos lecciones del gráfico:</p>
+<ul>
+<li><strong>El mismo déficit admite dos inflaciones.</strong> Una moderada, con mucha gente usando la moneda, y otra altísima, con casi nadie usándola. La segunda recauda lo mismo y hace muchísimo más daño.</li>
+<li><strong>Hay un techo.</strong> Si el déficit lo supera, ninguna inflación estable alcanza. El gobierno emite, la gente huye, hay que emitir más. Así se llega a una hiperinflación.</li>
+</ul>
+<h2>Olivera-Tanzi: la inflación también se come los impuestos</h2>
+<p>Los impuestos se cobran un tiempo después de la operación que los genera. Con precios estables, la demora es un detalle. Con inflación alta, el Estado cobra en billetes que ya valen menos. Lo mostraron Julio Olivera, desde la Argentina, y Vito Tanzi:</p>
+<p class="formula">T<sub>real</sub> = <span class="fr"><span>T</span><span>(1 + π<sub>mensual</sub>)<sup>n</sup></span></span></p>
+<p>donde <em>n</em> son los meses de demora.</p>
+<div class="caja">
+<h3>Simulador 2: lo que se pierde en el camino</h3>
+<div class="sl"><label>Recaudación sin inflación (% del PBI) <output></output><input type="range" data-k="t" min="10" max="45" step="1" value="20" data-u=" %" data-d="0"></label><label>Demora promedio en cobrar <output></output><input type="range" data-k="n" min="0" max="6" step="0.5" value="2" data-u=" meses" data-d="1"></label><label>Inflación mensual <output></output><input type="range" data-k="p" min="0" max="50" step="0.5" value="10" data-u=" %" data-d="1"></label></div>
+<div class="gf" data-k="g2"></div>
+<div class="cards" data-k="c2" aria-live="polite"></div>
+</div>
+<p>Los dos simuladores se conectan y forman un círculo: el déficit lleva a emitir, la emisión sube la inflación, la inflación baja la recaudación real y el déficit crece. También hay un efecto en sentido contrario. Si los sueldos públicos y las jubilaciones se actualizan más lento que los precios, la inflación licúa el gasto. Mejora la caja, y la pagan esos trabajadores y jubilados.</p>
+<h2>Argentina, 1989</h2>
+<p>El promedio anual de precios subió <strong>3.079&nbsp;%</strong> en 1989 y <strong>2.314&nbsp;%</strong> en 1990, según el INDEC. Medido de diciembre a diciembre, 1989 fue todavía peor: 4.923&nbsp;%. El gobierno de Raúl Alfonsín entregó el poder antes de tiempo. Más cerca, 2023 cerró con 211,4&nbsp;%.</p>
+<p>En esos episodios se ven las piezas del modelo: déficit persistente, poco crédito, huida del peso y recaudación que se evapora. Pero también hubo saltos del dólar, deuda externa y expectativas, que este modelo simple no incluye.</p>
+<h2>¿Toda inflación es fiscal?</h2>
+<p>No. Un déficit grande financiado con emisión de manera persistente es la explicación más aceptada de las inflaciones muy altas. Para las moderadas hay más candidatos: suba de la energía o de los alimentos, exceso de demanda, devaluaciones, puja entre precios y salarios, inercia. Cuánto pesa cada uno en cada caso es un debate abierto.</p>
+<p>Tampoco alcanza con no emitir hoy. Thomas Sargent y Neil Wallace mostraron en 1981 una «aritmética monetarista desagradable»: si el déficit sigue y se cubre con deuda cuya tasa supera al crecimiento, la cuenta de intereses se acumula. Si nadie corrige el déficit, tarde o temprano hay que emitir, y más que antes.</p>
+<h2>Para llevarse</h2>
+<p>La inflación recauda como un impuesto, pero no pasa por el Congreso y golpea más a quien no puede proteger sus ahorros. Un buen motivo para mirar juntas las cuentas del Tesoro y las del banco central.</p>
+<p>Saludos y gracias,</p><p>Maxi</p>
+<div class="serie"><strong>Serie Finanzas públicas</strong><ol><li>¿De dónde saca la plata el Estado?</li><li>Inversión pública: VAN social y precios sombra</li><li>Deuda pública: ¿estable o bola de nieve?</li><li><strong>Inflación y déficit</strong> (este post)</li><li>¿Quién paga de verdad un impuesto?</li><li>Pensiones: reparto o capitalización</li><li>Fallos de mercado y fallos del Estado</li></ol><a href="https://elelefanteeconomico.blogspot.com/search/label/Finanzas%20p%C3%BAblicas">Ver todos los posts de la sección</a></div>
+<!-- COMENTARIOS DEL AUTOR (oculto). Para mostrarlo: borrá esta línea y la línea FIN, y escribí tu texto.
+<div class="autor"><h3>Comentarios del autor</h3><p>Escribí acá tu comentario.</p></div>
+FIN -->
+<h2>Fuentes</h2>
+<ul class="fuentes"><li>Cagan, P. (1956), «The Monetary Dynamics of Hyperinflation».</li><li>Olivera, J. (1967), «Money, Prices and Fiscal Lags».</li><li>Tanzi, V. (1977), «Inflation, Lags in Collection, and the Real Value of Tax Revenue».</li><li>Sargent, T. y Wallace, N. (1981), «Some Unpleasant Monetarist Arithmetic».</li><li>Datos de 1989: <a href="https://mercado.com.ar/historia-economica/las-empresas-que-mas-venden-1989">Mercado</a>, con cifras del INDEC y del Banco Central. Datos de 1990: <a href="https://www.lavozdesanjusto.com.ar/cual-fue-la-tasa-de-inflacion-en-argentina-durante-los-ultimos-40-anos-ano-por-ano-y-presidente-por-presidente">serie histórica</a>. Dato de 2023: <a href="https://thefoodtech.com/archivo/argentina-cierra-2023-con-la-cifra-mas-alta-desde-la-hiperinflacion-de-1989-1990/">EFE</a>.</li></ul>
+</div>
+<script>
+(function(){
+var R=document.getElementById('fp4'),C=['#1f6fb2','#c94b2c','#1b9a73','#5f7075'],F=[];
+function $(k){return R.querySelector('[data-k="'+k+'"]')}
+function V(k){return parseFloat($(k).value)}
+function N(x,d){d=d||0;if(Math.abs(x)<0.5*Math.pow(10,-d))x=0;return x.toLocaleString('es-AR',{minimumFractionDigits:d,maximumFractionDigits:d}).replace('-','−')}
+function T(k,h){$(k).innerHTML=h.replace(/(\d) (%|€|M€)/g,'$1\u00a0$2')}
+function outs(){R.querySelectorAll('input[type=range]').forEach(function(i){var o=N(+i.value,+i.dataset.d)+i.dataset.u;i.parentNode.querySelector('output').textContent=o;i.setAttribute('aria-valuetext',o)})}
+function all(){outs();F.forEach(function(f){f()})}
+function cards(k,a){T(k,a.map(function(c){return '<div><span>'+c[0]+'</span><b>'+c[1]+'</b></div>'}).join(''))}
+function key(a){return '<div class="ley">'+a.map(function(s){return '<span><i style="background:'+s[1]+'"></i>'+s[0]+'</span>'}).join('')+'</div>'}
+function bars(k,a,u){var m=Math.max.apply(0,a.map(function(b){return Math.abs(b[1])}))||1;T(k,a.map(function(b){var w=Math.abs(b[1])/m*50,p=b[1]>=0;return '<div class="bar'+(b[2]?' tot':'')+'"><span>'+b[0]+'</span><em><i style="width:'+w+'%;'+(p?'left:50%':'right:50%')+';background:'+(p?C[0]:C[1])+'"></i></em><b>'+(p?'+':'−')+N(Math.abs(b[1]))+(u||'')+'</b></div>'}).join(''))}
+function ticks(a,b,n){var r=(b-a)/n,p=Math.pow(10,Math.floor(Math.log10(r))),m=r/p,s=(m<1.5?1:m<3?2:m<7?5:10)*p,o=[];for(var t=Math.ceil(a/s-1e-9)*s;t<=b+s*1e-6;t+=s)o.push(t);return o}
+function chart(k,o){
+ var e=$(k),W=Math.max(280,e.clientWidth||600),H=o.h||290,l=46,r=14,t=26,b=44,xs=o.x,ys=o.y;
+ if(!ys){var q=[];o.s.forEach(function(s){s.p.forEach(function(p){q.push(p[1])})});(o.hl||[]).forEach(function(h){q.push(h[0])});ys=[Math.min.apply(0,q.concat(0)),Math.max.apply(0,q)*1.1||1]}
+ function X(v){return l+(v-xs[0])/(xs[1]-xs[0])*(W-l-r)}function Y(v){return H-b-(v-ys[0])/(ys[1]-ys[0])*(H-t-b)}
+ var fx=o.fx||function(v){return N(v)},fy=o.fy||function(v){return N(v)},id='fp4-'+k,g='<svg viewBox="0 0 '+W+' '+H+'" style="height:'+H+'px" role="img" aria-label="'+o.al+'"><defs><clipPath id="'+id+'"><rect x="'+l+'" y="'+t+'" width="'+(W-l-r)+'" height="'+(H-t-b)+'"/></clipPath></defs>';
+ ticks(ys[0],ys[1],5).forEach(function(v){g+='<line x1="'+l+'" x2="'+(W-r)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="'+(Math.abs(v)<1e-9?'#7d8d91':'#e1e8e5')+'"/><text x="'+(l-6)+'" y="'+(Y(v)+4)+'" text-anchor="end">'+fy(v)+'</text>'});
+ (o.tx||ticks(xs[0],xs[1],W<420?4:7)).forEach(function(v){if(v<xs[0]||v>xs[1])return;g+='<text x="'+X(v)+'" y="'+(H-b+18)+'" text-anchor="middle">'+fx(v)+'</text>'});
+ g+='<text x="'+(W-r)+'" y="'+(H-6)+'" text-anchor="end">'+o.xl+'</text><text x="4" y="14">'+o.yl+'</text><g clip-path="url(#'+id+')">';
+ (o.ar||[]).forEach(function(a){g+='<polygon points="'+a.p.map(function(p){return X(p[0])+','+Y(p[1])}).join(' ')+'" fill="'+a.c+'" fill-opacity=".28"/>'});
+ (o.hl||[]).forEach(function(h){g+='<line x1="'+l+'" x2="'+(W-r)+'" y1="'+Y(h[0])+'" y2="'+Y(h[0])+'" stroke="#14323a" stroke-width="1.5" stroke-dasharray="3 4"/>'});
+ o.s.forEach(function(s){g+='<polyline fill="none" stroke="'+s.c+'" stroke-width="2.5" stroke-linejoin="round"'+(s.d?' stroke-dasharray="7 5"':'')+' points="'+s.p.map(function(p){return X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)}).join(' ')+'"/>'});
+ g+='</g>';
+ (o.m||[]).forEach(function(m){if(m[0]<xs[0]||m[0]>xs[1])return;var a=X(m[0]),z=a>W*0.68?'end':a<W*0.3?'start':'middle';g+='<circle cx="'+a+'" cy="'+Y(m[1])+'" r="6" fill="'+(m[3]||'#14323a')+'" stroke="#fff" stroke-width="2"/><text class="mk" x="'+(z=='end'?a-2:z=='start'?a+2:a)+'" y="'+(Y(m[1])+(m[4]||-12))+'" text-anchor="'+z+'">'+m[2]+'</text>'});
+ g+='<line class="cr" y1="'+t+'" y2="'+(H-b)+'" stroke="#14323a" visibility="hidden"/></svg>';
+ var L=o.s.map(function(s){return [s.n,s.c]}).concat((o.ar||[]).map(function(a){return [a.n,a.c+'66']}));
+ var op=e.querySelector('details'),was=op&&op.open;
+ e.innerHTML=(L.length>1?key(L):'')+'<div class="gr">'+g+'<div class="tip" hidden></div></div>'+(o.nt?'':'<details'+(was?' open':'')+'><summary>Ver los datos en tabla</summary><div class="tabla"><table><tr><th>'+o.xl+'</th>'+o.s.map(function(s){return '<th>'+s.n+'</th>'}).join('')+'</tr>'+tab()+'</table></div></details>');
+ function at(s,x){var z=null,d=1e99;s.p.forEach(function(p){var c=Math.abs(p[0]-x);if(c<d){d=c;z=p}});return z}
+ function tab(){var h='',n=6;for(var i=0;i<=n;i++){var x=at(o.s[0],xs[0]+(xs[1]-xs[0])*i/n)[0];h+='<tr><td>'+(o.fxt||fx)(x)+'</td>'+o.s.map(function(s){return '<td>'+(o.fyt||fy)(at(s,x)[1])+'</td>'}).join('')+'</tr>'}return h}
+ if(o.nt)return;
+ var sv=e.querySelector('svg'),tp=e.querySelector('.tip'),cr=e.querySelector('.cr');
+ sv.onpointermove=sv.onpointerdown=function(ev){var bx=sv.getBoundingClientRect(),px=(ev.clientX-bx.left)*W/bx.width,x=xs[0]+(px-l)/(W-l-r)*(xs[1]-xs[0]);x=Math.max(xs[0],Math.min(xs[1],x));var p=at(o.s[0],x),a=X(p[0]);cr.setAttribute('x1',a);cr.setAttribute('x2',a);cr.setAttribute('visibility','visible');tp.hidden=false;tp.innerHTML='<b>'+o.xl+': '+(o.fxt||fx)(p[0])+'</b>'+o.s.map(function(s){return '<br><i style="background:'+s.c+'"></i>'+s.n+': '+(o.fyt||fy)(at(s,p[0])[1])}).join('');if(a>W/2){tp.style.left='auto';tp.style.right=(W-a+8)+'px'}else{tp.style.right='auto';tp.style.left=(a+8)+'px'}};
+ sv.onpointerleave=function(){tp.hidden=true;cr.setAttribute('visibility','hidden')};
+}
+R.addEventListener('input',all);
+R.addEventListener('click',function(ev){var b=ev.target.closest('[data-p]');if(!b)return;b.dataset.p.split(',').forEach(function(z){z=z.split(':');$(z[0]).value=z[1]});all()});
+var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(all,150)});
+function an(x){var v=(Math.exp(x)-1)*100;return v<1000?N(v):N(Math.round(v/10)*10)}
+F.push(function(){
+ var m=V('m'),a=V('a'),D=V('df'),f=function(x){return x*m*Math.exp(-a*x)},M=f(1/a),X=3.2/a,p=[];
+ for(var i=0;i<=120;i++)p.push([X*i/120,f(X*i/120)]);
+ function bis(l,h,up){for(var j=0;j<70;j++){var c=(l+h)/2;if((f(c)<D)==up)l=c;else h=c}return l}
+ var ok=D<M,lo=ok?bis(0,1/a,true):0,hi=ok?bis(1/a,40/a,false):0,mk=[[1/a,M,'Máximo',C[3]]];
+ if(ok&&D<M*0.97){mk.push([lo,D,'Baja',C[2],20]);if(hi<=X)mk.push([hi,D,'Alta',C[1],-12])}
+ var tk=[0,50,200,600,2000,10000,60000].map(function(v){return Math.log(1+v/100)});
+ chart('g1',{s:[{n:'Señoreaje',c:C[0],p:p}],x:[0,X],y:[0,Math.max(M,D)*1.25],tx:tk,fx:an,fxt:function(v){return an(v)+' %'},fy:function(v){return N(v,1)},fyt:function(v){return N(v,2)+' %'},xl:'Inflación anual, %',yl:'Señoreaje, % del PBI (punteado: tu déficit)',hl:[[D]],m:mk,al:'Curva de Laffer de la inflación'});
+ cards('c1',[['Máximo que se puede recaudar',N(M,2)+' %'],['Inflación en el máximo',an(1/a)+' %'],['Inflación baja',ok?an(lo)+' %':'no existe'],['Inflación alta',ok?(hi>12?'más de 10 millones %':an(hi)+' %'):'no existe']]);
+ T('v1',ok?'Ese déficit se puede cubrir con una inflación anual de '+an(lo)+' % o con una muchísimo más alta. Mismo dinero para el Estado, dos economías muy distintas.':'Ninguna inflación estable alcanza para cubrir ese déficit: la emisión recauda como máximo '+N(M,2)+' % del PBI. Es el terreno de la hiperinflación.');
+});
+F.push(function(){
+ var t=V('t'),n=V('n'),p=V('p')/100,s=[],i;for(i=0;i<=100;i++)s.push([i/2,t/Math.pow(1+i/200,n)]);var x=t/Math.pow(1+p,n);
+ chart('g2',{s:[{n:'Recaudación real',c:C[0],p:s}],x:[0,50],y:[0,t*1.2],xl:'Inflación mensual, %',yl:'Recaudación real, % del PBI',fxt:function(v){return N(v,1)+' %'},fyt:function(v){return N(v,1)+' %'},m:[[p*100,x,'Estás acá',C[1]]],al:'Recaudación real según la inflación mensual',h:250});
+ var y=(Math.pow(1+p,12)-1)*100;
+ cards('c2',[['Inflación anual equivalente',N(y)+' %'],['Recaudación real',N(x,1)+' % del PBI'],['Se pierde en el camino',N(t-x,1)+' puntos']]);
+});
+all();
+})();
+</script><div class="blogger-post-footer">El Elefante Económico</div></article>
+  <hr>
+  <p><a href="https://elelefanteeconomico.blogspot.com/2026/12/inflacion-y-deficit-el-impuesto-que-no.html" target="_blank">Ver en el blog original</a></p>
+</body>
+</html>

@@ -1,0 +1,199 @@
+---
+---
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¿Quién paga de verdad un impuesto? Incidencia, peso muerto y tramos — El Elefante Económico</title>
+  <meta name="description" content="¿Quién paga de verdad un impuesto? Incidencia, peso muerto y tramos">
+  <link rel="canonical" href="https://elelefanteeconomico.blogspot.com/2026/12/quien-paga-de-verdad-un-impuesto.html">
+  <meta property="og:title" content="¿Quién paga de verdad un impuesto? Incidencia, peso muerto y tramos">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://elefante-economico.github.io/elefante-economico/posts/quien-paga-de-verdad-un-impuesto.html">
+  <style>
+    body { font-family: "Segoe UI", Roboto, Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #222; line-height: 1.6; }
+    a { color: #0056b3; }
+    .meta { color: #666; font-size: 0.9rem; margin-bottom: 30px; }
+  </style>
+</head>
+<body>
+  <p><a href="../">← Volver al índice</a></p>
+  <h1>¿Quién paga de verdad un impuesto? Incidencia, peso muerto y tramos</h1>
+  <p class="meta">26 de December de 2026 · Curva de Laffer, Finanzas públicas, Impuestos, Progresividad</p>
+  <article><!--
+TÍTULO: ¿Quién paga de verdad un impuesto? Incidencia, peso muerto y tramos
+DESCRIPCIÓN DE BÚSQUEDA: Por qué quien paga un impuesto no siempre es quien dice la ley, qué son el peso muerto y la curva de Laffer, y cómo funcionan los tramos. Con simuladores.
+ETIQUETAS (la primera es la que arma la sección, no la cambies): Finanzas públicas, Impuestos, Curva de Laffer, Progresividad
+-->
+<style>
+.eeb{background:#fff;color:#1d2b2f;font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.65;max-width:740px;margin:0 auto;padding:4px 14px 20px;box-sizing:border-box}
+.eeb *{box-sizing:border-box}
+.eeb .tapa{display:block;width:100%;height:auto;margin:0 0 22px}
+.eeb h2{font-size:25px;line-height:1.25;color:#14323a;margin:38px 0 10px}
+.eeb h3{font-family:system-ui,Arial,sans-serif;font-size:19px;line-height:1.3;color:#14323a;margin:0 0 6px}
+.eeb p{margin:0 0 16px}
+.eeb ul,.eeb ol{margin:0 0 16px;padding-left:24px}.eeb li{margin-bottom:8px}
+.eeb .bajada{font-size:20px;color:#47595e}
+.eeb .formula{text-align:center;font-size:20px;margin:18px 0;overflow-x:auto}
+.eeb .fr{display:inline-block;vertical-align:middle;text-align:center;line-height:1.3}.eeb .fr>span{display:block;padding:0 6px}.eeb .fr>span:first-child{border-bottom:1.5px solid currentColor}
+.eeb .caja{font-family:system-ui,Arial,sans-serif;font-size:16px;line-height:1.5;background:#f3f6f4;border:1px solid #cbd8d4;border-radius:8px;padding:18px;margin:26px 0}
+.eeb .caja p{margin:0 0 12px}
+.eeb .sl{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px 24px;margin:14px 0}
+.eeb .sl label{display:block;font-size:15px}.eeb .sl output{float:right;font-weight:700;margin-left:8px}
+.eeb .sl input{display:block;width:100%;height:28px;margin:2px 0 0;accent-color:#14323a;cursor:pointer}
+.eeb .pre{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.eeb .pre button{font:600 15px system-ui,Arial,sans-serif;padding:9px 13px;border-radius:5px;border:2px solid #14323a;background:#fff;color:#14323a;cursor:pointer}
+.eeb .pre button:hover{background:#14323a;color:#fff}
+.eeb .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin:14px 0}
+.eeb .cards div{background:#fff;border:1px solid #cbd8d4;border-radius:6px;padding:10px 12px}
+.eeb .cards span{display:block;font-size:14px;line-height:1.3;color:#47595e}.eeb .cards b{font-size:20px;color:#14323a}
+.eeb .ver{background:#14323a;color:#fff;border-radius:6px;padding:12px 14px}
+.eeb .gf{background:#fff;border:1px solid #cbd8d4;border-radius:6px;padding:12px 10px;margin:14px 0}
+.eeb .gr{position:relative}.eeb .gr svg{display:block;width:100%;touch-action:pan-y}
+.eeb .gr text{font:13px system-ui,Arial,sans-serif;fill:#47595e}.eeb .gr .mk{font-weight:700;fill:#14323a;paint-order:stroke;stroke:#fff;stroke-width:4px}
+.eeb .tip{position:absolute;top:28px;background:#fff;border:1px solid #14323a;border-radius:5px;padding:7px 10px;font-size:14px;line-height:1.45;pointer-events:none;max-width:210px}
+.eeb .tip i,.eeb .ley i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px}
+.eeb .ley{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;margin:0 0 6px}
+.eeb details{font-size:14px;margin-top:6px}.eeb summary{cursor:pointer;color:#47595e}
+.eeb .tabla{overflow-x:auto;margin:12px 0}
+.eeb table{border-collapse:collapse;width:100%;font-family:system-ui,Arial,sans-serif;font-size:15px}
+.eeb th,.eeb td{border:1px solid #cbd8d4;padding:7px 8px;text-align:left;color:#1d2b2f;background:#fff}.eeb th{background:#14323a;color:#fff}
+.eeb .bar{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.6fr) 74px;gap:8px;align-items:center;font-size:14px;line-height:1.25;padding:5px 0}
+.eeb .bar em{position:relative;height:16px;background:linear-gradient(#7d8d91,#7d8d91) 50% 0/1px 100% no-repeat}.eeb .bar em i{position:absolute;top:0;height:16px;border-radius:2px}
+.eeb .bar b{text-align:right}.eeb .bar.tot{border-top:2px solid #14323a;margin-top:4px;padding-top:9px;font-weight:700}
+.eeb .st{margin:0 0 12px;font-size:14px}.eeb .st>div:not(.ley){display:flex;gap:2px;height:36px;margin-top:3px}.eeb .st>div:not(.ley) i{display:flex;align-items:center;justify-content:center;color:#fff;font-style:normal;font-weight:700;overflow:hidden;min-width:0;border-radius:2px}
+.eeb .nota{font-size:14px;color:#47595e;margin:0!important}
+.eeb .serie{border-left:5px solid #f2b632;background:#fbf7ea;padding:14px 18px;margin:34px 0;font-family:system-ui,Arial,sans-serif;font-size:16px;line-height:1.45}
+.eeb .serie ol{margin:8px 0 10px}.eeb .serie li{margin-bottom:4px}
+.eeb .autor{border:2px dashed #9db3ad;border-radius:8px;padding:18px;margin:34px 0;font-family:system-ui,Arial,sans-serif;font-size:16px}
+.eeb .fuentes{font-size:15px;line-height:1.5}.eeb .fuentes li{margin-bottom:6px}
+.eeb a{color:#a33a1e;text-decoration:underline}
+.eeb button:focus-visible,.eeb input:focus-visible,.eeb summary:focus-visible{outline:3px solid #c94b2c;outline-offset:2px}
+.eeb .vt{position:relative;height:120px;margin:0 22px;font-size:14px}.eeb .vt>*{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.eeb .vt i{top:46px;width:22px;height:22px;border-radius:50%;color:#fff;font:700 12px/22px system-ui,Arial,sans-serif;text-align:center}
+.eeb .vt u{left:50%;width:100%;top:80px;border-top:2px solid #7d8d91}.eeb .vt s{top:86px;text-decoration:none;color:#47595e}
+</style>
+<div class="eeb" id="fp5">
+<svg class="tapa" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" role="img" aria-label="¿Quién paga de verdad?. Finanzas públicas, El Elefante Económico" font-family="Georgia,serif"><rect width="1200" height="460" fill="#14323a"/><text x="60" y="105" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#f2b632">Finanzas públicas, 5 de 7</text><text x="60" y="215" font-size="66" font-weight="700" fill="#fff">¿Quién paga</text><text x="60" y="292" font-size="66" font-weight="700" fill="#fff">de verdad?</text><text x="60" y="400" font-family="Arial,sans-serif" font-size="28" fill="#cfe0ee">El Elefante Económico</text><g><path d="M930 235V115A120 120 0 0 1 1034 295z" fill="#f2b632"/><path d="M914 243L1018 303A120 120 0 1 1 914 123z" fill="#ffffff"/></g></svg>
+<p class="bajada">La ley dice quién entrega la plata. Quién la pone de verdad lo decide el mercado, y muchas veces no es el mismo.</p>
+<a name='more'></a>
+<p>Estimados lectores:</p>
+<p>Supongamos que el gobierno crea un impuesto de 20 euros a un producto y anuncia que lo van a pagar las empresas. ¿Alcanza con anunciarlo? No. Las empresas intentarán subir el precio, los clientes intentarán comprar menos, y el reparto final dependerá de quién tenga menos escapatoria.</p>
+<h2>Paga más el que menos puede escapar</h2>
+<p>La herramienta para medir la escapatoria es la <strong>elasticidad</strong>: cuánto cambia la cantidad cuando cambia el precio. La parte del impuesto que recae sobre los compradores es:</p>
+<p class="formula">parte de los compradores = <span class="fr"><span>ε<sub>oferta</sub></span><span>ε<sub>oferta</sub> + ε<sub>demanda</sub></span></span></p>
+<p>Si los compradores no tienen sustituto, como con un medicamento esencial, pagan casi todo. Si los que no pueden moverse son los vendedores, como el dueño de un terreno, pagan ellos. En un mercado competitivo, <strong>da lo mismo a quién se le cobre en la ventanilla</strong>.</p>
+<div class="caja">
+<h3>Simulador 1: repartí el impuesto</h3>
+<p>Sin impuesto, el producto cuesta 100 € y se venden 100 unidades.</p>
+<div class="pre"><button type="button" data-p="t:20,ed:0.2,es:1.5">Medicamento esencial</button><button type="button" data-p="t:20,ed:2.5,es:1">Producto con sustitutos</button><button type="button" data-p="t:20,ed:1,es:0.1">Terrenos</button></div>
+<div class="sl"><label>Impuesto por unidad <output></output><input type="range" data-k="t" min="0" max="60" step="1" value="20" data-u=" €" data-d="0"></label><label>Elasticidad de la demanda <output></output><input type="range" data-k="ed" min="0.1" max="3" step="0.1" value="1" data-u="" data-d="1"></label><label>Elasticidad de la oferta <output></output><input type="range" data-k="es" min="0.1" max="3" step="0.1" value="1" data-u="" data-d="1"></label></div>
+<div class="gf" data-k="g1"></div>
+<div class="cards" data-k="c1" aria-live="polite"></div>
+<p class="ver" data-k="v1"></p>
+<div class="gf" data-k="g2"></div>
+<p class="nota">Modelo de un solo mercado, competitivo y con curvas rectas. Con monopolios o salarios mínimos el reparto puede ser otro.</p>
+</div>
+<h2>El peso muerto: lo que no cobra nadie</h2>
+<p>El triángulo del gráfico es el <strong>peso muerto</strong>: compras que convenían a las dos partes y que el impuesto hizo desaparecer. No es recaudación, porque esas ventas no existieron. Es riqueza que no se creó.</p>
+<p>Tiene una propiedad importante: crece con el <strong>cuadrado</strong> del impuesto. Si duplican la alícuota, el peso muerto se multiplica por cuatro. De ahí un consejo clásico: suele ser mejor una base amplia con tasas bajas que una base angosta con tasas altas.</p>
+<p>La excepción son los impuestos que corrigen un daño. Gravar la contaminación también reduce la cantidad, y justamente de eso se trata.</p>
+<h2>Laffer, sin eslogan</h2>
+<p>El segundo gráfico es la curva de Laffer de este mercado. Con impuesto cero no se recauda nada. Con uno tan alto que nadie compra, tampoco. En el medio hay un máximo.</p>
+<p>Que la curva exista no se discute. Lo que se discute es <strong>de qué lado está cada impuesto</strong>, y eso hay que medirlo caso por caso. Bajar un impuesto aumenta la recaudación solo si estábamos a la derecha del máximo. Y el máximo tampoco es el objetivo: ahí se recauda lo más posible, con un peso muerto enorme.</p>
+<h2>Los tramos y el mito del aumento que no conviene</h2>
+<p>«No me conviene ganar más porque paso de tramo y termino cobrando menos». En un impuesto por tramos eso no ocurre: la tasa más alta se aplica <strong>solo a la parte que excede</strong> el límite.</p>
+<ul>
+<li><strong>Tasa marginal:</strong> la que paga el último euro ganado.</li>
+<li><strong>Tasa media:</strong> el impuesto total dividido por el ingreso total. Siempre es menor o igual.</li>
+</ul>
+<p>Donde sí puede haber saltos es en ayudas que se pierden de golpe al superar un ingreso. Ese es un problema real, pero de diseño de las ayudas y no de los tramos.</p>
+<div class="caja">
+<h3>Simulador 2: tu impuesto por tramos</h3>
+<p>Escala inventada: 0&nbsp;% hasta 10.000 €, 20&nbsp;% hasta 20.000 €, 30&nbsp;% hasta 40.000 € y 45&nbsp;% desde ahí.</p>
+<div class="sl"><label>Ingreso anual <output></output><input type="range" data-k="y" min="5" max="100" step="1" value="32" data-u=" mil €" data-d="0"></label><label>Inflación acumulada sin actualizar los tramos <output></output><input type="range" data-k="inf" min="0" max="60" step="5" value="0" data-u=" %" data-d="0"></label></div>
+<div class="gf" data-k="g3"></div>
+<div class="cards" data-k="c3" aria-live="polite"></div>
+<p class="ver" data-k="v3"></p>
+</div>
+<p>Prueben mover la inflación. Si el sueldo sube igual que los precios, el poder de compra es el mismo. Pero si los tramos quedan congelados, se paga una proporción mayor. Se llama <strong>progresividad en frío</strong>, y es una suba de impuestos que nadie anuncia.</p>
+<h2>¿Qué es un impuesto justo?</h2>
+<p>Hay dos principios clásicos. El del <strong>beneficio</strong> dice que pague quien usa el servicio, como en un peaje. El de la <strong>capacidad de pago</strong>, que aporte más quien más tiene. La mayoría de los sistemas mezcla los dos.</p>
+<p>El IVA muestra la tensión. Tanto en España como en la Argentina la tasa general es del 21&nbsp;%. Recauda mucho y es relativamente difícil de evadir, pero medido contra el ingreso de cada año pesa más sobre los hogares pobres, que consumen casi todo lo que ganan. Quienes lo defienden responden que hay que mirar también en qué se gasta lo recaudado. Las dos cosas son ciertas, y cuánto pesa cada una es una decisión política.</p>
+<h2>Para llevarse</h2>
+<p>Cuando alguien prometa que un impuesto lo pagarán «las empresas», «los bancos» o «los de afuera», la pregunta útil es <strong>quién tiene menos escapatoria</strong>.</p>
+<p>Saludos y gracias,</p><p>Maxi</p>
+<div class="serie"><strong>Serie Finanzas públicas</strong><ol><li>¿De dónde saca la plata el Estado?</li><li>Inversión pública: VAN social y precios sombra</li><li>Deuda pública: ¿estable o bola de nieve?</li><li>Inflación y déficit</li><li><strong>¿Quién paga de verdad un impuesto?</strong> (este post)</li><li>Pensiones: reparto o capitalización</li><li>Fallos de mercado y fallos del Estado</li></ol><a href="https://elelefanteeconomico.blogspot.com/search/label/Finanzas%20p%C3%BAblicas">Ver todos los posts de la sección</a></div>
+<!-- COMENTARIOS DEL AUTOR (oculto). Para mostrarlo: borrá esta línea y la línea FIN, y escribí tu texto.
+<div class="autor"><h3>Comentarios del autor</h3><p>Escribí acá tu comentario.</p></div>
+FIN -->
+<h2>Fuentes</h2>
+<ul class="fuentes"><li>Harberger, A. (1962), «The Incidence of the Corporation Income Tax».</li><li>Musgrave, R. y Musgrave, P., <em>Hacienda pública teórica y aplicada</em>.</li><li>Stiglitz, J., <em>La economía del sector público</em>.</li></ul>
+</div>
+<script>
+(function(){
+var R=document.getElementById('fp5'),C=['#1f6fb2','#c94b2c','#1b9a73','#5f7075'],F=[];
+function $(k){return R.querySelector('[data-k="'+k+'"]')}
+function V(k){return parseFloat($(k).value)}
+function N(x,d){d=d||0;if(Math.abs(x)<0.5*Math.pow(10,-d))x=0;return x.toLocaleString('es-AR',{minimumFractionDigits:d,maximumFractionDigits:d}).replace('-','−')}
+function T(k,h){$(k).innerHTML=h.replace(/(\d) (%|€|M€)/g,'$1\u00a0$2')}
+function outs(){R.querySelectorAll('input[type=range]').forEach(function(i){var o=N(+i.value,+i.dataset.d)+i.dataset.u;i.parentNode.querySelector('output').textContent=o;i.setAttribute('aria-valuetext',o)})}
+function all(){outs();F.forEach(function(f){f()})}
+function cards(k,a){T(k,a.map(function(c){return '<div><span>'+c[0]+'</span><b>'+c[1]+'</b></div>'}).join(''))}
+function key(a){return '<div class="ley">'+a.map(function(s){return '<span><i style="background:'+s[1]+'"></i>'+s[0]+'</span>'}).join('')+'</div>'}
+function bars(k,a,u){var m=Math.max.apply(0,a.map(function(b){return Math.abs(b[1])}))||1;T(k,a.map(function(b){var w=Math.abs(b[1])/m*50,p=b[1]>=0;return '<div class="bar'+(b[2]?' tot':'')+'"><span>'+b[0]+'</span><em><i style="width:'+w+'%;'+(p?'left:50%':'right:50%')+';background:'+(p?C[0]:C[1])+'"></i></em><b>'+(p?'+':'−')+N(Math.abs(b[1]))+(u||'')+'</b></div>'}).join(''))}
+function ticks(a,b,n){var r=(b-a)/n,p=Math.pow(10,Math.floor(Math.log10(r))),m=r/p,s=(m<1.5?1:m<3?2:m<7?5:10)*p,o=[];for(var t=Math.ceil(a/s-1e-9)*s;t<=b+s*1e-6;t+=s)o.push(t);return o}
+function chart(k,o){
+ var e=$(k),W=Math.max(280,e.clientWidth||600),H=o.h||290,l=46,r=14,t=26,b=44,xs=o.x,ys=o.y;
+ if(!ys){var q=[];o.s.forEach(function(s){s.p.forEach(function(p){q.push(p[1])})});(o.hl||[]).forEach(function(h){q.push(h[0])});ys=[Math.min.apply(0,q.concat(0)),Math.max.apply(0,q)*1.1||1]}
+ function X(v){return l+(v-xs[0])/(xs[1]-xs[0])*(W-l-r)}function Y(v){return H-b-(v-ys[0])/(ys[1]-ys[0])*(H-t-b)}
+ var fx=o.fx||function(v){return N(v)},fy=o.fy||function(v){return N(v)},id='fp5-'+k,g='<svg viewBox="0 0 '+W+' '+H+'" style="height:'+H+'px" role="img" aria-label="'+o.al+'"><defs><clipPath id="'+id+'"><rect x="'+l+'" y="'+t+'" width="'+(W-l-r)+'" height="'+(H-t-b)+'"/></clipPath></defs>';
+ ticks(ys[0],ys[1],5).forEach(function(v){g+='<line x1="'+l+'" x2="'+(W-r)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="'+(Math.abs(v)<1e-9?'#7d8d91':'#e1e8e5')+'"/><text x="'+(l-6)+'" y="'+(Y(v)+4)+'" text-anchor="end">'+fy(v)+'</text>'});
+ (o.tx||ticks(xs[0],xs[1],W<420?4:7)).forEach(function(v){if(v<xs[0]||v>xs[1])return;g+='<text x="'+X(v)+'" y="'+(H-b+18)+'" text-anchor="middle">'+fx(v)+'</text>'});
+ g+='<text x="'+(W-r)+'" y="'+(H-6)+'" text-anchor="end">'+o.xl+'</text><text x="4" y="14">'+o.yl+'</text><g clip-path="url(#'+id+')">';
+ (o.ar||[]).forEach(function(a){g+='<polygon points="'+a.p.map(function(p){return X(p[0])+','+Y(p[1])}).join(' ')+'" fill="'+a.c+'" fill-opacity=".28"/>'});
+ (o.hl||[]).forEach(function(h){g+='<line x1="'+l+'" x2="'+(W-r)+'" y1="'+Y(h[0])+'" y2="'+Y(h[0])+'" stroke="#14323a" stroke-width="1.5" stroke-dasharray="3 4"/>'});
+ o.s.forEach(function(s){g+='<polyline fill="none" stroke="'+s.c+'" stroke-width="2.5" stroke-linejoin="round"'+(s.d?' stroke-dasharray="7 5"':'')+' points="'+s.p.map(function(p){return X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)}).join(' ')+'"/>'});
+ g+='</g>';
+ (o.m||[]).forEach(function(m){if(m[0]<xs[0]||m[0]>xs[1])return;var a=X(m[0]),z=a>W*0.68?'end':a<W*0.3?'start':'middle';g+='<circle cx="'+a+'" cy="'+Y(m[1])+'" r="6" fill="'+(m[3]||'#14323a')+'" stroke="#fff" stroke-width="2"/><text class="mk" x="'+(z=='end'?a-2:z=='start'?a+2:a)+'" y="'+(Y(m[1])+(m[4]||-12))+'" text-anchor="'+z+'">'+m[2]+'</text>'});
+ g+='<line class="cr" y1="'+t+'" y2="'+(H-b)+'" stroke="#14323a" visibility="hidden"/></svg>';
+ var L=o.s.map(function(s){return [s.n,s.c]}).concat((o.ar||[]).map(function(a){return [a.n,a.c+'66']}));
+ var op=e.querySelector('details'),was=op&&op.open;
+ e.innerHTML=(L.length>1?key(L):'')+'<div class="gr">'+g+'<div class="tip" hidden></div></div>'+(o.nt?'':'<details'+(was?' open':'')+'><summary>Ver los datos en tabla</summary><div class="tabla"><table><tr><th>'+o.xl+'</th>'+o.s.map(function(s){return '<th>'+s.n+'</th>'}).join('')+'</tr>'+tab()+'</table></div></details>');
+ function at(s,x){var z=null,d=1e99;s.p.forEach(function(p){var c=Math.abs(p[0]-x);if(c<d){d=c;z=p}});return z}
+ function tab(){var h='',n=6;for(var i=0;i<=n;i++){var x=at(o.s[0],xs[0]+(xs[1]-xs[0])*i/n)[0];h+='<tr><td>'+(o.fxt||fx)(x)+'</td>'+o.s.map(function(s){return '<td>'+(o.fyt||fy)(at(s,x)[1])+'</td>'}).join('')+'</tr>'}return h}
+ if(o.nt)return;
+ var sv=e.querySelector('svg'),tp=e.querySelector('.tip'),cr=e.querySelector('.cr');
+ sv.onpointermove=sv.onpointerdown=function(ev){var bx=sv.getBoundingClientRect(),px=(ev.clientX-bx.left)*W/bx.width,x=xs[0]+(px-l)/(W-l-r)*(xs[1]-xs[0]);x=Math.max(xs[0],Math.min(xs[1],x));var p=at(o.s[0],x),a=X(p[0]);cr.setAttribute('x1',a);cr.setAttribute('x2',a);cr.setAttribute('visibility','visible');tp.hidden=false;tp.innerHTML='<b>'+o.xl+': '+(o.fxt||fx)(p[0])+'</b>'+o.s.map(function(s){return '<br><i style="background:'+s.c+'"></i>'+s.n+': '+(o.fyt||fy)(at(s,p[0])[1])}).join('');if(a>W/2){tp.style.left='auto';tp.style.right=(W-a+8)+'px'}else{tp.style.right='auto';tp.style.left=(a+8)+'px'}};
+ sv.onpointerleave=function(){tp.hidden=true;cr.setAttribute('visibility','hidden')};
+}
+R.addEventListener('input',all);
+R.addEventListener('click',function(ev){var b=ev.target.closest('[data-p]');if(!b)return;b.dataset.p.split(',').forEach(function(z){z=z.split(':');$(z[0]).value=z[1]});all()});
+var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(all,150)});
+F.push(function(){
+ var t=V('t'),d=V('ed'),s=V('es'),k=d*s/(d+s),pc=s/(d+s),Q=100-k*t,Pd=100+t*pc,Ps=100-t*(1-pc),D=[],S=[];
+ for(var p=0;p<=200;p+=2){var a=100-d*(p-100),b=100+s*(p-100);D.push([a,p]);S.push([b,p])}
+ chart('g1',{nt:1,s:[{n:'Demanda',c:C[0],p:D},{n:'Oferta',c:C[1],p:S}],ar:t>0?[{n:'Recaudación',c:C[2],p:[[0,Ps],[Q,Ps],[Q,Pd],[0,Pd]]},{n:'Peso muerto',c:'#5b2a86',p:[[Q,Ps],[Q,Pd],[100,100]]}]:[],x:[0,150],y:[30,170],xl:'Unidades vendidas',yl:'Precio, €',m:t>0?[[Q,Pd,'Paga el comprador: '+N(Pd,1),C[0],-12],[Q,Ps,'Recibe el vendedor: '+N(Ps,1),C[1],22]]:[],al:'Oferta y demanda con impuesto'});
+ cards('c1',[['Ponen los compradores',N(t*pc,1)+' €'],['Ponen los vendedores',N(t*(1-pc),1)+' €'],['Recaudación',N(t*Q)+' €'],['Peso muerto',N(k*t*t/2)+' €']]);
+ var tm=50/k,xm=Math.min(200,100/k,100*(d+s)/d),L=[];for(var i=0;i<=100;i++){var u=xm*i/100;L.push([u,u*(100-k*u)])}
+ T('v1',t==0?'Sin impuesto no hay recaudación ni peso muerto.':'De cada 100 € de impuesto, los compradores ponen '+N(pc*100)+' y los vendedores '+N(100-pc*100)+'. Se venden '+N(k*t,1)+' unidades menos.'+(t>tm?' Ya pasaste el máximo de Laffer: con un impuesto menor recaudarías más.':''));
+ chart('g2',{s:[{n:'Recaudación',c:C[2],p:L}],x:[0,xm],xl:'Impuesto por unidad, €',yl:'Recaudación, €',fxt:function(v){return N(v,1)+' €'},m:(tm<=xm?[[tm,tm*(100-k*tm),'Máximo: '+N(tm)+' €',C[3]]]:[]).concat(t<=xm?[[t,t*Q,'Tu impuesto',C[1],24]]:[]),al:'Curva de Laffer del mercado',h:250});
+});
+function imp(y){return Math.max(0,Math.min(y,20)-10)*0.2+Math.max(0,Math.min(y,40)-20)*0.3+Math.max(0,y-40)*0.45}
+function mar(y){return y<10?0:y<20?20:y<40?30:45}
+F.push(function(){
+ var y=V('y'),p=1+V('inf')/100,A=[],M=[],B=[];for(var i=2;i<=400;i++){var z=i/4;A.push([z,imp(z)/z*100]);M.push([z,mar(z)]);B.push([z,imp(z*p)/(z*p)*100])}
+ var S=[{n:'Tasa marginal',c:C[1],p:M},{n:'Tasa media',c:C[0],p:A}];if(p>1)S.push({n:'Tasa media con inflación',c:C[2],p:B,d:1});
+ var a0=imp(y)/y*100,a1=imp(y*p)/(y*p)*100;
+ chart('g3',{s:S,x:[0,100],y:[0,52],xl:'Ingreso, miles de €',yl:'Tasa, %',fxt:function(v){return N(v)+' mil €'},fyt:function(v){return N(v,1)+' %'},m:[[y,a1,'Vos',C[3],24]],al:'Tasas marginal y media según el ingreso'});
+ cards('c3',[['Impuesto a pagar',N(imp(y*p)*1000)+' €'],['Te queda',N((y*p-imp(y*p))*1000)+' €'],['Tasa marginal',N(mar(y*p))+' %'],['Tasa media',N(a1,1)+' %']]);
+ T('v3',p>1?'Tu sueldo nominal subió a '+N(y*p*1000)+' € y compra lo mismo que antes. Pero tu tasa media pasó de '+N(a0,1)+' % a '+N(a1,1)+' %.':'Si ganás 1.000 € más, pagás '+N((imp(y+1)-imp(y))*1000)+' € más y te quedan '+N((1-imp(y+1)+imp(y))*1000)+' €. Ganar más siempre deja más.');
+});
+all();
+})();
+</script><div class="blogger-post-footer">El Elefante Económico</div></article>
+  <hr>
+  <p><a href="https://elelefanteeconomico.blogspot.com/2026/12/quien-paga-de-verdad-un-impuesto.html" target="_blank">Ver en el blog original</a></p>
+</body>
+</html>
