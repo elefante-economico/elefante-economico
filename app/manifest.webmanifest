@@ -1,7 +1,7 @@
 {
   "id": "/elefante-economico/app/",
   "name": "El Elefante Económico",
-  "short_name": "El Elefante",
+  "short_name": "El Elefante Económico",
   "description": "Artículos, simuladores, juegos y datos de El Elefante Económico.",
   "lang": "es",
   "start_url": "./",
