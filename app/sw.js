@@ -1,7 +1,7 @@
 // Permite abrir la app sin conexión. Siempre intenta primero la red, para que
 // los artículos nuevos aparezcan enseguida, y si no hay red usa la última copia.
-const CAJA = 'elefante-v1';
-const BASE = ['./', 'app.css', 'app.js', 'manifest.webmanifest', 'logo.svg', 'icono.svg', '../posts/indice.json'];
+const CAJA = 'elefante-v2';
+const BASE = ['./', 'app.css', 'app.js', 'manifest.webmanifest', 'eee-logo.png', '../posts/indice.json'];
 const EXTRA = ['../enciclopedia/', '../../juegos/'];
 const ESPERA = 4000;
 
