@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El Elefante Económico · App</title>
+<meta name="description" content="Todos los artículos, simuladores, juegos y datos de El Elefante Económico en una app gratuita, sin registro.">
+<meta name="author" content="Maxi Mozetic">
+<meta name="theme-color" content="#14385f">
+<link rel="canonical" href="https://elefante-economico.github.io/elefante-economico/app/">
+<meta property="og:title" content="El Elefante Económico · App">
+<meta property="og:description" content="Artículos, simuladores, juegos y datos del Elefante, con buscador.">
+<meta property="og:image" content="https://elefante-economico.github.io/elefante-economico/app/icono-512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="El Elefante">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="cab">
+  <div class="ancho">
+    <a class="marca" href="#inicio"><img src="logo.svg" alt="" width="44" height="44"><span>El Elefante Económico</span></a>
+    <form class="buscar" role="search">
+      <label class="sr" for="q">Buscar en los artículos</label>
+      <input id="q" type="search" placeholder="Buscar en los artículos" autocomplete="off" enterkeyhint="search">
+    </form>
+  </div>
+</header>
+<nav class="tabs" aria-label="Secciones">
+  <a href="#inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Inicio</a>
+  <a href="#articulos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8.500 8.500h7M8.500 12h7M8.500 15.500h4"/></svg>Artículos</a>
+  <a href="#simuladores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>Simular</a>
+  <a href="#juegos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8h10a4 4 0 0 1 4 4v3a2.500 2.500 0 0 1-4.500 1.500L15 15H9l-1.500 1.500A2.500 2.500 0 0 1 3 15v-3a4 4 0 0 1 4-4zM8 10.500v3M6.500 12h3M16 12h.01"/></svg>Juegos</a>
+  <a href="#datos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-7M10 20V5M15 20v-10M20 20V8"/></svg>Datos</a>
+</nav>
+<main id="vista" class="ancho" tabindex="-1"><p class="aviso">Cargando los artículos…</p>
+<noscript><p class="aviso">La app necesita JavaScript. También podés ver el <a href="../">índice de artículos</a>.</p></noscript></main>
+<script src="app.js"></script>
+</body>
+</html>

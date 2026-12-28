@@ -1,0 +1,23 @@
+{
+  "id": "/elefante-economico/app/",
+  "name": "El Elefante Económico",
+  "short_name": "El Elefante",
+  "description": "Artículos, simuladores, juegos y datos de El Elefante Económico.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14385f",
+  "theme_color": "#14385f",
+  "categories": ["education", "finance", "books"],
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Artículos", "url": "./#articulos" },
+    { "name": "Simuladores", "url": "./#simuladores" },
+    { "name": "Juegos", "url": "./#juegos" }
+  ]
+}
