@@ -135,7 +135,7 @@
 
   addEventListener('hashchange', () => {
     if (actual() !== 'articulos' && q.value) q.value = '';
-    est.ver = TANDA; pintar(); scrollTo(0, 0);
+    est.ver = TANDA; pintar(); vista.scrollTop = 0; scrollTo(0, 0);
     if (document.activeElement !== q) vista.focus({ preventScroll: true });
   });
   q.addEventListener('input', () => {

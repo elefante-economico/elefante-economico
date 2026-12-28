@@ -84,3 +84,13 @@ h2{font-size:21px;margin:0}
   .lista.dos{display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
   .hoy{padding:26px}
 }
+
+/* En el teléfono se desplaza solo el contenido, no la página: en iOS las barras
+   con position:fixed se despegan de su lugar durante el desplazamiento. */
+@media(max-width:859.98px){
+  html,body{height:100%;overflow:hidden}
+  body{display:flex;flex-direction:column;padding-bottom:0}
+  .cab,.tabs{position:relative;flex:none}
+  main{order:1;flex:1;min-height:0;width:100%;overflow:hidden auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding-bottom:20px}
+  .tabs{order:2}
+}
